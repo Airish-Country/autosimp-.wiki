@@ -1,0 +1,10317 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Citation
+Cover/Romania
+Citation/Hungary
+Selection/Czech Republic
+Identification/Poland
+Governance, Airish, Super Airish/Russia
+Governor/Germany
+President interim/Bulgaria
+Byte/Yugoslavia
+Bytes/Austria
+Bit/United Kingdom
+GN·R/United states of America
+Public Life (0)/ Key Science (G)/France
+Philanthropist ID/Finland
+The Philanthropist/Cuba
+Global Owner (OG)/Australia
+Whole Government/China
+Conservative Lord Philanthropist/Sweden
+Revisionist/Independent/Turkey
+Right\Wing/Hongkong
+Left\Wing/Canada
+Democratic King Philanthropist/India
+King Philanthropist/Argentina
+Republic/Taiwan
+Premiere Profrevha Organisation/Korea
+Prince Philanthropist/Japan
+Super Intendent/Greece
+President Prime Minister Other/Mexico
+Logo/Icon/Slovenia
+Other Interested Parties/Vietnam
+Professional O/Spain
+Successor G/Kazakhstan
+Prof. Hengki Ardika/Netherlands
+Hengkiard Global Owner Collection/Colombia
+greatbritain.gov/South Africa
+hengkiardika@go.ah/Thailand
+Inverness of Production/Brazil
+Kikouks Paok Eminent/Norway
+Ardika's constant/Kikouks Paok Emitent/Ukraine
+Lord Prof Dr Rev Hengki Ardika LSIMODSE MSS G.D
+
+Unfinished
+Selection
+integral(28042022, 31122022, 08011986, x)
+24676916880000
+
+Identification
+24676916880000 / 5
+4935383376000
+
+Governance, Airish, Super Airish
+24676916880000 / 3
+8225638960000
+8225638960000/2
+4112819480000
+
+4935383376000/3/2
+822563896000
+Governor
+
+4112819480000/5
+822563896000
+President interim
+
+root(2, 4112819480000/5)
+906953.083681841
+906.953083681841 k
+
+root(3, 906953.083681841)
+9841.10074908496
+
+-4920.55037454248 + 8522.64324990964 i
+-4920.55037454248 - 8522.64324990964 i
+
+9.84110074908496×10³
+
+9.84110074908496×10³
+
+9.84110074908496 k
+Byte
+
+root(3, 9841.10074908496)
+43.8143130158951 k
+Bytes
+
+root(3, 43814.3130158951)
+20.1185707916685 k
+bit
+
+43.8143130158951+20.1185707916685
+1111111
+77
+63
+3F
+0
+1
+
+root(3, 0xAB26)
+23
+
+64-bit SIGNED
+
+root(0x66, root(3, 0xAB26))
+1
+1
+1
+1
+1
+0
+
+root(0x66, 43.8143130158951) + 20.1185707916685
+10101
+25
+21
+15
+
+1
+0
+
+√E5·bite:bot/GR-N | X= CYBORG
+2025
+
+GN·R
+Autobot
+
+
+
+612392459/160130254
+3.824 339 521 749 587 682 537 492 259 270 381 223 525 693 027 377 574 758 608 701 139 011 494 979 580 810 506 926 442 519 725 223 192
+3
+132001697
+132001697 - 3
+132001694
+Public Life (0)/ Key Science (G)
+132001694/2
+66000847
+Philanthropist ID
+66000847 / 2
+33000423
+2
+33000423 - 2
+33000421
+The Philanthropist 
+
+
+Hengkiard Global Owner
+*Ascension
+Global Owner (OG)
+7941 / 2
+3970
+1
+3969
+
+Olympian Academian
+421.7/1138/2003
+843.4/2276/4006
+2003
+2003/2015×169
+26039/155
+167.9(93 548 387 096 774 1)
+167+154/155
+
+
+Whole Government
+2013+2000/2001
+Conservative Lord Philanthropist
+(85585770-3)/2
+42792883.5
+42792883/Revisionist/Independent
+1
+42792882/Right\Wing
+42792882 / 2
+21396441/Left\Wing
+
+Democratic King Philanthropist
+King Philanthropist
+85585770-3
+85585767/2
+42792883
+1
+42792883 - 1
+(42792883 - 1) / 2
+21396441
+
+MSS
+LSIMODSE
+
+M
+79 228 162 514 264 337 593 547 966 041/7941 | Global
+9 977 101 437 383 747 335 794 983.760 357 637 577 131 343 659 488 729 379 171 388 993 829 492 507 240 901 649 666 288 880 493 640 599
+S
+26 409 387 504 754 779 197 849 322 013.(6)/7941 | International
+3 325 700 479 127 915 778 598 327.920 119 212 525 710 447 886 496 243 126 390 462 997 943 164 169 080 300 549 888 762 960 164 546 866
+S
+19 807 040 628 566 084 398 386 991 510.25/7941 | National
+2 494 275 359 345 936 833 948 745.940 089 409 394 282 835 914 872 182 344 792 847 248 457 373 126 810 225 412 416 572 220 123 410 15
+
+LSIMODSE
+23 283 064 365 386 963 925 954/7941 | Attorney of G-O-D
+2 932 006 594 306 380 043.565 545 901 020 022 667 170 381 564 034 756 327 918 398 186 626 369 474 877 219 493 766 528 145 069 890 442
+
+Republic
+Premiere Profrevha Organisation
+product(x, 0, 12, 5) + sum(x, 0, 2400, 1007) + integral(0, 31, 5, x) + derivate(x, 2022, 2022)
+1223121087
+3^3 * 45300781
+Prince Philanthropist
+
+adjugate({{5, 12, 0}, {1007, 2400, 2022}, {5, 31, 2022}})
+{{4790118, -24264, 24264}, {-2026044, 10110, -10110}, {19217, -95, -84}}
+Determinant/130999115844
+Trace/4800144
+Rank/3
+
+Characteristic Polynomial/ 
+- λ^3 + 4800144 λ^2 + 1602299526 λ + 130999115844
+Eigen Value/
+λ1/-190.647795306348
+λ2/-143.137066654482
+λ3/4800477.78486196
+
+Eigen Vector/
+V1/{{0}, {0}, {0}}
+V3/{{0}, {0}, {0}}
+V3/{{0}, {0}, {0}}
+
+1223121087/379178439
+3.225 713 704 148 668 643 050 139 251 193 024 717 315 216 332 751 451 619 325 855 181 338 514 872 677 135 526 685 366 200 370 902 418
+3
+85585770
+85585770-3
+85585767/2
+42792883
+1
+42792883 - 1
+42792882
+Super Intendent
+
+President Prime Minister Other
+1602299526/1223121087
+1.310 008 913 287 585 238 075 451 478 174 049 336 784 919 643 855 342 999 249 591 058 681 502 398 135 009 833 249 649 468 270 511 471
+1
+379178439
+379178438/2
+189589219
+Logo/Icon
+Other Interested Parties
+
+Identification
+product(x, 0, 12, 5) + sum(x, 0, 2400, 1700) + integral(0, 31, 3, x) + derivate(x, 2022, 2022)
+1224784918
+2 * 7 * 5791 * 15107
+Public Life
+Professional O
+1224784918/2
+612392459
+
+adjugate({{5, 12, 0}, {1700, 2400, 2022}, {3, 31, 2022}})
+{{4790118, -24264, 24264}, {-3431334, 10110, -10110}, {45500, -119, -8400}}
+296715025274724
+4791828
+3
+ - λ^3 + 4791828 λ^2 + 76256925486 λ + 296715025274724
+
+Identifications/ID
+Ha-aH76256925486/1224784918
+76256925486/1224784918
+62.261 483 110 457 439 515 923 235 756 239 121 161 353 164 213 277 812 423 225 805 920 644 101 203 734 776 884 311 699 207 256 240 89
+62
+320260570
+320260570 - 62
+320260508
+Key Science
+Successor G
+320260508 / 2
+160130254
+
+612392459/160130254
+3.824 339 521 749 587 682 537 492 259 270 381 223 525 693 027 377 574 758 608 701 139 011 494 979 580 810 506 926 442 519 725 223 192
+3
+132001697
+132001697 - 3
+132001694
+Public Life 0/ Key Science G 
+
+1224784918/320260508
+3.824 339 521 749 587 682 537 492 259 270 381 223 525 693 027 377 574 758 608 701 139 011 494 979 580 810 506 926 442 519 725 223 192
+3
+264003394
+264003394-3
+264003391
+(264003391) / 2
+132001695.5
+132001695
+1
+132001695-1
+132001694
+132001694/ 2
+66000847
+Philanthropist ID
+Professor OG
+264003394 / 2
+132001697
+
+Professional Diplomat:
+176/169.587097/36- 2022/1986/425.70015/1148.79481/2022, Hengki Ardika
+0.028828188
+Prof. Hengki Ardika
+
+Hengkiard Global Owner Collection
+Conti:
+A1
+B2
+C3
+D4
+E5
+F6
+G7
+H8
+I9
+J10
+K11
+L12
+M13
+N14
+O15
+P16
+Q17
+R18
+S19
+T20
+U21
+V22
+X23
+W24
+Y25
+Z26
+
+Nue:
+Hengkiard
+n*
+
+Dhengkiar
+Rdhengkia
+Ardhengki
+Iardhengk
+Kiardheng
+Gkiardhen
+Ngkiardhe
+Engkiardh
+Hengkiard
+
+Ransom:
+05 16 27 38 49 50 61 72 83 94
+
+Ware: 
+Airish
+
+Doctoral: 2022/1956/1444/578/512/66/0
+Worth/Award/Benevolent/Value/Prize/Price/p: 86/221/163/205/93/122/000
+O/F/F:205/93/86
+FUCK/KCUF: 122/221
+Fall:000
+Fall 2021: 75
+Fall 2022: 86
+Fall 2023: 97
+Fall 2024: 108
+Fall 2025: 109
+Fall off: 0002059386/p-16
+Olympian 
+transpose({0002059386})
+Academian 2059386
+dotProduct({0002059386}, {0002059386})
+4 241 070 696 996
+
+##clout
+#cloud
+
+https://hengkiardika.simdif.com
+
+Authorisation
+
+0x7941 or rl(1784192)
+0o15475501 \Oct
+3570497 \Dec
+0x367B41 \Hex
+
+product(x, 0, 12, 1) + sum(x, 0, 2400, 0743) + integral(0, 31, 8, x) + derivate(x, 2022, 1986)
+1784192
+2^7 * 53 * 263
+
+adjugate({{1, 12, 0}, {743, 2400, 1986}, {8, 31, 1986}})
+{{4704834, -23832, 23832}, {-1459710, 1986, -1986}, {3833, 65, -6516}}
+164139298162596
+4700304
+3
+ - λ^3 + 4700304 λ^2 + 56204866482 λ + 164139298162596
+
+Project: TMDP
+Authority: Adtous/80
+Professor/Programmer: Hengki Ardika
+PPO: 63/2022
+PPO ¹: 1784192
+
+TMDP:PDMT56204866482
+🥔
+Microchip number: 164139298162596/moon
+Microchip Trace: 4700304/track
+Microchip Rank: 3/crank
+
+Communication Company
+CCLA Kikouks Paok
+Indonesia 24474
+
+Communication Company Limited Ardika
+Creative Commons Licence Attribution
+
+Premiere Profrevha Organisation
+President Prime Minister Other
+
+Identification
+product(x, 0, 12, 5) + sum(x, 0, 2400, 1700) + integral(0, 31, 3, x) + derivate(x, 2022, 2022)
+1224784918
+2 * 7 * 5791 * 15107
+Public Life
+Professional O
+1224784918/2
+612392459
+
+adjugate({{5, 12, 0}, {1700, 2400, 2022}, {3, 31, 2022}})
+{{4790118, -24264, 24264}, {-3431334, 10110, -10110}, {45500, -119, -8400}}
+296715025274724
+4791828
+3
+ - λ^3 + 4791828 λ^2 + 76256925486 λ + 296715025274724
+
+Identifications/ID
+Ha-aH76256925486/1224784918
+76256925486/1224784918
+62.261 483 110 457 439 515 923 235 756 239 121 161 353 164 213 277 812 423 225 805 920 644 101 203 734 776 884 311 699 207 256 240 89
+62
+320260570
+320260570 - 62
+320260508
+Key Science
+Successor G
+320260508 / 2
+160130254
+
+1224784918/320260508
+3.824 339 521 749 587 682 537 492 259 270 381 223 525 693 027 377 574 758 608 701 139 011 494 979 580 810 506 926 442 519 725 223 192
+3
+264003394
+264003394-3
+264003391
+(264003391) / 2
+132001695.5
+132001695
+1
+132001695-1
+132001694
+(132001695 - 1) / 2
+66000847
+Philanthropist ID
+Professor OG
+264003394 / 2
+132001697
+
+
+000
+0b10 and 0b10 or 0b10 xor 0b10 (0b10)not
+0b1111111111111000 \Bin
+0o7777777777777770 \Oct
+-8 \Dec
+0xFFFFFFFFFFFFFFF8 \Hex
+
+0x1
+0x0
+
+GMT+10, UTC+10
+GMT +2, UTC+02
+Global Mathematician, της kk
+GMT+7, UTC +00
+Emeritus
+Attorney of g-o-d
+Olympian
+wednesday743ish@vk.com
+Academian
+hardika593@insite.4cd.edu
+Attorney Government Governance Professional Kingdom
+Kikouks Paok Limited, Micro
+Kikouks Paok 0.1
+Ardika Ghenkiard
+IAIIOT
+Spyagentintelligent
+Submitter
+
+BODH
+Ghostlink Kikouks Paok MSS
+Profrevha Bank Central Etcetera Bank Wednesday743ish Bank
+
+Philanthropist
+
+
+GMT-7 10:07 AM, 5 May 2022; HEARNGDIKIKA Holiday
+LSIMODSE
+
+21/6, 20/5, 19/4, 18/3, 17/2, 16/1, 15/0, 14/-1, 13/-2, 12/-3, 11/-4, 10/-5, 9/-6, 8/-7, 7/-8, 6/-9, 5/-10, 4/-11, 3/-12, 2/-13, 1/-14, 0/-15
+0, -1,..-22 
+Greek Russian 
+Kobel/Presledobat
+Greece Russia
+
+ΛοθΥΤςΦ ΣΜΒΨΖ
+Lotutsf smbßz
+SPINE
+Government/+1/2/Product/date/LSIMODSE/176
+21/6 λ 11Λ
+20/5 ο 12 Ο
+19/4 θ 13 Θ
+18/3 υ 14 Υ
+17/2 τ 15 Τ
+16/1 ς 16 ς
+15/0 φ 17 Φ
+
+Governance/-2/1/Summary/month/MSS/169.587097
+14/-1 σ 18 Σ
+13/-2 μ 19 Μ
+12/-3 β 20 Β
+11/-4 ψ 21 Ψ
+10/-5 ζ 22 Ζ
+
+Professional/0/integral/Year/GrnX- Cyberspace- ISPC- UAEIO- IAIIOT- BODH-CCLA- Plaintiff- Product- Kikouks Paok Limited\Adtous/36- 2022 | 1986
+9/-6 л 23 Л 17
+8/-7 д 24 Д 16 
+7/-8 ж 25 Ж 15
+6/-9 э 26 Э 14
+5/-10 з 27 З 13
+4/-11 щ 28 Щ 12
+3/-12 ш 29 Ш 11
+2/-13 ц 30 Ц 10
+1/-14 й 31 Й 9
+0/-15 ы 32 Ы 8
+-1/-16 я 33 Я 7
+-2/-17 ч 34 Ч 6
+-3/-18 с 35 С 5
+-4/-19 и 36 И 4
+-5/-20 ь 37 Ь 3
+-6/-21 б 38 Б 2
+-7/-22 ю 39 Ю 1
+
+GRN Acme/425.70015/1148.79481/2022
+NWAPS
+Äâáàāåãæ
+Mclha
+Mclh
+EMC
+=
+The
+ALLA
+Reer
+Git
+Tiger
+Response!
+Respect Relate and Respond
+
+0
+
+10
+
+ΛοθΥΤςΦ ΣΜΒΨΖ
+Lotutsf smbßz
+SPRINKLER
+Government/+1/2/Product/date/LSIMODSE/176/GrnX
+21/6 λ 11Λ 0
+20/5 ο 12 Ο 1
+19/4 θ 13 Θ 2
+18/3 υ 14 Υ 3
+17/2 τ 15 Τ 4
+16/1 ς 16 ς 5
+15/0 φ 17 Φ 6
+
+Governance/-2/1/Summary/month/MSS/169.587097/Cyberspace ©
+14/-1 σ 18 Σ 7
+13/-2 μ 19 Μ 8
+12/-3 β 20 Β 9
+11/-4 ψ 21 Ψ 10
+10/-5 ζ 22 Ζ 11
+
+Professional/0/integral/Year/GrnX- Cyberspace- ISPC- UAEIO- IAIIOT- BODH-CCLA- Plaintiff- Product- Kikouks Paok Limited\Adtous/36- 2022 | 1986/ISPC ®
+9/-6 л 23 Л 17 12 5
+8/-7 д 24 Д 16 13 3
+7/-8 ж 25 Ж 15 14 1
+6/-9 э 26 Э 14 15 1
+5/-10 з 27 З 13 16 3
+4/-11 щ 28 Щ 12 17 5
+3/-12 ш 29 Ш 11 18 7
+2/-13 ц 30 Ц 10 19 9
+1/-14 й 31 Й 9 20 11
+0/-15 ы 32 Ы 8 21 3
+-1/-16 я 33 Я 7 22 15
+-2/-17 ч 34 Ч 6 23 17
+-3/-18 с 35 С 5 24 9
+-4/-19 и 36 И 4 26 22
+-5/-20 ь 37 Ь 3 27 24
+-6/-21 б 38 Б 2 28 26
+-7/-22 ю 39 Ю 1 29 28
+
+310520221020220053101118 - 080119861020243726024264
+230 400 359 999 976 327 076 854
+
+080119861020243726024264 - 310520221020220053101118
+−230 400 359 999 976 327 076 854
+
+root(2, (1020243726024264^2 + 1020220053101118^2))
+1 442 825 775 082 189.712 121 650 461 519 291 968 287 482 869 016 954 096 082 710 384 083 818 135 206 946 987 999 378 559 106 177 202
+
+1020243726024264 - 1020220053101118
+23672923146
+2 * 3^2 * 191 * 6885667
+
+1020243726024264 - 1020220053100227
+23672924037
+3^2 * 7 * 375760699
+
+1020220053100227
+1020243726024264
+
+10.2024/372/60/24264
+10.2022/005/31/00227
+
+
+0.(1)
+
+1/10
+
+2022/370/58/24262
+0/365/27/24035
+
+9245 - 0743
+8502
+
+0.8502/31/05/2022
+(*36)
+30.6072/1116/180/72792
+10.2024/372/60/24264
+
+0.9245 - 0.0743
+0.8502
+
+(8 / 0.0743) * 1
+107.671601615074
+
+158880000 / 8
+19860000
+
+(31 / 0.0059) * 5 * 2022
+53120338.9830508
+
+(8 / 0.0743) * 1 * 1986
+158880000/743
+213835.800807537
+213 835.800 807 537 012 113 055 181 695 827 725 437 415 881 561 238 223 418 573 351 278 600 269 179 004 037 685 060 565 275 908 479 1
+213835+595/743
+
+421.7/1138/2003
+Government/Governance/Professional
+2/1/0
+
+(30421764.5626226 + 1983) / (1000 + 4000)
+6 084.749 512 524 52
+6084
+Q
+3747.5626226
+R
+
+Time Day Month year
+0.0743 / 0.8 * 01 * 1986
+737799/4000
+184.44975
+184+1799/4000
+
+(184 + 1799) / 4000
+1983/4000
+0.49575
+0
+Q
+1983
+R
+
+30421764.5626226 / 1000
+30421.7645626226
+
+17081945 * 178.066461193612
+3041721496.45391
+
+30421764.5626226
+170845 * 178.066461193612
+
+(3177600 - 4) / 17845
+3177596/17845
+178.066461193612
+
+
+((8 / 8.9245) * 0.1 * 1986)
+3177600/17849
+178.026780211777
+
+(8 / 8.9245) * 0.1
+1600/17849
+0.089 640 876 239 565 241 750 238 108 577 511 345 173 399 069 975 909 014 510 616 841 279 623 508 319 793 825 984 648 999 943 974 452
+
+(8 / 8.9245) * 1
+16000/17849
+0.89640876239565
+
+(8 / 8.9245) * 2
+32000/17849
+1.7928175247913
+
+(8 / 8.9245) * 3
+48000/17849
+2.68922628718696
+
+(8 / 8.9245) * 7
+112000/17849
+6.27486133676957
+
+
+2850.237 - 2841.3125
+17849/2000
+8.9245
+8+1849/2000
+
+(2022 / 2000 * 2850.237), - (2022 / 2000 * 2841.3125)
+9.0226695
+
+(2022 / 2000 * 2841.3125)
+2872.5669375
+
+(2022 / 2000 * 2850.237)
+2881.589607
+
+17849 * (2022 / 2000)
+18045.339/2022
+18045+339/1000
+
+2022 / 2000 * 8.9245
+9.0226695
+9+45339/2000000
+
+9285 - 0743
+8542
+SPAWN
+
+
+PAOK- Greece
+
+KIKOUKS
+
+2025/66 | Year/IMO Board
+2022/63 | Year/IMO Board
+
+k= kilo³
+M= Mega⁶
+G= Giga⁹
+T= Tera¹²
+P= Peta¹⁵
+E= Exa¹⁸
+Z= Zeta²¹
+Y= Yotta²⁴
+
+Relative
+4-1
+5×4
+20+2
+22÷11
+2, Relatif
+Issued by
+
+Death note match note
+
+College DOI: Wed, 11 may 2022
+Company DOI 5081155
+DOI 50855112022
+
+De Javu Public Consumer, ISPC
+Cyber 50811552022
+
+Security 081155
+
+
+F
+
+0
+
+Technology 0002059386 / 16
+128711
+10
+
+Registration 128701
+128 bit \ Bank Clearance
+Banking
+Bank Central Etcetera
+Wednesday743ish Bank Profrevha Bank Central Etcetera Bank
+
+
+222-189
+31
+
+125 469 921 218 239 885 694 049 972 633 309 613 136 379 933 206 512 336 982 590 114 631 576 440 429 841 376×1000)-31
+
+125 469 921 218 239 885 694 049 972 633 309 613 136 379 933 206 512 336 982 590 114 631 576 440 429 841 375 969
+
+Rp. 125 26thlion
+
+1.65819e-5
+7.099e-7
+8.153e-7
+0.0031
+
+10
+2
+1658
+0071
+0082
+0017
+0031
+
+
+0x2 xor 0x1658007100820017/constitutional
+0x1658007100820015/conventional
+
+0x2 xor 0x1658007100820017 xnor 0x31 or 0x31 nor 0x31
+0x1658007100820004/commercial
+
+W 0 Rp/Commercial
+SL 27 Rp/conventional
+CL 31 Rp/constitutional
+
+UK
+Israel
+Arab
+India
+Indonesia
+
+0.0015
+0.0062
+0.0071
+0.1444
+Rp. 27
+
+0x10 or 0x1562711444
+
+0o1254234212124/commercial
+91845891156/conventional
+0x1562711454/constitutional
+
+0210173171821658/etcetera
+
+0x2 xor 0x0210173171821658 xnor 0x31 or 0x31 nor 0x31/etcetera
+0x21017317182164A/etcetera
+
+
+0x2 xor 0x1173171821658 xnor 0x31 or 0x31 nor 0x31
+306 976 101 897 802/Etcetera Bank
+
+0x837 and 1173171821658
+837
+4022
+2066
+812
+
+0x117317182164A/etcetera
+
+
+
+
+
+
+0x837not
+-2104
+0xFFFFFFFFFFFFF7C8
+
+dotProduct({31}, {27})
+837/CCE
+
+0b1101000101
+0o1505
+837
+0x345/ccew
+
+WE
+4022-2066
+1956
+306 976 101 897 802/Etcetera Bank
+-2104
+306976101895698/Kikouks Paok Bank
+
+837-812
+25
+Kikouks Paok 0.1
+©
+
+Cash 
+1000-(31-27-0)
+942
+
+Flow
+1000-(31+27+0)
+996
+
+Cash Flow
+996-942
+54
+
+Production
+Inverness
+Inversion
+Algorithms
+Logarithm
+Calculation
+Number
+Theorem
+Theories
+Theory of Theodora 
+Theology
+Profdorha
+A
+Hengki
+
+Adam Gajah Mada, come on now
+Ardika
+Ard
+Ika6
+Aki4
+2
+Hengkiard
+(9/3×4)
+12
+Hengkiard12
+
+0.1%-16%, 20% carry= 20 years old
+Hertex 20, lmx (H)
+Vortex 20, Rey (V)
+
+y
+x
+
+(x^2 y)/2
+(x y^2)/2
+
+Metric Vector
+Dot product
+Π
+Σ
+Hortexi (Sigma interval x) H
+Vertexi (Sigma interval y) V
+
+Government, Attorney
+6 digits= H E N G K I
+MSS; 6×5, WORD
+LSIMODSE, (6 / 3 * 4), WORD
+x / 4 / 2 = x / (6 / 3 * 4)
+The equation is always true
+
+HENGKI 30/MSS
+HENGKI 8/LSIMODSE
+
+Google
+448513 / 4 / 2 = 448513 / (6 / 3 * 4)
+56064.125
+56064
+1
+56063
+
+Facebook
+002822 / (6 / 3 * 4)
+352.75
+352
+6
+346
+
+Apnic
+780286 / (6 / 3 * 4)
+97535.75
+97535
+6
+97529
+Master 1641114459
+1641114459 / (10 / 3 * 4)
+123 083 584.425
+123083584
+5.66666666666667
+123083584-5.66666666666667
+123 083 578.333 333 333 333 33
+KPNIC
+
+
+Pitchmark
+236822 / (6 / 3 * 4)
+29602.75
+17761
+8.66666666666667
+17761-8.66666666666667
+17 752.333 333 333 333 33
+
+KPNIC·Pitchmark
+123 083 578·17 752
+
+123 083 578-17 752
+123065826
+2 * 3 * 13 * 1577767
+
+123 083 578+17 752
+123101330
+2 * 5 * 11 * 109 * 10267
+
+123 083 578*17 752
+2 184 979 676 656
+
+123 083 578/17 752
+6 933.504 844 524 560 612 888 688 598 467 778 278 503 830 554 303 740 423 614 240 648 940 964 398 377 647 589 004 055 881 027 489 86
+6933
+8962
+2029
+MMXXIX
+
+root(17752, 123083578)
+1.001 049 918 409 457 794 964 546 609 478 977 684 933 285 815 734 711 284 770 504 255 035 473 455 498 631 487 049 277 465 433 344 68
+
+root(123083578, 17752)
+1.000 000 079 492 764 286 565 522 871 580 789 733 670 751 660 751 766 292 056 797 036 321 500 973 172 839 819 897 203 031 243 414 54
+
+^Result is too big
+
+123083578 pi * 17752
+2184979676656 pi
+6 864 316 100 425.491 447 838 001 642 133 086 088 785 550 606 397 076 445 169 617 857 978 248 436 228 652 863 614 321 080 292 726 386
+
+123083578 e * 17752
+2184979676656 e
+5 939 390 550 606.325 117 095 998 336 819 348 367 294 327 079 973 233 406 791 596 119 105 372 336 976 060 458 149 085 213 344 919 008
+
+123083578 conjugate(17752)
+2 184 979 676 656
+
+123083578 mod 17752
+8962
+2 * 4481
+
+123083578 real(17752)
+2 184 979 676 656
+
+123083578 random * 17752
+1 372 482 677 682.964 017 847 724 849 146 750 764 616 469 982 487 698 245 693 631 457 428 983 839 731 669 296 059 756 838 283 026 528
+
+123083578 sin(17752)
+114 121 106.283 911 833 256 580 961 011 522 828 465 314 106 569 528 246 185 269 995 628 193 597 413 178 093 035 281 852 162 483 357 2
+
+123083578 cos(17752)
+−46 107 919.860 021 695 452 136 456 105 992 261 999 678 278 719 606 287 162 002 382 976 433 335 613 299 970 602 342 320 412 927 686 1
+
+123083578 arccos(17752)
+-123083578 i ln( - root(2, 315133503) + 17752)
+
+123083578 arcsin(17752)
+-123083578 i ln(i root(2, 315133503) + 17752 i)
+
+
+123083578 tan(17752)
+−304 642 545.779 239 213 677 003 539 094 449 996 031 142 560 967 581 911 379 043 563 687 873 842 715 415 928 162 341 655 681 555 526 9
+
+123083578 arctan(17752)
+11 077 124 759.435 595 436 115 328 136 935 278 986 859 270 633 457 706 626 596 155 525 782 656 634 107 657 806 662 424 547 517 704 16
+
+123083578 i * 17752
+2184979676656 i
+
+123083578% * 17752
+21 849 796 766.56
+
+
+
+123083578 arctan(17752, 837)
+10 745 260 996.434 624 394 380 899 206 130 354 402 532 455 134 764 915 580 735 862 696 430 686 211 799 915 330 596 253 458 821 652 1
+
+
+
+Ardika's constant
+Professional Diplomat
+176/169.587097/36- 2022/1986/425.70015/1148.79481/2022
+0.028828188
+7207047/250000000
+7³= 343
+0.0743/08/01/1986
+
+
+(((0.0743/08)/01)/1986) x y
+(743 x y)/158880000
+
+4.676 485 397 784 491 440 080 563 947 633 434 038 267 875 125 881 168 177 240 684 793 554 884 189 325 276 938 569 989 929 506 545 821*10^−6 x y
+4.67648539778449*10^-6 y
+4.67648539778449*10^-6 x
+(4.67648539778449*10^-6 x^2 y)/2
+(4.67648539778449*10^-6 x y^2)/2
+
+OF 36
+2.6748/288/36/71496
+10.33740/1440/180/357480
+
+((arctan(1444, 0) + arccos(1956) + arcsin(2022)) x y)
+90 x y - i x y ln( - root(2, 3825935) + 1956) - i x y ln(17 i root(2, 14147) + 2022 i)
+91.570 796 326 794 896 619 231 321 691 639 751 442 098 584 699 687 552 910 487 472 296 153 908 203 143 104 499 314 017 412 671 058 53 x y - 0.033 185 553 181 782 799 991 248 554 849 739 155 913 389 011 423 194 644 607 342 824 284 121 710 906 095 862 806 461 440 349 986 529 i x y
+
+11 762 805 114 209 967 844 226 414 485 164 470 946 836 460 227 929 475 959 398 494 192 986 225 687 041 309+21 439 590 770 449 208 305 284 699 158 510 181 055 632 719 329 050 067 907 163 193 344+3 656 158 440 062 976
+1.176280511421*10^79
+11 762 805 114 209 989 283 817 184 934 372 776 231 535 618 738 110 531 592 117 823 246 710 291 290 297 629
+
+
+(11762805114209967844226414485164470946836460227929475959398494192986225687041309 + 21439590770449208305284699158510181055632719329050067907163193344 + 3656158440062976) / 27 / 31 = (11762805114209967844226414485164470946836460227929475959398494192986225687041309 + 21439590770449208305284699158510181055632719329050067907163193344 + 3656158440062976) / 31 / 27
+The equation is always true
+
+2022 / 69 / 1956 / 36 / 1444 / 78
+3.694 867 877 794 343 626 906 671 727 241 915 611 014 714 573 755 371 830 918 969 743 555 037 706 731 467 111 274 148 767 926 733 217*10^−9
+
+2022 / 78 / 1956 / 69 / 1444 / 36 = 2022 / 78 / 1956 / 69 / 1444 / 36
+The equation is always true
+
+Kikouks Paok Authenticator
+
+Scientific Calculator/Derivative/GRN Acme- Kikouks Paok Limited\Hengkiard | 425.70015/1148.79481\2022
+
+(2022-2015)+169, LSIMODSE; 176
+2022/2015×169, MSS; 169.587097
+36- 2022 | 1986, Adtous; 36- 2022/1986
+(2022/2003×1138)/1138×421.7, GRN Acme; 425.70015
+2022/2003×1138, Kikouks Paok Limited; 1148.79481
+0-2022, Hengkiard; 2022
+
+S, 0 Grade; Kindergarten
+R, 1st Grade
+Q, 2nd Grade
+P, 3rd Grade
+O, 4th Grade
+N, 5th Grade
+M, 6th Grade
+L, 7th Grade
+K, 8th Grade
+J, 9th Grade
+I, 10th Grade
+H, 11th Grade
+G, 12th Grade
+A, Diploma
+B, Bachelor
+C, Master
+D, Doctor
+F, Professional
+
+Philanthropy
+
+Project SMB: Super Micro Business, Holding Ultra Micro
+
+Philantropic ID
+
+product(x, 0, 31, 8) + sum(x, 0, 12, 1) + integral(0, 2022, 1986, x)
+79 228 162 514 264 337 593 547 966 041\Global
+
+(product(x, 0, 31, 8) + sum(x, 0, 12, 1) + integral(0, 2022, 1986, x)) / 3
+26 409 387 504 754 779 197 849 322 013.(6)\International
+
+(product(x, 0, 31, 8) + sum(x, 0, 12, 1) + integral(0, 2022, 1986, x)) / 4
+19 807 040 628 566 084 398 386 991 510.25\National
+
+Code ID/Lord
+
+crossProduct({7, 4, 3}, {8, 1, 1986})
+{7941, -13878, -25}/result
+7941/Trace
+1/Rank
+
+Ownership/Production/land/planet
+
+product(x, 0, 31, 5) + sum(x, 0, 12, 5) + integral(1444, 1956, 2022, x)
+23 283 064 365 386 963 925 954
+Hengki Ardika
+
+MSS
+LSIMODSE
+
+M
+79 228 162 514 264 337 593 547 966 041/7941 | Global
+9 977 101 437 383 747 335 794 983.760 357 637 577 131 343 659 488 729 379 171 388 993 829 492 507 240 901 649 666 288 880 493 640 599
+S
+26 409 387 504 754 779 197 849 322 013.(6)/7941 | International
+3 325 700 479 127 915 778 598 327.920 119 212 525 710 447 886 496 243 126 390 462 997 943 164 169 080 300 549 888 762 960 164 546 866
+S
+19 807 040 628 566 084 398 386 991 510.25\7941 | National
+2 494 275 359 345 936 833 948 745.940 089 409 394 282 835 914 872 182 344 792 847 248 457 373 126 810 225 412 416 572 220 123 410 15
+
+LSIMODSE
+23 283 064 365 386 963 925 954/7941 | Attorney of G-O-D
+2 932 006 594 306 380 043.565 545 901 020 022 667 170 381 564 034 756 327 918 398 186 626 369 474 877 219 493 766 528 145 069 890 442
+
+Philanthropist Logo
+
+
+
+normalize({8, 1, 1986})
+{(8 root(2, 3944261))/3944261, root(2, 3944261)/3944261, (1986 root(2, 3944261))/3944261}
+{0.004 028 164 189 914 292 195 736 132 452 638 374 569 147 690 361 104 136 548 423 236 084 728 828 604 588 117 509 332 945 486 789 018, 0.000 503 520 523 739 286 524 467 016 556 579 796 821 143 461 295 138 017 068 552 904 510 591 103 575 573 514 688 666 618 185 848 627, 0.999 991 760 146 223 037 591 494 881 367 476 486 790 914 132 144 101 898 146 068 358 033 931 701 089 000 171 691 903 717 095 373 74}
+
+crossProduct({8, 1, 1986}, {7, 4, 3})
+{-7941, 13878, 25}
+
+dotProduct({8, 1, 1986}, {7, 4, 3})
+6018
+
+kronProduct({8, 1, 1986}, {8, 1, 1986})
+{64, 8, 15888, 8, 1, 1986, 15888, 1986, 3944196}
+kronProduct({8, 1, 1986}, {7, 4, 3})
+{56, 32, 24, 7, 4, 3, 13902, 7944, 5958}
+
+hadProduct({8, 1, 1986}, {7, 4, 3})
+{56, 4, 5958}
+
+Indonesian, English
+Burma- Ethiopia, Russia-Romania
+Arab Israel India
+
+Kikouks Paok
+11 + 9 + 11 + 15 + 21 + 11 + 19 + 0 + 16 + 1 + 15 + 11
+140
+
+8 + 5 + 14 + 7 + 11 + 9 + 1 + 18 + 4
+77
+Hengkiard
+
+(8 + 5 + 14 + 7 + 11 + 9) + (1 + 18 + 4 + 9 + 11 + 1)
+98
+Hengki Ardika
+
+(12 + 15 + 18 + 4) + (16 + 18 + 15 + 6) + (8 + 5 + 14 + 7 + 11 + 9) + (1 + 18 + 4 + 9 + 11 + 1) + (7 + 4) + (12 + 19 + 9 + 13 + 15 + 4 + 19 + 5) + (13 + 19 + 19)
+360
+Lord Prof Hengki Ardika GD LSIMODSE MSS
+
+(12 + 15 + 18 + 4) + (16 + 18 + 15 + 6) + (4 + 18) + (18 + 5 + 22) + (8 + 5 + 14 + 7 + 11 + 9) + (1 + 18 + 4 + 9 + 11 + 1) + (7 + 4) + (12 + 19 + 9 + 13 + 15 + 4 + 19 + 5) + (13 + 19 + 19)
+427
+Lord Prof Dr Rev Hengki Ardika GD LSIMODSE MSS
+
+integral(x,0,1,0.004 028 164 189 914 292 195 736 132 452 638 374 569 147 690 361 104 136 548 423 236 084 728 828 604 588 117 509 332 945 486 789 018, 0.000 503 520 523 739 286 524 467 016 556 579 796 821 143 461 295 138 017 068 552 904 510 591 103 575 573 514 688 666 618 185 848 627, 0.999 991 760 146 223 037 591 494 881 367 476 486 790 914 132 144 101 898 146 068 358 033 931 701 089 000 171 691 903 717 095 373 74+13878+25-7941+6018+56+32+24+7+4+3+13902+7944+5958+56+4+5958
+
+45928.004 028 164 189 914 292 195 736 132 452 638 374 569 147 690 361 104 136 548 423 236 084 728 828 604 588 117 509 332 945 486 789 018, 0.000 503 520 523 739 286 524 467 016 556 579 796 821 143 461 295 138 017 068 552 904 510 591 103 575 573 514 688 666 618 185 848 627, 0.999 991 760 146 223 037 591 494 881 367 476 486 790 914 132 144 101 898 146 068 358 033 931 701 089 000 171 691 903 717 095 373 74
+
+Hengkiard Lord Prof Hengki Ardika GD LSIMODSE MSS Lord Prof Dr Rev Hengki Ardika GD LSIMODSE MSS
+product(x, 360, 427, 77)
+1.911 478 034 426 593 059 661 608 584 006 269 347 852 522 865 729 536 319 549 807 441 194 036 823 393 683 631 904 662 396 585 913 659*10^128
+
+Kikouks Paok Hengki Ardika
+product(x, 0, 140, 98)
+5.792 641 784 140 548 216 378 608 711 883 353 072 664 961 648 948 677 632 324 278 828 132 678 376 084 881 927 148 023 077 614 292 059*10^280
+
+2022+66
+@2088
+27 + 05 + 83 + 83
+198
+100%
+
+@2022
+27 + 05 + 27 + 27
+86
+💯
+
+Authority
+• Hengki Ardika
+
+product(x, 0, 12, 5) + sum(x, 0, 2400, 1007) + integral(0, 31, 5, x) + derivate(x, 2022, 2022)
+1223121087
+3^3 * 45300781
+Prince Philanthropist
+
+adjugate({{5, 12, 0}, {1007, 2400, 2022}, {5, 31, 2022}})
+{{4790118, -24264, 24264}, {-2026044, 10110, -10110}, {19217, -95, -84}}
+Determinant/130999115844
+Trace/4800144
+Rank/3
+
+Characteristic Polynomial/ 
+- λ^3 + 4800144 λ^2 + 1602299526 λ + 130999115844
+Eigen Value/
+λ1/-190.647795306348
+λ2/-143.137066654482
+λ3/4800477.78486196
+
+Eigen Vector/
+V1/{{0}, {0}, {0}}
+V3/{{0}, {0}, {0}}
+V3/{{0}, {0}, {0}}
+
+1602299526/1223121087
+1.310 008 913 287 585 238 075 451 478 174 049 336 784 919 643 855 342 999 249 591 058 681 502 398 135 009 833 249 649 468 270 511 471
+1
+379178439
+Logo
+
+1223121087/379178439
+3.225 713 704 148 668 643 050 139 251 193 024 717 315 216 332 751 451 619 325 855 181 338 514 872 677 135 526 685 366 200 370 902 418
+3
+85585770
+King Philanthropist
+85585770-3
+85585767
+
+Lord Philanthropist
+(85585770-3)/2
+42792883.5
+42792883/Revisionist
+1
+42792882Right
+42792882 / 2
+21396441/Left
+
+
+
+
+
+
+Limited Partnership
+(LP)
+
+
+kronProduct({7, 4, 3}, {8, 1, 1986})
+{56, 7, 13902, 32, 4, 7944, 24, 3, 5958}/Result
+56/Trace
+1/Rank
+
+Community
+
+hadProduct({7, 4, 3}, {8, 1, 1986})
+{56, 4, 5958}/Result
+56/Trace
+1/Rank
+
+
+Production
+
+
+
+(pi)^36 - product(x, sum(x, integral(0, 12, 1, x), integral(0, 31, 8, x), integral(0, 2022, 1986, x)), tan(743) + cos(743) + sin(743), arcsin(743) + arccos(743) + arctan(743, 0))
+(pi)^36 - 1
+7.89578687047901*10^17
+789 578 687 047 901 180.088 816 079 621 095 323 816 796 668 257 401 935 441 907 699 369 451 665 658 780 881 454 476 166 722 871 513 2
+7.89578687047901*10^17
+789.578 687 047 901 180 088 816 079 621 095 323 816 796 668 257 401 935 441 907 699 369 451 665 658 780 881 454 476 166 722 871 513 2*10^15
+7.89578687047901*10^17
+789.578 687 047 901 180 088 816 079 621 095 323 816 796 668 257 401 935 441 907 699 369 451 665 658 780 881 454 476 166 722 871 513 2*10^15(p)
+
+σ= 14/-1, Σ= 18
+
+sum(x, 36, 18^(14 / -1), root(18, -14 * 1))
+0
+
+x = 14 / -1 + 0x18
+
+x = 1010 BIN\M
+x= 12 OCT\A
+x= 10 DEC\D
+x= A HEX\A
+
+x = 0xA
+
+x = 14 / -1 + 0x18 y
+
+y = 0x0
+
+x y
+
+
+
+Derivative y
+Derivative x
+
+Indefinite integrals
+(x^2 y)/2
+(x y^2)/2
+
+https://production.simdif.com
+Prenuptial Agreement
+Principle Agreement
+Principal Agreement
+BODH
+
+Airish
+
+2059386 / 16
+128711.625
+P
+N
+19 807 040 628 566 084 398 386 991 510.25
+National
+
+19807040628566084398386991510.25 / 128711.625
+(6.0112093569898*10^29)/3906250
+
+1.53886959538939*10^23
+
+153 886 959 538 938 960 629 135.025 762 047 522 902 457 334 370 535 683 936 862 734 815 134 219 616 914 944 551 434 262 445 214 253 2
+
+153.886 959 538 938 960 629 135 025 762 047 522 902 457 334 370 535 683 936 862 734 815 134 219 616 914 944 551 434 262 445 214 253 2*10^21(Z)
+
+T20
+U21
+V22
+X23
+W24
+Y25
+Z26
+
+Selection
+integral(28042022, 31122022, 08011986, x)
+24676916880000
+Identification
+24676916880000 / 5
+4935383376000
+
+
+
+
+
+
+
+GAJAH
+7+1+10+1+8
+27
+
+COME ON NOW
+3 + 15 + 13 + 5 + 0 + 15 + 4 + 0 + 4 + 15 + 25
+99
+9.9×10¹
+3^2 * 11
+XCIX
+
+ELEVEN
+5 + 12 + 5 + 22 + 5 + 4
+5.3×10¹
+53
+LIII
+
+Professional
+Governance
+Government
+Indonesia
+United Kingdom
+New Zealand
+Canada
+
+Scholarship\EIMB
+Professional Degree
+Philanthropist
+Doctoral Degree
+World
+Master Degree
+Hengki Ardika
+Bachelor Degree
+Prenuptial Agreement
+Diploma 4
+Kikouks Paok Limited
+Diploma 3
+Global Demographic
+Diploma 2
+Kikouks Paok 2
+Diploma 1
+Kikouks Paok 
+High School
+Science
+Middle School
+Science
+Elementary School
+Secondary Primary
+Kindergarten
+Prime 
+Social
+Minister
+-Life Science Sustainability and EdTech, Statistical Economic Diplomat
+*Developer, Lord Prof Dr Rev Hengki Ardika G.D LSIMODSE MSS
+Business Name : Simple Different Indonesia 
+Business Registration/Enterprise Number : 1266000652229 
+Name of Business Owner : HENGKI ARDIKA
+ID card number : 1116080801861001
+Business Owner TIN : 154571889105000
+Location: 
+a. Address : Sempali 4 A Dusun Lalang 
+b. Village/Output : Alur Cucur 
+c. District : Rantau 
+d. Regency/City : Kab. Aceh Tamiang 
+e. Province : Aceh 
+
+Commitments for commercial or operational permits that must be obtained:
+1. Permission for Non-formal Early Education that Develops into Units Education 2. Permit for the Establishment of Private Religious Universities 
+3. Permit to Organise Non-Formal Education Units With Foreign Capital 
+4. Operational Permit for Cooperation Education Unit (SPK) 
+5. Permission to Add and Change Skills Program at SMK 
+6. Processed Food Distribution Permit 
+7. Approval to the Bank as a Depository Bank for Futures Funds 
+8. Permission of Deputy Futures Advisor 
+9. Approval of Commercial Banks as Margin Depositing Banks, Compensation Funds and Guarantee Fund 
+10. Futures Broker Representative Permit 
+11. Network Bank and/or Stem Cell Operational License 
+12. Registration Legalization Letter 
+13. College Establishment Permit 
+14. Joint Program Cooperation License 
+15. Permit to Open a Study Program 
+16. Emission Permit 
+17. Access to Genetic Resources (SDGs) and/or Traditional Knowledge – Resources Genetic Power of Wild Species for Commercial Activities 
+18. Permit to Establish Religious Education 
+19. Radioactive
+20. Nuclear
+
+
+Production\SMB- BODH
+International Mathematical Olympiad
+Evangelical Hengki Ardika
+Indonesia Apprenticeship, Indonesian
+Internship, Kikouks Paok, Ltd
+
+References
+Kikouks Paok I, Kikouks Paok II, GRN ACME, University of Aceh Tamiang, University College, Micro Sustainable System, Ghostlink, Australasian, Students Loan, Kikouks Paok Limited, Physician, Prenuptial Agreement, Ghenkiard of Draiknehg University College, ISPC, and World, Professional Political Champagne
+
+Global Demographic
+Ghenkiard Draiknehg
+
+
+
+7941/3969
+
+
+
+((11 762 805 114 209 967 844 226 414 485 164 470 946 836 460 227 929 475 959 398 494 192 986 225 687 041 309 / 6) * 64) + ((21439590770449208305284699158510181055632719329050067907163193344 / 6) * 64) + ((3656158440062976 / 6) * 64)
+
+125 469 921 218 239 885 694 049 972 633 309 613 136 379 933 206 512 336 982 590 114 631 576 440 429 841 376
+
+1.2546992121824*10^80
+
+
+((11762805114209967844226414485164470946836460227929475959398494192986225687041309 / 6) * 64) + ((21439590770449208305284699158510181055632719329050067907163193344 / 6) * 64) + ((3656158440062976 / 6) * 64) x y
+
+3.89990233606717*10^16 x y + 1.2546992121824*10^80
+
+
+
+3.89990233606717*10^16 y
+3.89990233606717*10^16 x
+
+1.94995116803359*10^16 x^2 y + 1.2546992121824*10^80 x
+1.94995116803359*10^16 x y^2 + 1.2546992121824*10^80 y
+
+
+Eminent
+Project Emissions
+MSS; emission, eminence, emitent
+Μοηαμεδ Σαλεη Συπιναηχ (MSS)
+
+• Issue: 0
+• Kindergarten Plaintiff: 146/1991-147/1992
+• Elementary School Plaintiff: 147/1992-153/1998
+• Middle School Plaintiff: 153/1998-155/2001
+• High School Plaintiff: 155/2001-158/2004
+• Diploma Plaintiff: 161/2007
+• Bachelor Plaintiff: 166/2012
+• Master Plaintiff: 140/1986-169/2015
+• Professional Reverends | Arab Israel India | 161/2007-166/2012-167/2013-168/2014-169/2015-170/2016-171/2017-172/2018-173/2019-174/2020
+• Professional Doctoral Plaintiff: 267/167/52|266/62 \+1/100/10-366789| Greece Romania Russia | 175/2021
+• Hypotenuse 25|Presidency
+• Kikouks Paok/La Kivke/Ka'ba
+• 0°C-32°F/5°F+32°C/5°F+3° | 0°C-5°F| -27° KK
+
+Host IP: 21.64.85
+Leasing IP: 120.72.20.16
+Big Data: 4349650
+H.A: 08011986
+Pledged: 2032-2045-2080
+Pledge: 64-72-85-120
+Prostration: Ukraine 2024
+
+Infinite 1
+0 2 2 4 1 1 2
+0 3 6 18 1 2 6
+0 4 12 48 1 3 12
+0 5 20 100 1 4 20
+0 6 30 180 1 5 30
+0 7 42 294 1 6 42
+0 8 56 448 1 7 56
+0 9 72 648 1 8 72
+0 10 90 900 1 9 90
+0 11 110 1210 1 10 110
+0 12 132 1584 1 11 132
+0 13 156 2028 1 12 156 
+0 14 182 2548 1 13 182
+
+NGO
+
+Infinite 0
+5 2 2 4 1 1 2
+5 3 6 18 1 2 6
+5 4 12 48 1 3 12
+5 5 20 100 1 4 20
+5 6 30 180 1 5 30
+5 7 42 294 1 6 42
+5 8 56 448 1 7 56
+5 9 72 648 1 8 72
+5 10 90 900 1 9 90 
+5 11 110 1210 1 10 110
+5 12 132 1584 1 11 132
+5 13 156 2028 1 12 156 
+5 14 182 2548 1 13 182
+(×5/×0)
+GO
+
+
+Precession, Planetarium, Supination/British/Torque/Vortex/Power/Tenure for Tenants/Ftenurre/Frenulum & law to finite Groups (GrnX) Π
+
+1. Internet of things (77430×278.52518)⁸ | (926.337204×926×926.337204)⁸
+2. Internet (77430×278.52518)⁷ | (926.337204×926×926.337204)⁷
+3. Artificial intelligence (77430×278.52518)⁶ | (926.337204×926×926.337204)⁶
+4. Nuclear (77430×278.52518)⁵ | (926.337204×926×926.337204)⁵
+5. Radioactive (77430×278.52518)⁴ | (926.337204×926×926.337204)⁴
+6. Energy (77430×278.52518)³ | (926.337204×926×926.337204)³
+7. Emotions (77430×278.52518)² | (926.337204×926×926.337204)²
+8. Motions (77430×278.52518) | (926.337204×926×926.337204)
+9. Words (278.52518×278=77430) | (926.337204×926)
+10. Letters (278.52518) | 926.337204
+---
+11. Zero (62.8318531)| 36, 69, 78
+12. Pseudo indefinitely/ indefinity (×2÷2)⁰ | India (1's of IMO board) | 37/Norway 2022 | 1953/2483×1966=1966/2483×1953|Greece 2483/Romania 1966/Russia 1953|QE¹1900- KT 118\2021| abstain +1
+13. Invisible (77430×278.52518)⁹ | (926.337204×926×926.337204)⁹
+14. The Precessional (-)
+--
+15. Household | 00
+16. RW | 00
+17. Sag/Village | Dusun Lalang
+18. District | Alur Cucur
+19. Subdistrict | Rantau
+20. Regency | Aceh Tamiang
+21. Province/county | Aceh
+22. Country | Indonesia
+23. Moon | Supination
+24. Mercury
+25. Venus
+26. Mars/Earth | Hypotenuse 25
+27. Jupiter
+28. Saturn
+29. Neptune
+30. Uranus
+31. Pluto
+32. Ceres
+-
+33. O-Sun (2054|278) | Planetarium | Presidency
+34. 7BC- 141BC | 2021×2028|1584
+LSIMODSE; letter, word, motion, emotion, energy, radioactive, nuclear, internet
+The Overseas (Professional Doctors)
+Plaintiff: 425/1148/2021
+
+1. London (0 time, Greenwich)
+2. Start Up (Ultra Micro, Value, Enterprise)
+3. International Mathematical Olympiad (IMO)
+4. Data Scientist (Database)
+5. Enabler (the central Bankers)
+
+Kikouks Paok Emitent
+Kikouks Paok Limited
+Kikouks Paok, Ltd
+@kikoukspaokltd
+
+@
+
+Large
+Calculation
+Worth
+
+Building 24
+
+80m²
+700000* 80
+
+Rp. 56000000
+
+Office 24
+
+9m²
+
+700000 * 9
+
+Rp. 6300000
+
+
+Building 24
+80m²
+700000* 80
+Rp. 56000000
+Member:
+1. Muhammad Saleh
+2. Supinah
+3. Silvia Marthalova
+4. Hengki Ardika
+5. Early Puspita
+6. Aldi Reynaldi
+
+Office 24
+9m²
+700000 * 9
+Rp. 6300000
+Attorney; Hengki Ardika
+
+product(x, 31, 36, 27)
+387420489
+3^18
+
+product(x, 27, 36, 31)
+819 628 286 980 801
+819.628 286 980 801*10^12
+T
+
+product(x, 27, 31, 36)
+60466176
+2^10 * 3^10
+
+product(x, 31, 27, 36)
+1
+I
+
+sum(x, 31, 36, 27)
+162
+2 * 3^4
+CLXII
+
+sum(x, 27, 36, 31)
+310
+2 * 5 * 31
+CCCX
+
+
+sum(x, 27, 31, 36)
+180
+2^2 * 3^2 * 5
+CLXXX
+
+
+sum(x, 31, 27, 36)
+0
+
+
+integral(31, 36, 27, x)
+135
+3^3 * 5
+CXXXV
+
+integral(27, 36, 31, x)
+279
+3^2 * 31
+CCLXXIX
+
+integral(27, 31, 36, x)
+144
+2^4 * 3^2
+CXLIV
+
+-
+
+
+Tax World Building Adtous
+WTAB
+World Tax Adtous Building
+
+25+20+1+2
+48
+10
+58
+Brazil 2017
+0
+
+product(x, 27, 31, 1025) + 36
+1 131 408 212 890 661
+1.131 408 212 890 661*10^15
+P
+
+product(x, 27, 31, 1025) * 36
+40 730 695 664 062 500
+40.730 695 664 062 5*10^15
+P
+
+product(x, 27, 31, 1025)^36
+8.517 178 919 468 205 923 216 576 635 392 978 442 971 019 691 777 802 085 532 956 578 131 640 077 714 164 631 350 923 891 634 866 216*10^541
+
+Land/m
+82000 / 80
+5^2 * 41
+Rp. 1025
+
+m²
+494+828
+1322
+
+m
+22+29
+51
+
+(700000 / 24) * 1025
+29895833.(3)/salary
+
+((700000 / 24) * 1025) * 36
+1076250000/wage
+
+eucDist({29895833.(3)}, {1076250000})
+1046354166.(6)/Thunder⚡
+
+crossProduct({0, 0, 0}, {0, 0, 0})
+0
+
+Super/WTAB Net Worth
+(1076250000 * (700000 / 24)) / 1025
+30625000000
+2^6 * 5^10 * 7^2
+
+dotProduct({1076250000}, {29895833.(3)})
+3.2175390625*10^16/Net Worth
+
+arctan(1046354166.(6), 1) arccos(1076250000) arcsin(29895833.(3))
+-89.9999999452425 ln(4.6457607433217*10^-10) ln(59791666.6666666) - 44.9999999726212 i pi ln(4.6457607433217*10^-10)
+34632.5555205085 + 3038.06244206705 i
+34 632.555 520 508 517 113 766 593 146 766 713 838 111 682 194 473 574 217 031 079 986 643 773 039 762 095 377 419 170 746 909 893 9 + 3 038.062 442 067 045 176 031 059 529 444 138 802 569 733 948 175 708 941 594 455 835 665 107 395 866 116 840 602 889 687 341 559 749 i/Worth
+
+
+arctan(1046354166.(6), 1) + arccos(1076250000) + arcsin(29895833.(3))
+((pi)/2) + 89.9999999452425 - i ln(4.6457607433217*10^-10) - i ln(59791666.6666666)
+
+91.570 796 272 037 357 213 995 853 274 536 645 191 208 613 005 553 297 517 700 048 671 895 778 509 231 648 086 869 739 945 512 090 38 + 3.583 518 938 456 110 281 126 007 567 011 278 760 647 940 084 845 820 102 730 067 978 625 819 545 642 276 428 570 613 776 836 587 427 i/Net
+
+
+
+
+15:04, Thu 12 May 2022
+×Ardika's constant
+0.028828188
+7207047/250000000
+
+Income
+0.028828188 * 29895833.(3)
+861842.70375/salary
+
+Outcome
+0.028828188 * 1076250000
+31026337.335/wage
+
+Net Worth Kikouks Paok Bank
+0.028828188 * 1046354166.(6)
+30164494.63125/Properties
+
+Profit
+31026337.335-30164494.63125
+861842.70375
+
+Profitable=TRUE
+Ghenkiard of Draiknehg University College
+£125³=  Rp 1,953,125
+
+University of Aceh Tamiang
+3375÷3 | Rp 1125
+
+University of Profrevha
+4750÷3 | Rp 1,583.33333
+
+Wednesday743ish University College
+6125÷3 | Rp 2,041.66667
+
+The Neuroscience University College
+6250÷3 | Rp 2,083.33333
+
+University College North Sumatera
+7625÷3 | Rp 2,541.66667
+
+University of Indonesia
+9000÷3 | Rp 3,000
+
+University of Profdorha
+10375÷3 | Rp 3,458.33333
+
+United Nations University College
+11750÷3 | Rp 3,917
+
+The University Hengki Ardika Neurodevelopmental
+125³= 1,953,125
+
+Kikouks Paok University College
+125³= 1953125
+
+Rp=£
+£=Rp
+
+861842.70375-861842.70375
+[0]
+
+(31026337.335 - 30164494.63125) / 20000
+£=Rp 43.0921351875
+
+43 - 36
+Rp 7
+
+6250 - 6125
+Rp 125
+
+(30132 - 11750) - 10375
+Rp 8007
+
+((30132 - 11750) - 10375) - 7625
+Rp 382
+
+9000 - 8007
+Rp 993
+
+4750 - 3375
+Rp 1375
+
+30132 - 11750
+Rp 18382
+
+934092 - 861842.70375
+Rp 72249.29625
+
+33627312 - 31026337.33
+Rp 2600974.67
+
+2600974.67 - 1953125
+Rp 647849.67
+
+27*31*36
+Rp. 30132/KPARD
+
+(27 * 31 * 36) * 31
+Rp. 934092/TRIPEDNITCH
+
+1084752 - 934092
+Rp. 150660/G-O-D
+
+(27 * 31 * 36) * 36
+Rp. 1084752/GN·R
+
+(27 * 31 * 36) * 31 * 36
+Rp. 33627312/KKPSE
+
+130 / 43 * 36
+108.837209302326
+
+-/√^*+
+-÷√^×+·
+
+_.•,°
+
+Kikouks Paok Fund¶
+0.028828188 * 30625000000
+882863257.5/WTAB Net Worth
+
+Asset✓
+0.028828188 * 3.2175390625*10^16
+927558209910938/Net Worth
+
+Right Issue©
+0.028828188 * (34632.5555205085171137665931467667138381116821944735742170310799866437730397620953774191707469098939 + 3038.062442067045176031059529444138802569733948175708941594455835665107395866116840602889687341559749 i)
+998.393821465657 + 87.5818352356479 i/worth
+
+Crypto currency®
+0.028828188 * (91.57079627203735721399585327453664519120861300555329751770004867189577850923164808686973994551209038 + 3.583518938456110281126007567011278760647940084845820102730067978625819545642276428570613776836587427 i)
+2.63982013023999 + 0.10330635765937 i/net
+
+NFT (Non Fungible Token)™
+7³= 343
+0.0743/08/01/1986
+
+
+(((0.0743/08)/01)/1986) x y
+(743 x y)/158880000
+
+4.676 485 397 784 491 440 080 563 947 633 434 038 267 875 125 881 168 177 240 684 793 554 884 189 325 276 938 569 989 929 506 545 821*10^−6 x y
+4.67648539778449*10^-6 y
+4.67648539778449*10^-6 x
+(4.67648539778449*10^-6 x^2 y)/2
+(4.67648539778449*10^-6 x y^2)/2
+
+root(2, (((0.0743/08)/01)/1986) x y)
+root(2, 737799 x y)/397200
+
+0.00216251829999 root(2, x y)
+(0.00108125914999 root(2, x y))/x
+(0.00108125914999 root(2, x y))/y
+
+(1.17736288967384*10^-11 x y root(2, 737799 x y))^130.823529411765
+
+(1.011 298 525 233 724 829 130 829 997 789 043 802 098 484 422 506 335 232 551 946 847 263 651 914 167 152 832 037 275 224 158 001 663*10^−8 x y root(2, x y))^130.823 529 411 765
+(196.235294117648 (1.01129852523372*10^-8 x y root(2, x y))^130.823529411765)/x
+(196.235294117648 (1.01129852523372*10^-8 x y root(2, x y))^130.823529411765)/y
+
+arctan((196.235294117648 (1.01129852523372*10^-8 x y root(2, x y))^130.823529411765)/y) cos(((((0.0743/08)/01)/1986) x y)) sin((root(2, (((0.0743/08)/01)/1986) x y)))
+sin(root(2, 737799 x y)/397200) cos((743 x y)/158880000) arctan((196.235294117648 (1.01129852523372*10^-8 x y root(2, x y))^130.823529411765)/y)
+
+
+
+
+(((0.0743/08)/01)/1986) x y
+root(2, (((0.0743/08)/01)/1986) x y)
+(1.17736288967384*10^-11 x y root(2, 737799 x y))^130.823529411765
+
+
+arctan(2015, 169)
+85.2057679333694
+85.205 767 933 369 398 153 214 098 838 468 593 327 038 876 948 501 960 193 167 502 888 793 898 275 445 452 825 203 711 394 343 608 55
+arctan(169, 2015)
+4.7942320666306
+4.794 232 066 630 601 846 785 901 161 531 406 672 961 123 051 498 039 806 832 497 111 206 101 724 554 547 174 796 288 605 656 391 449
+
+OF 36
+2.6748/288/36/71496
+10.33740/1440/180/357480
+
+((arctan(1444, 0) + arccos(1956) + arcsin(2022)) x y)
+90 x y - i x y ln( - root(2, 3825935) + 1956) - i x y ln(17 i root(2, 14147) + 2022 i)
+91.570 796 326 794 896 619 231 321 691 639 751 442 098 584 699 687 552 910 487 472 296 153 908 203 143 104 499 314 017 412 671 058 53 x y - 0.033 185 553 181 782 799 991 248 554 849 739 155 913 389 011 423 194 644 607 342 824 284 121 710 906 095 862 806 461 440 349 986 529 i x y
+
+11 762 805 114 209 967 844 226 414 485 164 470 946 836 460 227 929 475 959 398 494 192 986 225 687 041 309+21 439 590 770 449 208 305 284 699 158 510 181 055 632 719 329 050 067 907 163 193 344+3 656 158 440 062 976
+1.176280511421*10^79
+11 762 805 114 209 989 283 817 184 934 372 776 231 535 618 738 110 531 592 117 823 246 710 291 290 297 629
+
+
+(11762805114209967844226414485164470946836460227929475959398494192986225687041309 + 21439590770449208305284699158510181055632719329050067907163193344 + 3656158440062976) / 27 / 31 = (11762805114209967844226414485164470946836460227929475959398494192986225687041309 + 21439590770449208305284699158510181055632719329050067907163193344 + 3656158440062976) / 31 / 27
+The equation is always true
+
+2022 / 69 / 1956 / 36 / 1444 / 78
+3.694 867 877 794 343 626 906 671 727 241 915 611 014 714 573 755 371 830 918 969 743 555 037 706 731 467 111 274 148 767 926 733 217*10^−9
+
+2022 / 78 / 1956 / 69 / 1444 / 36 = 2022 / 78 / 1956 / 69 / 1444 / 36
+The equation is always true
+
+
+derivate(x, 0, _) * 0 + integral(1955, 1962, 1986, x) + sum(x, 0, 36, 0.028828188) + product(x, 1986, 2022, 2022)
+2.06016780701912*10^122
+2.060 167 807 019 117 769 804 794 985 874 517 930 889 458 154 373 917 882 247 127 602 325 925 024 814 909 844 777 040 141 985 150 675*10^122
+
+
+derivate(x, 0, _) * 0 * integral(1955, 1962, 1986, x) * sum(x, 0, 36, 0.028828188) * product(x, 1986, 2022, 2022)
+0
+
+
+(product(x, 1986, 2022, 2022))^(sum(x, 0, 36, 0.028828188)^(integral(1955, 1962, 1986, x)^(derivate(x, 0, _) * 0)))
+2.91919176592269*10^130
+2.919 191 765 922 689 669 050 652 194 671 464 722 182 893 228 406 537 140 795 905 896 777 142 290 557 582 140 150 668 485 821 088 708*10^130
+
+
+root(2, (derivate(x, 0, _) * 0 + integral(1955, 1962, 1986, x) + sum(x, 0, 36, 0.028828188) + product(x, 1986, 2022, 2022)))
+1.43532846659541*10^61
+14 353 284 665 954 053 911 483 865 903 018 865 851 127 543 908 472 408 593 455 718.388 380 843 796 736 430 738 528 689 272 454 204 07/ISPC ®
+
+
+root(2, (product(x, 1986, 2022, 2022)^(sum(x, 0, 36, 0.028828188)^(integral(1955, 1962, 1986, x)^(derivate(x, 0, _) * 0)))))
+1.70856424108744*10^65
+170 856 424 108 743 703 656 941 013 999 233 768 232 660 652 458 690 531 222 988 115 963.298 367 488 401 834 262 896 451 357 872 207/Cyberspace ©
+
+
+root(2, root(2, (derivate(x, 0, _) * 0 + integral(1955, 1962, 1986, x) + sum(x, 0, 36, 0.028828188) + product(x, 1986, 2022, 2022))^2) + root(2, (product(x, 1986, 2022, 2022)^(sum(x, 0, 36, 0.028828188)^(integral(1955, 1962, 1986, x)^(derivate(x, 0, _) * 0)))))^2)
+1.70856424711638*10^65
+170 856 424 711 638 155 572 041 688 234 141 952 093 030 633 440 152 391 042 203 187 293.376 463 068 706 132 754 769 420 659 280 794/GrnX
+
+arctan(1046354166.(6), 1)
+89.9999999452425
+89.999 999 945 242 460 594 764 531 582 896 893 749 110 028 305 865 744 607 212 576 375 741 870 306 088 543 587 555 722 532 841 031 85
+
+
+n!=(xy)!=age
+G index 17: 1, 0
+Hi index 25: ∆345
+H index 119: [{119+(1989+119)+(1/n!)}]/17; (119 + (1986 + 119) + (1 / (x y)!)) / 17
+(1/(17 (x y)!)) + (2224/17)
+(1/17) ((1/((x y)!)) + 2224)
+(2224 (x y)! + 1)/(17 (x y)!)
+(0.05882352941176/((x y)!)) + 130.823529411765
+(0.05882352941176/((x y)!)) + 130.823529411765
+(0.05882352941176/((x y)!)) + 130.823529411765
+Quotient: 130
+Remainder: n!, (xy)!, Age
+·
+Citation 144: integral(27, 31, 36, x)= 144
+
+Hengki Ardika's Constant
+(119 + (1986 + 119) + (1 / 36!)) / 17
+2224/17
+130.823529411765
+130+14/17
+130
+14
+130-14= 116
+
+30.8
+31
+(x/3)×4=31
+x=31/4/(x/3)
+x = ((31/4)/(x/3))
+x = (root(2, 93)/2)
+x =  - (root(2, 93)/2)
+
+x = 4.82182538049648
+x = -4.82182538049648
+82182538049648
+random * 82182538049648
+20289990046708.3
+root(2, random) * 82182538049648 * 7 mod 20289990046708.3
+1783909739962.8
+
+17 08, August 17
+3909739962=1945
+51 57 48 57 55 51 57 57 54 50 61 49 57 52 53 
+110011 111001 110000 111001 110111 110011 111001 111001 110110 110010 111101 110001 111001 110100 110101 
+63 71 60 71 67 63 71 71 66 62 75 61 71 64 65 
+33 39 30 39 37 33 39 39 36 32 3D 31 39 34 35 
+MzkwOTczOTk2Mj0xOTQ1
+
+Hengki Ardika
+72 101 110 103 107 105 32 65 114 100 105 107 97 
+1001000 1100101 1101110 1100111 1101011 1101001 100000 1000001 1110010 1100100 1101001 1101011 1100001 
+110 145 156 147 153 151 40 101 162 144 151 153 141 
+48 65 6E 67 6B 69 20 41 72 64 69 6B 61 
+SGVuZ2tpIEFyZGlrYQ==
+
+1544-1310
+0234 - 0143
+91
+1:31
+43-31
+12
+Moon 🌝🌒
+
+ID: 1116080801861001
+Company:Kikouks Paok Ltd, Founder and CEO
+Mobile:0831-3080-6076
+Mobile:0831-7225-4333
+Work:0831-4275-8529
+Work:kikoukspaok@gmail.com
+Skype:Hengki Ardika, wednesday743ish
+Hangouts:wednesday743ish@gmail.com
+Tawk:wednesday743ish
+Custom:https://www.github.com/wednesday743ish
+Custom:https://www.instagram.com/kikoukspaokltd
+Custom:https://www.twitter.com/emsieleij
+Custom:https://www.facebook.com/hengki.ardika
+Custom:https://www.angel.co/p/hengki-ardika
+Custom:https://www.linkedin.com/in/hengki-ardika-3abb13216
+Website:https://kikoukspaok.simdif.com
+Website:https://hengkiardika.simdif.com
+Home:Dusun Lalang Alur Cucur Rantau Aceh Tamiang 4A Kualasimpang 24474 Indonesia
+Work:Kp Pertamina Dusun Lalang
+Other:Sempali 4 A Dusun Lalang Alur Cucur Rantau Aceh Tamiang Indonesia 24474
+Birthday:08/01/1986
+🌑🌏
+051617052022
+Tuesday 2022 16:05 17
+Independent
+James Polk
+1845-1849
+
+
+30 days in April
+M·A·R·S
+MARS
+·
+30/4×3= 
+30 / 4 * 3
+45/2
+22.5
+22+1/2
+
+21/6, 20/5, 19/4, 18/3, 17/2, 16/1, 15/0, 14/-1, 13/-2, 12/-3, 11/-4, 10/-5, 9/-6, 8/-7, 7/-8, 6/-9, 5/-10, 4/-11, 3/-12, 2/-13, 1/-14, 0/-15
+0, -1,..-22 
+Greek Russian 
+Kobel/Presledobat
+Greece Russia
+
+Russia Romania
+Great Britain
+
+ΛοθΥΤςΦ ΣΜΒΨΖ
+Lotutsf smbßz
+
+Government/+1/2/Product/date/LSIMODSE/176
+21/6 λ 11Λ
+20/5 ο 12 Ο
+19/4 θ 13 Θ
+18/3 υ 14 Υ
+17/2 τ 15 Τ
+16/1 ς 16 ς
+15/0 φ 17 Φ
+
+Governance/-2/1/Summary/month/MSS/169.587097
+14/-1 σ 18 Σ
+13/-2 μ 19 Μ
+12/-3 β 20 Β
+11/-4 ψ 21 Ψ
+10/-5 ζ 22 Ζ
+
+Professional/0/integral/Year/GrnX- Cyberspace- ISPC- UAEIO- IAIIOT- BODH-CCLA- Plaintiff- Product- Kikouks Paok Limited\Adtous/36- 2022 | 1986
+9/-6 л 23 Л 17
+8/-7 д 24 Д 16 
+7/-8 ж 25 Ж 15
+6/-9 э 26 Э 14
+5/-10 з 27 З 13
+4/-11 щ 28 Щ 12
+3/-12 ш 29 Ш 11
+2/-13 ц 30 Ц 10
+1/-14 й 31 Й 9
+0/-15 ы 32 Ы 8
+-1/-16 я 33 Я 7
+-2/-17 ч 34 Ч 6
+-3/-18 с 35 С 5
+-4/-19 и 36 И 4
+-5/-20 ь 37 Ь 3
+-6/-21 б 38 Б 2
+-7/-22 ю 39 Ю 1
+
+GRN Acme/425.70015/1148.79481/2022
+
+51612582022, Cyberspace ©
+GrnX, 0x116 and 0x000 or 0x130 nand 823529411765 + 0x2
+0xFFFFFFFFFFFFFFCF
+49, Spain
+(Spine Ring Left Eye Ball)²²
+Z engineers
+⚡
+
+
+
+
+Adtous
+Creative Commons Licence Attribution for digitise of philanthropy internet content
+EIMB, Kikouks Paok digital, Philanthropic, Kikouks Paok 0.1
+UAEIO, Processing accessor for clout product WTAB
+ISPC ®, Public Consumer for standardize international
+Cyberspace ©, Digitalis of Object for identification internet
+GrnX,  Eminence production of rights
+BODH, Professional Governance Government
+IAIIOT, Internet of Thing and Artificial Intelligence
+The Most Discernment Production, (TMDP)
+A mediated of talent, profession in certify and verification for social or science creator under EIMB licence and attribution
+
+
+Tripped Nitch
+
+Premiere Profrevha Organisation
+Profrev ®
+Profrevha ™
+Profrevha One
+Profrevha Trademark 743
+Spy Agent Intelligent
+Kikouks Paok One Publication
+Nine Business Market
+GRN Acme
+
+1. University of Aceh Tamiang
+2. University of Profrevha
+3. Wednesday743ish University College
+4. The Neuroscience University College
+5. University College North Sumatera
+6. University of Indonesia
+7. University of Profdorha
+8. Kikouks Paok University College
+9. The University Hengki Ardika Neurodevelopmental
+10. United Nations University College
+11. Ghenkiard of Draiknehg University College
+
+LSIMODSE, London Start Up International Mathematical Olympiad Data Scientists and Enabler (Big Data)
+x / 4 / 2 = x/ (6 / 3 * 4)
+x/4/2=w/3×4
+MSS, Micro Sustainable System (Small Data)
+a²| xwyz= z×y; word, z×y×z; motion, (z×y×z)²; emotion, (z×y×z)³·⁹; MSS
+b²| BODH= H×D; word, H×D×H; motion, (H×D×H)²; emotion, (H×D×H)³·⁹; MSS
+c²| xw=BO
+
+
+Airish
+
+Hengki Ardika
+Wednesday743ish
+Lunar
+Phengkiard Planet
+Plaintiff
+Produk
+Tikibar
+OGRN
+Hengkiardois
+Ghostlink
+Blockchains
+Blockchain
+Production
+
+Kikouks Paok Fund
+Profrevha Bank Central
+Weapon, Roleplay;
+Prenuptial Agreement
+Wednesday743ish Bank
+Principal Agreement
+Etcetera Bank
+
+Decentralization
+Washington Diplomat Capital
+Venture Capital
+Discernment
+Decent
+
+Hengki's Constant
+
+((root(3, 0.028828188^2 * 89.9999999452425^2))) / (x y)^(y x)
+root(3, 6.73162182105182)/((x y)^(x y))
+
+1.888 164 826 615 396 242 618 293 915 756 696 088 050 642 388 083 150 471 623 209 792 060 201 945 284 038 779 283 869 743 125 179 166/((x y)^(x y))
+-1.8881648266154 y (x y)^( - x y) - 1.8881648266154 y (x y)^( - x y) ln(x y)
+-1.8881648266154 x (x y)^( - x y) - 1.8881648266154 x (x y)^( - x y) ln(x y)
+
+
+((root(3, 0.028828188^2 * 89.9999999452425^2))) / 999^333
+1.39537976483779*10^-999 root(3, 6.73162182105182)
+2.63470699173757*10^-999
+2.634 706 991 737 572 306 305 644 098 628 830 741 856 916 971 217 928 155 951 591 011 919 209 738 848 732 601 778 630 369 948 451 98*10^−999
+0
+1.8881648266154
+T
+
+
+root(2, (root(3, 0.028828188^2 * 89.9999999452425^2) / 999^333)^2 + ((119 + (1986 + 119) + (1 / 36!)) / 17)^2)
+130.823529411765
+-130.823529411765
+130.823 529 411 764 705 882 352 941 176 470 588 235 294 117 805 189 427 428 625 669 805 389 156 551 027 367 424 864 622 965 186 949 3
+−130.823 529 411 764 705 882 352 941 176 470 588 235 294 117 805 189 427 428 625 669 805 389 156 551 027 367 424 864 622 965 186 949 3
+130+14/17
+
+
+Hengki Ardika's Constantine
+
+root(2, x^2 + y^2) = 8881648266154
+y = root(2,  - x^2 + 7.88836759236764*10^25)
+y =  - root(2,  - x^2 + 7.88836759236764*10^25)
+x = root(2,  - y^2 + 7.888 367 592 367 64*10^25)
+x =  - root(2,  - y^2 + 7.888 367 592 367 64*10^25)
+
+y = root(2,  - x^2 + 7.88836759236764*10^25)
+y =  - root(2,  - x^2 + 7.88836759236764*10^25)
+y = root(2,  - x^2 + 78.883 675 923 676 354 421 951 716*10^24)
+y =  - root(2,  - x^2 + 78.883 675 923 676 354 421 951 716*10^24)
+
+((119 + (1986 + 119) + (1 / 449!)) / 17) - (1.8881648266154)
+128.935364585149
+128.935 364 585 149 3(05 882 352 941 176 47)
+
+((119 + (1986 + 119) + (1 / 449!)) / 17) - (8881648266154)
+±8881648266023.18
+±8 881 648 266 023.(176 470 588 235 294 1)
+
+Pseudo indefinity
+18-130 | 18/130
+-112/0.1(384615)
+18 - 130 / 18 / 130
+17.9(4)
+323/18
+17+17/18
+
+Indefinity
+root(2, 116^2 + 122^2)
+168.344884092152
+
+Definite
+root(2, (116^2 + 122^2) + 62.8352518^2)
+±179.689367712086
+
+Finite
+Israel
+product(x, 36, 78, 69)
+11 762 805 114 209 967 844 226 414 485 164 470 946 836 460 227 929 475 959 398 494 192 986 225 687 041 309
+11 25thlion
+
+Arab
+product(x, 36, 69, 78)
+21 439 590 770 449 208 305 284 699 158 510 181 055 632 719 329 050 067 907 163 193 344
+21 20thlion
+
+India
+product(x, 69, 78, 36)
+3 656 158 440 062 976
+3 Quadrillion
+
+Herbert\7
+Robert\6
+
+H·²R·⁹
+1945
+2021
+
+42/30
+9.(3)/8
+
+(root(2, (42 / 30 / (7 / 3 * 4) / 8)) * 8881648266154) / 3656158440062976
+0.00033263596087
+
+(root(5, (((root(2, (42 / 30 / (7 / 3 * 4) / 8)) * 8881648266154) / 3656158440062976)^29)))^130.823529411765
+0
+
+(root(5, (((root(2, (42 / 30 / (7 / 3 * 4) / 8)) * 8881648266154) / 3656158440062976)^29)))^49
+3.49660202766081*10^-989
+
+tan(0.00033263596087)
+5.805 592 727 781 747 480 283 531 180 403 580 072 351 152 525 067 816 167 273 971 715 710 767 549 240 702 897 286 190 185 635 682 837*10^−6
+
+
+
+arctan(0.00033263596087, 3.49660202766081*10^-989)
+90
+XC
+
+arctan(3.49660202766081*10^-989, 0.00033263596087)
+6.022 816 604 009 539 308 584 882 223 935 505 408 849 635 675 286 582 153 215 521 581 793 092 518 527 302 787 545 498 713 588 334 76*10^−984
+
+(((G·³H·¹W·⁵)³⁸)³¹⁵·²⁹)= Emitent
+Yugoslavia Yugoslavia Austria Hongkong
+
+·FLIP·
+
+1986
+(64 - 82 - (66/9) - 15 - 4
+ - (133/3)
+-44.(3)/GOD
+-44-1/3)
+
+88-8-1-64-82-66/9-15-4
+8881648266154/Lord
+8881648266154 + 5
+8881648266159/Prince
+8881648266154 + 5 + 38
+8881648266197/King
+
+88
+
+root(2, 88^2 + 98^2)
+131.711 806 608 215 650 881 264 668 191 853 558 103 544 307 574 001 053 936 929 907 126 762 558 240 213 397 361 576 959 106 014 180 7
+
+130-131-132-133*
+3·130.823529411765*0.028828188*8881648266154
+
+130.823529411765 * 0.028828188 * 8881648266154 * 3
+100488886049935
+100 488 886 049 935.440 896 184 323 436 660 84
+
+1004888860499353|6|373[[8]]
+1004888860499923|4|567[[8]]
+1004888860504222|2|222[[2]]
+1111111111111111|1|111[[1]]
+0000000000000000|0|000[[0]]
+
+Unlimited·
+Broadband·
+Cash·
+
+[-`ς]
+
+Example:
+The cc
+• London Start Up International Mathematical Olympiad Data Scientists and Enabler
+Radioactive
+Eminent
+(6*5*6)⁴
+1,049,760,000
+Emitent
+(6.(6) * 6 * 6.(6))^4
+5,056,790,123.45679
+
+• Micro Sustainable System
+5 / 4 / 2 = 5 / (6 / 3 * 4)
+5/3*4
+6.(6)
+Nuclear
+Eminent
+((6 * 5 * 6)^5)
+188,956,800,000
+Emitent
+(6.(6) * 6 * 6.(6))^5
+1,348,477,366,255.14
+Motion eminence*
+
+Constant law:
+There is no unproven remainder of quotient.
+Signature
+sgn(0.028828188) * sgn(89.9999999452425^2)
+Siglum GN·R
+Hengki Ardika
+
+Y= Relative
+X= National International Global
+
+Visa MasterCard Hero
+Cloutier and Relatier 36
+Visatier Mastercardier Heroier 22/27/31
+MasterCard IDR 0/22/27/31/36
+Superhero: Hengki Ardika/banker
+Down decrease ineptitude and up increase ineptitude anonymous Hengki Ardika
+KPARD
+75 80 65 82 68 
+1001011 1010000 1000001 1010010 1000100 
+113 120 101 122 104 
+4B 50 41 52 44 
+S1BBUkQ=
+
+ASCII 100000
+Wednesday743ish Bank/ Bin 
+11000011010100000 
+Profrevha Bank Central/ OCT
+303240
+
+Etcetera Bank/HEX 
+186A0 
+
+6Jqg
+蚠= KPARD
+
+
+
+
+0615=2016
+0616=2017
+0617=2018
+0618=2019
+0619=2020
+0620=2021
+0621=2022
+2023 / 2016 * 0615
+617.13541(6)
+2015 / 2016 * 0615
+614.69494(047619)
+2022 / (2015 / 2016 * 0615) / 614.69494(047619) * (2022 / 2016 * 0615)
+3.30086386597883
+3.300 863 865 978 831 823 119 258 229 261 294 392 401 958 980 706 493 948 055 564 023 920 937 939 129 589 868 637 881 866 753 449 474
+
+
+(((((2022 / 2016) * 0615) / 130.823529411765) * 0.028828188) - 89.9999999452425^2)
+-8099.86406580665
+−8 099.864 065 806 645 972 599 960 874 283 213 254 419 489 904 774 929 041 485 954 064 586 558 838 104 299 811 821 728 311 247 853 69
+
+(((((2022 / 2016) * 0615) / 130.823529411765) * 0.028828188) - 89.9999999452425^2) + 37
+-8062.86406580665
+−8 062.864 065 806 645 972 599 960 874 283 213 254 419 489 904 774 929 041 485 954 064 586 558 838 104 299 811 821 728 311 247 853 69
+
+(((((2022 / 2016) * 0615) / 130.823529411765) * 0.028828188) - 89.9999999452425^2) + 38
+-8061.86406580665
+−8 061.864 065 806 645 972 599 960 874 283 213 254 419 489 904 774 929 041 485 954 064 586 558 838 104 299 811 821 728 311 247 853 69
+
+International 4 April 2021
+Global 30 April 2021
+National 22 June 2021
+
+xw=BO
+w=BO/x / 4 / 2 = x/ (6 / 3 * 4)
+(x/4/2)={(w/3)*4}
+(w/3)=(x/4/2)/4
+w= (x/4/2)/4·3
+BO=x/(x/4/2)/4·3
+DH=•
+
+Discernment
+·
+
+Letter
+278 / 3 * 4
+370.(6)/word biodiversity
+278×277
+77006/word diversity
+
+7706*370.(6)
+2856357.(3)/sentence
+
+2856357.(3)/30
+95211.9111111111/clip
+
+Real letter
+278.52518 / 3 * 4
+371.36690(6)/real word
+
+278.52518 * 278
+77430.00004/real word biodiversity
+
+77430.00004*371.36690(6)
+28754939.5980547/real sentence
+
+28754939.5980547/30
+958497.98660182(3)/clip
+
+
+
+
+
+
+700000 / 24
+29166
+16
+Rp 29150
+
+82000 / 80
+Rp 1025
+
+root(2, ((29150)^2 + (1025)^2))
+29168.0154450041
+Rp 29168
+
+
+
+
+32 / 4 * 3
+24
+/2
+12
+January February March April May June July  August  September  October  November  December
+DOI LUNAR
+5915302022/130.823529411765
+45215887.7580934
+Professor 45215888
+President 45215888+24/45215912
+Prime minister 45215888+23/45215911
+Second Minster 45215888+22/45215910
+Fields Medalist laureate 45215888+21/45215909
+Fields Medalist 45215888+20/45215908
+Governor 45215888+19/45215907
+Professional Teacher Development 45215888+18/45215906
+Founder 45215888+17/45215905
+Owner 45215888+16/45215904
+Director 45215888+15/45215903
+Chief Executive Officer 45215888+14/45215902
+Chief Technology Officer 45215888+13/45215901
+General Marketing Sponsorship 45215888+12/45215900
+Promoter 45215888+11/45215899
+Contender 45215888+10/45215898
+Volunteer (45215888+9)/4/11303974.25
+RRR (45215888+8)/3/15071965.(3)
+Akseleran (45215888+7)/1/45215895
+Senator 45215888+6/45215894
+Regent 45215888+5/45215893
+Civil Leader 45215888+4/45215892
+ Leader 45215888+3/45215891
+Attorney 45215888+2/45215890
+House 45215888+1/45215889
+Adviser 45215888-1/45215887
+Teacher 45215888-2/45215886
+Student 45215888-3/45215885
+Learner 45215888-4/45215884
+Queen (45215888+9)/45215897
+Lady (45215888+8)/45215896
+Princess (45215888+7)/45215895
+Prince (45215888 / 5)/9043177.6
+Crown root(5, 45215888)
+root(5, 45215888) (e)^((2 i pi)/5)
+root(5, 45215888) (e)^((4 i pi)/5)
+root(5, 45215888) (e)^( - ((4 i pi)/5))
+root(5, 45215888) (e)^( - ((2 i pi)/5))
+33.9670799053454
+10.4964049400435 + 32.3046126834969 i
+-27.4799448927162 + 19.965348631802 i
+-27.4799448927162 - 19.965348631802 i
+10.4964049400435 - 32.3046126834969 i
+
+
+👑
+Rp 45,215,888
+£ 2442
+
+·ASCII Converter
+1st on text/Language
+Lord. Prof. Dr. Rev. Hengki Ardika, G.D, LSIMODSE, MSS
+76 111 114 100 46 32 80 114 111 102 46 32 68 114 46 32 82 101 118 46 32 72 101 110 103 107 105 32 65 114 100 105 107 97 44 32 71 46 68 44 32 76 83 73 77 79 68 83 69 44 32 77 83 83 
+1001100 1101111 1110010 1100100 101110 100000 1010000 1110010 1101111 1100110 101110 100000 1000100 1110010 101110 100000 1010010 1100101 1110110 101110 100000 1001000 1100101 1101110 1100111 1101011 1101001 100000 1000001 1110010 1100100 1101001 1101011 1100001 101100 100000 1000111 101110 1000100 101100 100000 1001100 1010011 1001001 1001101 1001111 1000100 1010011 1000101 101100 100000 1001101 1010011 1010011 
+114 157 162 144 56 40 120 162 157 146 56 40 104 162 56 40 122 145 166 56 40 110 145 156 147 153 151 40 101 162 144 151 153 141 54 40 107 56 104 54 40 114 123 111 115 117 104 123 105 54 40 115 123 123 
+4C 6F 72 64 2E 20 50 72 6F 66 2E 20 44 72 2E 20 52 65 76 2E 20 48 65 6E 67 6B 69 20 41 72 64 69 6B 61 2C 20 47 2E 44 2C 20 4C 53 49 4D 4F 44 53 45 2C 20 4D 53 53 
+TG9yZC4gUHJvZi4gRHIuIFJldi4gSGVuZ2tpIEFyZGlrYSwgRy5ELCBMU0lNT0RTRSwgTVNT
+
+2nd on text/Social
+76 111 114 100 46 32 80 114 111 102 46 32 68 114 46 32 82 101 118 46 32 72 101 110 103 107 105 32 65 114 100 105 107 97 44 32 71 46 68 44 32 76 83 73 77 79 68 83 69 44 32 77 83 83 10 55 54 32 49 49 49 32 49 49 52 32 49 48 48 32 52 54 32 51 50 32 56 48 32 49 49 52 32 49 49 49 32 49 48 50 32 52 54 32 51 50 32 54 56 32 49 49 52 32 52 54 32 51 50 32 56 50 32 49 48 49 32 49 49 56 32 52 54 32 51 50 32 55 50 32 49 48 49 32 49 49 48 32 49 48 51 32 49 48 55 32 49 48 53 32 51 50 32 54 53 32 49 49 52 32 49 48 48 32 49 48 53 32 49 48 55 32 57 55 32 52 52 32 51 50 32 55 49 32 52 54 32 54 56 32 52 52 32 51 50 32 55 54 32 56 51 32 55 51 32 55 55 32 55 57 32 54 56 32 56 51 32 54 57 32 52 52 32 51 50 32 55 55 32 56 51 32 56 51 32 10 49 48 48 49 49 48 48 32 49 49 48 49 49 49 49 32 49 49 49 48 48 49 48 32 49 49 48 48 49 48 48 32 49 48 49 49 49 48 32 49 48 48 48 48 48 32 49 48 49 48 48 48 48 32 49 49 49 48 48 49 48 32 49 49 48 49 49 49 49 32 49 49 48 48 49 49 48 32 49 48 49 49 49 48 32 49 48 48 48 48 48 32 49 48 48 48 49 48 48 32 49 49 49 48 48 49 48 32 49 48 49 49 49 48 32 49 48 48 48 48 48 32 49 48 49 48 48 49 48 32 49 49 48 48 49 48 49 32 49 49 49 48 49 49 48 32 49 48 49 49 49 48 32 49 48 48 48 48 48 32 49 48 48 49 48 48 48 32 49 49 48 48 49 48 49 32 49 49 48 49 49 49 48 32 49 49 48 48 49 49 49 32 49 49 48 49 48 49 49 32 49 49 48 49 48 48 49 32 49 48 48 48 48 48 32 49 48 48 48 48 48 49 32 49 49 49 48 48 49 48 32 49 49 48 48 49 48 48 32 49 49 48 49 48 48 49 32 49 49 48 49 48 49 49 32 49 49 48 48 48 48 49 32 49 48 49 49 48 48 32 49 48 48 48 48 48 32 49 48 48 48 49 49 49 32 49 48 49 49 49 48 32 49 48 48 48 49 48 48 32 49 48 49 49 48 48 32 49 48 48 48 48 48 32 49 48 48 49 49 48 48 32 49 48 49 48 48 49 49 32 49 48 48 49 48 48 49 32 49 48 48 49 49 48 49 32 49 48 48 49 49 49 49 32 49 48 48 48 49 48 48 32 49 48 49 48 48 49 49 32 49 48 48 48 49 48 49 32 49 48 49 49 48 48 32 49 48 48 48 48 48 32 49 48 48 49 49 48 49 32 49 48 49 48 48 49 49 32 49 48 49 48 48 49 49 32 10 49 49 52 32 49 53 55 32 49 54 50 32 49 52 52 32 53 54 32 52 48 32 49 50 48 32 49 54 50 32 49 53 55 32 49 52 54 32 53 54 32 52 48 32 49 48 52 32 49 54 50 32 53 54 32 52 48 32 49 50 50 32 49 52 53 32 49 54 54 32 53 54 32 52 48 32 49 49 48 32 49 52 53 32 49 53 54 32 49 52 55 32 49 53 51 32 49 53 49 32 52 48 32 49 48 49 32 49 54 50 32 49 52 52 32 49 53 49 32 49 53 51 32 49 52 49 32 53 52 32 52 48 32 49 48 55 32 53 54 32 49 48 52 32 53 52 32 52 48 32 49 49 52 32 49 50 51 32 49 49 49 32 49 49 53 32 49 49 55 32 49 48 52 32 49 50 51 32 49 48 53 32 53 52 32 52 48 32 49 49 53 32 49 50 51 32 49 50 51 32 10 52 67 32 54 70 32 55 50 32 54 52 32 50 69 32 50 48 32 53 48 32 55 50 32 54 70 32 54 54 32 50 69 32 50 48 32 52 52 32 55 50 32 50 69 32 50 48 32 53 50 32 54 53 32 55 54 32 50 69 32 50 48 32 52 56 32 54 53 32 54 69 32 54 55 32 54 66 32 54 57 32 50 48 32 52 49 32 55 50 32 54 52 32 54 57 32 54 66 32 54 49 32 50 67 32 50 48 32 52 55 32 50 69 32 52 52 32 50 67 32 50 48 32 52 67 32 53 51 32 52 57 32 52 68 32 52 70 32 52 52 32 53 51 32 52 53 32 50 67 32 50 48 32 52 68 32 53 51 32 53 51 32 10 84 71 57 121 90 67 52 103 85 72 74 118 90 105 52 103 82 72 73 117 73 70 74 108 100 105 52 103 83 71 86 117 90 50 116 112 73 69 70 121 90 71 108 114 89 83 119 103 82 121 53 69 76 67 66 77 85 48 108 78 84 48 82 84 82 83 119 103 84 86 78 84 10 10 
+1001100 1101111 1110010 1100100 101110 100000 1010000 1110010 1101111 1100110 101110 100000 1000100 1110010 101110 100000 1010010 1100101 1110110 101110 100000 1001000 1100101 1101110 1100111 1101011 1101001 100000 1000001 1110010 1100100 1101001 1101011 1100001 101100 100000 1000111 101110 1000100 101100 100000 1001100 1010011 1001001 1001101 1001111 1000100 1010011 1000101 101100 100000 1001101 1010011 1010011 1010 110111 110110 100000 110001 110001 110001 100000 110001 110001 110100 100000 110001 110000 110000 100000 110100 110110 100000 110011 110010 100000 111000 110000 100000 110001 110001 110100 100000 110001 110001 110001 100000 110001 110000 110010 100000 110100 110110 100000 110011 110010 100000 110110 111000 100000 110001 110001 110100 100000 110100 110110 100000 110011 110010 100000 111000 110010 100000 110001 110000 110001 100000 110001 110001 111000 100000 110100 110110 100000 110011 110010 100000 110111 110010 100000 110001 110000 110001 100000 110001 110001 110000 100000 110001 110000 110011 100000 110001 110000 110111 100000 110001 110000 110101 100000 110011 110010 100000 110110 110101 100000 110001 110001 110100 100000 110001 110000 110000 100000 110001 110000 110101 100000 110001 110000 110111 100000 111001 110111 100000 110100 110100 100000 110011 110010 100000 110111 110001 100000 110100 110110 100000 110110 111000 100000 110100 110100 100000 110011 110010 100000 110111 110110 100000 111000 110011 100000 110111 110011 100000 110111 110111 100000 110111 111001 100000 110110 111000 100000 111000 110011 100000 110110 111001 100000 110100 110100 100000 110011 110010 100000 110111 110111 100000 111000 110011 100000 111000 110011 100000 1010 110001 110000 110000 110001 110001 110000 110000 100000 110001 110001 110000 110001 110001 110001 110001 100000 110001 110001 110001 110000 110000 110001 110000 100000 110001 110001 110000 110000 110001 110000 110000 100000 110001 110000 110001 110001 110001 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110001 110000 110000 110000 110000 100000 110001 110001 110001 110000 110000 110001 110000 100000 110001 110001 110000 110001 110001 110001 110001 100000 110001 110001 110000 110000 110001 110001 110000 100000 110001 110000 110001 110001 110001 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110000 110000 110001 110000 110000 100000 110001 110001 110001 110000 110000 110001 110000 100000 110001 110000 110001 110001 110001 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110001 110000 110000 110001 110000 100000 110001 110001 110000 110000 110001 110000 110001 100000 110001 110001 110001 110000 110001 110001 110000 100000 110001 110000 110001 110001 110001 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110000 110001 110000 110000 110000 100000 110001 110001 110000 110000 110001 110000 110001 100000 110001 110001 110000 110001 110001 110001 110000 100000 110001 110001 110000 110000 110001 110001 110001 100000 110001 110001 110000 110001 110000 110001 110001 100000 110001 110001 110000 110001 110000 110000 110001 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110000 110000 110000 110000 110001 100000 110001 110001 110001 110000 110000 110001 110000 100000 110001 110001 110000 110000 110001 110000 110000 100000 110001 110001 110000 110001 110000 110000 110001 100000 110001 110001 110000 110001 110000 110001 110001 100000 110001 110001 110000 110000 110000 110000 110001 100000 110001 110000 110001 110001 110000 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110000 110000 110001 110001 110001 100000 110001 110000 110001 110001 110001 110000 100000 110001 110000 110000 110000 110001 110000 110000 100000 110001 110000 110001 110001 110000 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110000 110001 110001 110000 110000 100000 110001 110000 110001 110000 110000 110001 110001 100000 110001 110000 110000 110001 110000 110000 110001 100000 110001 110000 110000 110001 110001 110000 110001 100000 110001 110000 110000 110001 110001 110001 110001 100000 110001 110000 110000 110000 110001 110000 110000 100000 110001 110000 110001 110000 110000 110001 110001 100000 110001 110000 110000 110000 110001 110000 110001 100000 110001 110000 110001 110001 110000 110000 100000 110001 110000 110000 110000 110000 110000 100000 110001 110000 110000 110001 110001 110000 110001 100000 110001 110000 110001 110000 110000 110001 110001 100000 110001 110000 110001 110000 110000 110001 110001 100000 1010 110001 110001 110100 100000 110001 110101 110111 100000 110001 110110 110010 100000 110001 110100 110100 100000 110101 110110 100000 110100 110000 100000 110001 110010 110000 100000 110001 110110 110010 100000 110001 110101 110111 100000 110001 110100 110110 100000 110101 110110 100000 110100 110000 100000 110001 110000 110100 100000 110001 110110 110010 100000 110101 110110 100000 110100 110000 100000 110001 110010 110010 100000 110001 110100 110101 100000 110001 110110 110110 100000 110101 110110 100000 110100 110000 100000 110001 110001 110000 100000 110001 110100 110101 100000 110001 110101 110110 100000 110001 110100 110111 100000 110001 110101 110011 100000 110001 110101 110001 100000 110100 110000 100000 110001 110000 110001 100000 110001 110110 110010 100000 110001 110100 110100 100000 110001 110101 110001 100000 110001 110101 110011 100000 110001 110100 110001 100000 110101 110100 100000 110100 110000 100000 110001 110000 110111 100000 110101 110110 100000 110001 110000 110100 100000 110101 110100 100000 110100 110000 100000 110001 110001 110100 100000 110001 110010 110011 100000 110001 110001 110001 100000 110001 110001 110101 100000 110001 110001 110111 100000 110001 110000 110100 100000 110001 110010 110011 100000 110001 110000 110101 100000 110101 110100 100000 110100 110000 100000 110001 110001 110101 100000 110001 110010 110011 100000 110001 110010 110011 100000 1010 110100 1000011 100000 110110 1000110 100000 110111 110010 100000 110110 110100 100000 110010 1000101 100000 110010 110000 100000 110101 110000 100000 110111 110010 100000 110110 1000110 100000 110110 110110 100000 110010 1000101 100000 110010 110000 100000 110100 110100 100000 110111 110010 100000 110010 1000101 100000 110010 110000 100000 110101 110010 100000 110110 110101 100000 110111 110110 100000 110010 1000101 100000 110010 110000 100000 110100 111000 100000 110110 110101 100000 110110 1000101 100000 110110 110111 100000 110110 1000010 100000 110110 111001 100000 110010 110000 100000 110100 110001 100000 110111 110010 100000 110110 110100 100000 110110 111001 100000 110110 1000010 100000 110110 110001 100000 110010 1000011 100000 110010 110000 100000 110100 110111 100000 110010 1000101 100000 110100 110100 100000 110010 1000011 100000 110010 110000 100000 110100 1000011 100000 110101 110011 100000 110100 111001 100000 110100 1000100 100000 110100 1000110 100000 110100 110100 100000 110101 110011 100000 110100 110101 100000 110010 1000011 100000 110010 110000 100000 110100 1000100 100000 110101 110011 100000 110101 110011 100000 1010 1010100 1000111 111001 1111001 1011010 1000011 110100 1100111 1010101 1001000 1001010 1110110 1011010 1101001 110100 1100111 1010010 1001000 1001001 1110101 1001001 1000110 1001010 1101100 1100100 1101001 110100 1100111 1010011 1000111 1010110 1110101 1011010 110010 1110100 1110000 1001001 1000101 1000110 1111001 1011010 1000111 1101100 1110010 1011001 1010011 1110111 1100111 1010010 1111001 110101 1000101 1001100 1000011 1000010 1001101 1010101 110000 1101100 1001110 1010100 110000 1010010 1010100 1010010 1010011 1110111 1100111 1010100 1010110 1001110 1010100 1010 1010 
+114 157 162 144 56 40 120 162 157 146 56 40 104 162 56 40 122 145 166 56 40 110 145 156 147 153 151 40 101 162 144 151 153 141 54 40 107 56 104 54 40 114 123 111 115 117 104 123 105 54 40 115 123 123 12 67 66 40 61 61 61 40 61 61 64 40 61 60 60 40 64 66 40 63 62 40 70 60 40 61 61 64 40 61 61 61 40 61 60 62 40 64 66 40 63 62 40 66 70 40 61 61 64 40 64 66 40 63 62 40 70 62 40 61 60 61 40 61 61 70 40 64 66 40 63 62 40 67 62 40 61 60 61 40 61 61 60 40 61 60 63 40 61 60 67 40 61 60 65 40 63 62 40 66 65 40 61 61 64 40 61 60 60 40 61 60 65 40 61 60 67 40 71 67 40 64 64 40 63 62 40 67 61 40 64 66 40 66 70 40 64 64 40 63 62 40 67 66 40 70 63 40 67 63 40 67 67 40 67 71 40 66 70 40 70 63 40 66 71 40 64 64 40 63 62 40 67 67 40 70 63 40 70 63 40 12 61 60 60 61 61 60 60 40 61 61 60 61 61 61 61 40 61 61 61 60 60 61 60 40 61 61 60 60 61 60 60 40 61 60 61 61 61 60 40 61 60 60 60 60 60 40 61 60 61 60 60 60 60 40 61 61 61 60 60 61 60 40 61 61 60 61 61 61 61 40 61 61 60 60 61 61 60 40 61 60 61 61 61 60 40 61 60 60 60 60 60 40 61 60 60 60 61 60 60 40 61 61 61 60 60 61 60 40 61 60 61 61 61 60 40 61 60 60 60 60 60 40 61 60 61 60 60 61 60 40 61 61 60 60 61 60 61 40 61 61 61 60 61 61 60 40 61 60 61 61 61 60 40 61 60 60 60 60 60 40 61 60 60 61 60 60 60 40 61 61 60 60 61 60 61 40 61 61 60 61 61 61 60 40 61 61 60 60 61 61 61 40 61 61 60 61 60 61 61 40 61 61 60 61 60 60 61 40 61 60 60 60 60 60 40 61 60 60 60 60 60 61 40 61 61 61 60 60 61 60 40 61 61 60 60 61 60 60 40 61 61 60 61 60 60 61 40 61 61 60 61 60 61 61 40 61 61 60 60 60 60 61 40 61 60 61 61 60 60 40 61 60 60 60 60 60 40 61 60 60 60 61 61 61 40 61 60 61 61 61 60 40 61 60 60 60 61 60 60 40 61 60 61 61 60 60 40 61 60 60 60 60 60 40 61 60 60 61 61 60 60 40 61 60 61 60 60 61 61 40 61 60 60 61 60 60 61 40 61 60 60 61 61 60 61 40 61 60 60 61 61 61 61 40 61 60 60 60 61 60 60 40 61 60 61 60 60 61 61 40 61 60 60 60 61 60 61 40 61 60 61 61 60 60 40 61 60 60 60 60 60 40 61 60 60 61 61 60 61 40 61 60 61 60 60 61 61 40 61 60 61 60 60 61 61 40 12 61 61 64 40 61 65 67 40 61 66 62 40 61 64 64 40 65 66 40 64 60 40 61 62 60 40 61 66 62 40 61 65 67 40 61 64 66 40 65 66 40 64 60 40 61 60 64 40 61 66 62 40 65 66 40 64 60 40 61 62 62 40 61 64 65 40 61 66 66 40 65 66 40 64 60 40 61 61 60 40 61 64 65 40 61 65 66 40 61 64 67 40 61 65 63 40 61 65 61 40 64 60 40 61 60 61 40 61 66 62 40 61 64 64 40 61 65 61 40 61 65 63 40 61 64 61 40 65 64 40 64 60 40 61 60 67 40 65 66 40 61 60 64 40 65 64 40 64 60 40 61 61 64 40 61 62 63 40 61 61 61 40 61 61 65 40 61 61 67 40 61 60 64 40 61 62 63 40 61 60 65 40 65 64 40 64 60 40 61 61 65 40 61 62 63 40 61 62 63 40 12 64 103 40 66 106 40 67 62 40 66 64 40 62 105 40 62 60 40 65 60 40 67 62 40 66 106 40 66 66 40 62 105 40 62 60 40 64 64 40 67 62 40 62 105 40 62 60 40 65 62 40 66 65 40 67 66 40 62 105 40 62 60 40 64 70 40 66 65 40 66 105 40 66 67 40 66 102 40 66 71 40 62 60 40 64 61 40 67 62 40 66 64 40 66 71 40 66 102 40 66 61 40 62 103 40 62 60 40 64 67 40 62 105 40 64 64 40 62 103 40 62 60 40 64 103 40 65 63 40 64 71 40 64 104 40 64 106 40 64 64 40 65 63 40 64 65 40 62 103 40 62 60 40 64 104 40 65 63 40 65 63 40 12 124 107 71 171 132 103 64 147 125 110 112 166 132 151 64 147 122 110 111 165 111 106 112 154 144 151 64 147 123 107 126 165 132 62 164 160 111 105 106 171 132 107 154 162 131 123 167 147 122 171 65 105 114 103 102 115 125 60 154 116 124 60 122 124 122 123 167 147 124 126 116 124 12 12 
+4C 6F 72 64 2E 20 50 72 6F 66 2E 20 44 72 2E 20 52 65 76 2E 20 48 65 6E 67 6B 69 20 41 72 64 69 6B 61 2C 20 47 2E 44 2C 20 4C 53 49 4D 4F 44 53 45 2C 20 4D 53 53 A 37 36 20 31 31 31 20 31 31 34 20 31 30 30 20 34 36 20 33 32 20 38 30 20 31 31 34 20 31 31 31 20 31 30 32 20 34 36 20 33 32 20 36 38 20 31 31 34 20 34 36 20 33 32 20 38 32 20 31 30 31 20 31 31 38 20 34 36 20 33 32 20 37 32 20 31 30 31 20 31 31 30 20 31 30 33 20 31 30 37 20 31 30 35 20 33 32 20 36 35 20 31 31 34 20 31 30 30 20 31 30 35 20 31 30 37 20 39 37 20 34 34 20 33 32 20 37 31 20 34 36 20 36 38 20 34 34 20 33 32 20 37 36 20 38 33 20 37 33 20 37 37 20 37 39 20 36 38 20 38 33 20 36 39 20 34 34 20 33 32 20 37 37 20 38 33 20 38 33 20 A 31 30 30 31 31 30 30 20 31 31 30 31 31 31 31 20 31 31 31 30 30 31 30 20 31 31 30 30 31 30 30 20 31 30 31 31 31 30 20 31 30 30 30 30 30 20 31 30 31 30 30 30 30 20 31 31 31 30 30 31 30 20 31 31 30 31 31 31 31 20 31 31 30 30 31 31 30 20 31 30 31 31 31 30 20 31 30 30 30 30 30 20 31 30 30 30 31 30 30 20 31 31 31 30 30 31 30 20 31 30 31 31 31 30 20 31 30 30 30 30 30 20 31 30 31 30 30 31 30 20 31 31 30 30 31 30 31 20 31 31 31 30 31 31 30 20 31 30 31 31 31 30 20 31 30 30 30 30 30 20 31 30 30 31 30 30 30 20 31 31 30 30 31 30 31 20 31 31 30 31 31 31 30 20 31 31 30 30 31 31 31 20 31 31 30 31 30 31 31 20 31 31 30 31 30 30 31 20 31 30 30 30 30 30 20 31 30 30 30 30 30 31 20 31 31 31 30 30 31 30 20 31 31 30 30 31 30 30 20 31 31 30 31 30 30 31 20 31 31 30 31 30 31 31 20 31 31 30 30 30 30 31 20 31 30 31 31 30 30 20 31 30 30 30 30 30 20 31 30 30 30 31 31 31 20 31 30 31 31 31 30 20 31 30 30 30 31 30 30 20 31 30 31 31 30 30 20 31 30 30 30 30 30 20 31 30 30 31 31 30 30 20 31 30 31 30 30 31 31 20 31 30 30 31 30 30 31 20 31 30 30 31 31 30 31 20 31 30 30 31 31 31 31 20 31 30 30 30 31 30 30 20 31 30 31 30 30 31 31 20 31 30 30 30 31 30 31 20 31 30 31 31 30 30 20 31 30 30 30 30 30 20 31 30 30 31 31 30 31 20 31 30 31 30 30 31 31 20 31 30 31 30 30 31 31 20 A 31 31 34 20 31 35 37 20 31 36 32 20 31 34 34 20 35 36 20 34 30 20 31 32 30 20 31 36 32 20 31 35 37 20 31 34 36 20 35 36 20 34 30 20 31 30 34 20 31 36 32 20 35 36 20 34 30 20 31 32 32 20 31 34 35 20 31 36 36 20 35 36 20 34 30 20 31 31 30 20 31 34 35 20 31 35 36 20 31 34 37 20 31 35 33 20 31 35 31 20 34 30 20 31 30 31 20 31 36 32 20 31 34 34 20 31 35 31 20 31 35 33 20 31 34 31 20 35 34 20 34 30 20 31 30 37 20 35 36 20 31 30 34 20 35 34 20 34 30 20 31 31 34 20 31 32 33 20 31 31 31 20 31 31 35 20 31 31 37 20 31 30 34 20 31 32 33 20 31 30 35 20 35 34 20 34 30 20 31 31 35 20 31 32 33 20 31 32 33 20 A 34 43 20 36 46 20 37 32 20 36 34 20 32 45 20 32 30 20 35 30 20 37 32 20 36 46 20 36 36 20 32 45 20 32 30 20 34 34 20 37 32 20 32 45 20 32 30 20 35 32 20 36 35 20 37 36 20 32 45 20 32 30 20 34 38 20 36 35 20 36 45 20 36 37 20 36 42 20 36 39 20 32 30 20 34 31 20 37 32 20 36 34 20 36 39 20 36 42 20 36 31 20 32 43 20 32 30 20 34 37 20 32 45 20 34 34 20 32 43 20 32 30 20 34 43 20 35 33 20 34 39 20 34 44 20 34 46 20 34 34 20 35 33 20 34 35 20 32 43 20 32 30 20 34 44 20 35 33 20 35 33 20 A 54 47 39 79 5A 43 34 67 55 48 4A 76 5A 69 34 67 52 48 49 75 49 46 4A 6C 64 69 34 67 53 47 56 75 5A 32 74 70 49 45 46 79 5A 47 6C 72 59 53 77 67 52 79 35 45 4C 43 42 4D 55 30 6C 4E 54 30 52 54 52 53 77 67 54 56 4E 54 A A 
+TG9yZC4gUHJvZi4gRHIuIFJldi4gSGVuZ2tpIEFyZGlrYSwgRy5ELCBMU0lNT0RTRSwgTVNTCjc2
+IDExMSAxMTQgMTAwIDQ2IDMyIDgwIDExNCAxMTEgMTAyIDQ2IDMyIDY4IDExNCA0NiAzMiA4MiAx
+MDEgMTE4IDQ2IDMyIDcyIDEwMSAxMTAgMTAzIDEwNyAxMDUgMzIgNjUgMTE0IDEwMCAxMDUgMTA3
+IDk3IDQ0IDMyIDcxIDQ2IDY4IDQ0IDMyIDc2IDgzIDczIDc3IDc5IDY4IDgzIDY5IDQ0IDMyIDc3
+IDgzIDgzIAoxMDAxMTAwIDExMDExMTEgMTExMDAxMCAxMTAwMTAwIDEwMTExMCAxMDAwMDAgMTAx
+MDAwMCAxMTEwMDEwIDExMDExMTEgMTEwMDExMCAxMDExMTAgMTAwMDAwIDEwMDAxMDAgMTExMDAx
+MCAxMDExMTAgMTAwMDAwIDEwMTAwMTAgMTEwMDEwMSAxMTEwMTEwIDEwMTExMCAxMDAwMDAgMTAw
+MTAwMCAxMTAwMTAxIDExMDExMTAgMTEwMDExMSAxMTAxMDExIDExMDEwMDEgMTAwMDAwIDEwMDAw
+MDEgMTExMDAxMCAxMTAwMTAwIDExMDEwMDEgMTEwMTAxMSAxMTAwMDAxIDEwMTEwMCAxMDAwMDAg
+MTAwMDExMSAxMDExMTAgMTAwMDEwMCAxMDExMDAgMTAwMDAwIDEwMDExMDAgMTAxMDAxMSAxMDAx
+MDAxIDEwMDExMDEgMTAwMTExMSAxMDAwMTAwIDEwMTAwMTEgMTAwMDEwMSAxMDExMDAgMTAwMDAw
+IDEwMDExMDEgMTAxMDAxMSAxMDEwMDExIAoxMTQgMTU3IDE2MiAxNDQgNTYgNDAgMTIwIDE2MiAx
+NTcgMTQ2IDU2IDQwIDEwNCAxNjIgNTYgNDAgMTIyIDE0NSAxNjYgNTYgNDAgMTEwIDE0NSAxNTYg
+MTQ3IDE1MyAxNTEgNDAgMTAxIDE2MiAxNDQgMTUxIDE1MyAxNDEgNTQgNDAgMTA3IDU2IDEwNCA1
+NCA0MCAxMTQgMTIzIDExMSAxMTUgMTE3IDEwNCAxMjMgMTA1IDU0IDQwIDExNSAxMjMgMTIzIAo0
+QyA2RiA3MiA2NCAyRSAyMCA1MCA3MiA2RiA2NiAyRSAyMCA0NCA3MiAyRSAyMCA1MiA2NSA3NiAy
+RSAyMCA0OCA2NSA2RSA2NyA2QiA2OSAyMCA0MSA3MiA2NCA2OSA2QiA2MSAyQyAyMCA0NyAyRSA0
+NCAyQyAyMCA0QyA1MyA0OSA0RCA0RiA0NCA1MyA0NSAyQyAyMCA0RCA1MyA1MyAKVEc5eVpDNGdV
+SEp2Wmk0Z1JISXVJRkpsZGk0Z1NHVnVaMnRwSUVGeVpHbHJZU3dnUnk1RUxDQk1VMGxOVDBSVFJT
+d2dUVk5U
+
+\3rd on Base64, *Lord. Prof. Dr. Rev. Hengki Ardika, G.D, LSIMODSE, MSS/Science
+.>^wHؤh`H
+!
+I.]u׍tӎ5׍u]6u㎷͵]u۽]u]7Nӝu]4Nuӿ{^:8n~78n7M5M5Mu]uM5]t]4MuMtM4MtM5]4Mu]u]t]tMuMtM4M4M5]4Mt]tM4MtM5]t]5]t]5]u]4M5MtMuMt]t]t]4]uMt]u]4]4M5M4]uM5]t]4]5MuMt]uM4]5M5M4]4]uMuMtMt]5M5M4]4]4Mt]uMt]t]t]4]uM4M5]4]tMt]5M5M4]4]5Mt]u]4]u^{׭zMv^מzMt^4mz랸]t׎ux^wםx]5׭y^w׍y5ӾzN95׍v]u^u׽t]Ny5םv].nMN^MMnפּN<랄뾁ݴ^뎽-㽄㍂N~=>w㝂N~wLord. Prof. Dr. Rev. Hengki Ardika, G.D, LSIMODSE, MSS
+
+3003
+51 48 48 51 
+110011 110000 110000 110011 
+63 60 60 63 
+33 30 30 33 
+MzAwMw==
+
+3003+2
+51 48 48 51 43 50 
+110011 110000 110000 110011 101011 110010 
+63 60 60 63 53 62 
+33 30 30 33 2B 32 
+MzAwMysy
+
+DNS\1\3
+Meta\3\4
+HTML\4\5
+
+Government\2\5
+Governance\1\4
+Professional\0\3
+
+root(2, 24^2 + 24^2)
+24 root(2, 2)
+33.9411254969543
+
+root(2, 80^2 - 24^2)
+8 root(2, 91)
+76.3151361133557
+
+root(2, 80^2 + 24^2)
+83.5224520712844
+
+
+1 / 3 / 3 / 4 / 4 / 5 / 2/ 5 / 1 / 4
+3.472(2)*10^-5
+IP/API
+
+openpgp4fpr:7f313be50d0458d5ddf6d339b9e6625a814459f1
+
+
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mQGNBGKBFaYBDADFCUtjPfHUzX8roejxaZKFTxwgh1gra9DVCrQfdrRmH9Fn8aUl
+iumOS7cUKr1SOaocVbPbFbk6MYRQwmuyinqdYdCX+dogxJs/hPw2sga/B0KAHL51
+jCbUGXukJgOxGpd4ew5Gc9AmLSqlXkyMUPyDL0rbc0bIjZ3XzqenFFwTe7PY9ARZ
+3irQzBQVXeEHYnbgI05F5XGMg3H2fd9757uBBT60JRh/JIWAjqlkKwgyKMHHh7T6
+HzCHFfrzGtg1YErrQNRqP/H8gc9F5PFSUZCX3ee+Vl5dRfvL+ciugJgQ+xdqWiIz
+KbmEV1ZPn/aRkO9Howa9OaADEQ2xS24D4aXDLs1HLNgOeUy7zH7wP0URhVVqUuFC
+mTryOPsfKgseDMkCIkQ/M/xQcJ/RjnFyTq78oSbO+C0BF92d40DrwG4fRCWDFUoH
+UgL3evyd38GWOjk/oYurZKYvoruejAYzotfUP+O/q8OvtEwbf006ECnYeS1cMslH
+9WAbQE/1URhNBJUAEQEAAbQpSGVuZ2tpIEFyZGlrYSA8d2VkbmVzZGF5NzQzaXNo
+QGdtYWlsLmNvbT6JAbAEEwEKABoECwkIBwIVCgIWAQIZAQWCYoEVpgKeAQKbAwAK
+CRC55mJagURZ8QHSC/oCl6QZR8x5vMy5I+bl2XomPCaIezTvgoE7mNlSh7n9eL3B
+lgMoqZ7to/5Yjud2N17vSSeMpToVbkOhgeUdkQQaeBUyCvsNP6fYL0oUquVE5Z4a
+cTu/qRkvh6SMkXDSUhE5muybjPdHjpFDLPN2gD2mpUY9C91UNmkI1kJekFik/sQV
+gLe+NjY74GpoohqK8PK0qqlzTsKPLA6Kos+uUv1IYM/tZHzsltlXEg+54WjYa/b7
+a7V5lI98dams3CjQ0COpb68112OTxDaIMRdi5UUt56G7Mhs8Gfv0OAR3UJXSN7Bs
+urhdPdDyUWr/ZSiQ82yXXjiLUsTijApq38PmTu8aQQUQ5/lfjdYSrR+OazDqit8r
+lWLKDrerA6egh8Evb/RQ0pZNXKKzWhw8zJK4OyPWppHfONV8n2T3pMMJVl2IHrt6
+e/GAAUWEfnzTTFAsz/7dfw2AsHwpxyE7RxFUn5VhhuticPA5qXzEWmL9N6W2YEPR
+rP/Ed4A0c0wzP6G6jKyJAZwEEAEKAAYFAmKBHkwACgkQ41YsKxEDlzR5tgv/VLYb
+tHOG/xX8QV6KXIwhAfgqFaKVZAC5fA2Pn3vQPcqEm/ylgEHQHjdhPfNW9n1RJLZl
+UeWYQUL7aYac3ZR5cfP4PBEpRTfVZbY6v3WMU9Au1u58ZVCHjH92AvL4/YdQuKfT
+NsvY/hcVx+ffkF8NQbar548M5JJ/M4Y8WTullUvDS2xODfF2C+ad6VYSieFIbH//
+LoOUtmLtz2suJPejImKH6CBYwIL4E7SYREnoDSIH09jUB9bvvckWsOMYgPE8vXgw
+lmQ89LpcyD+9n6pHPcPsBUhAaitY3REkbUnDyXJ6PE0lVqwWJfjDGc60Vo7JHiGK
+ixcImeq4c+/hPOlcj/sv2ovoZgAcv2hWiqln/45yOgVlvJENX3kx29hnfhbdbpNT
+8Z9JUckV3QRmZeAmvCPP2pMFznjUXt3NvEjQR2Y7qFqoduLMP7KuueByILIvW3mL
+yreT4E3tHmpWb4Ip2x6S6H99tdsfGh7Zq4QbiEy/9bhazR71S6dzG7JPhCbhuQGN
+BGKBFaYBDADAbzGB5plTqc5txrV9UDBgbqITrvHy2pts6Oi/xPjuLDJU6YF37EWj
+3EOavDVTkSIlU8yRRMhakKJ/ia5ahwWRbnfDG0bw2kGu3FPpPdv6S7MWfyETSI5m
+Z0tx+KufiSLi0APLK4ZIvNx4Y0C6hes96rvqAgCEgwSoq4xKm7l4w0eRugpUOQ57
+6yKKWkscPwBdprVOdQU+961sjyeuRo1G9sGLgrz+8t52ISqOuB6W16lnJwCXRFJ/
+ldLHa4C4PQFmPbnHnx7fQmGXvpdn43JVEf6Ro88xAW2Lpg2Yii4L5lBxjruuYELs
+p+Sta2fv5uc7b7G+gWJoTvia6BU1oS6f+F3C2IZm8KVoem+BiG4wEH5vfGGco3VI
+ZnjSmBbXnG0hylvflYhdq4BcvZWFxvJAtqytijBzckj8E0fnqiud+LUAxBTx/poF
+c5QkfPyYQNzzzINqA0lP+bLJeKOsTcqqvW2jEUFusSFZ2sSex1Hbf1JvZ23pQ0Fz
+ci+vJFvVxzkAEQEAAYkBtgQYAQoACQWCYoEVpgKbDAAhCRC55mJagURZ8RYhBH8x
+O+UNBFjV3fbTObnmYlqBRFnxs4UL/jkZ3wembpQGWaUJKdroP1Up724XX2AhaSrr
+Mq7b9jvU9thfa0T+ViP79c/B2URVYY+eB4Ve+tRQyiR8Tnn1uAnkXQtEl836YeIP
+W+cQ7CqnCX0WapG1c6qTGZp/hwEydNE+F6v3S78bx0Upj10waZrTuGfQQlk5z64/
+/YTDamHcySabfjny7YH7YB3X4ZsBRvtQ7IU38MiYNGoUPy4qYrGwd2xlnfB6XH
+hTEZdRr2QHHyEgCmDpIBdGNebpXr923xyGaEdYP6SMtyi0Or6p4HTueApOx6rRSD
+GnAMpSa2fLzy+WxncgZZe3dgzzDcm2Gg2Zr69u8TxPFX1JZEPutYOW6++8IWj5Bk
+xLBH4F5mFsQYgmGMFcQSHjK7PPdwcdldMcdZCjh50+sxO/2ecU8kALDyMHf8Slfl
+L+T98xHrZfkimTQxuvLyNlX/FInUCghS7J/eadTJUXI9pRyOlTesDGoiFXcaJbEq
+pqYMEB3QPTx8wqHIdgyUBM67c3gqbQ==
+=wEd8
+-----END PGP PUBLIC KEY BLOCK-----
+
+1 3 3 4 4 5 2 5 1 4 0 3 
+1 11 11 100 100 101 10 101 1 100 0 11 
+1 3 3 4 4 5 2 5 1 4 0 3
+1 3 3 4 4 5 2 5 1 4 0 3
+AQMDBAQFAgUBBAAD
+쭣
+12383800163 
+1011100010001000011100101101100011 
+134210345543
+2E221CB63 
+7K2j
+
+뢈
+47240 
+1011100010001000 
+134210
+B888 
+66KI
+
+HENGKI ARDIKA constant/Business
+130/0/028828188
+eucDist({130}, {028828188})
+28828058
+2 * 7 * 83 * 24809
+
+HENGKI ARDIKA constant/Personal
+1.8881648266154/823529411765
+2.292 771 575 175 024 010 151 723 205 710 660 098 855 103 335 678 980 320 237 257 507 028 486 693 747 489 826 180 804 467 919 221 141*10^−12
+0
+1.8881648266154
+HENGKI ARDIKA constant/Secret
+0.8881648266154/452425
+1.963 120 576 041 111 786 483 947 615 626 899 486 102 668 950 654 804 663 756 423 716 638 116 814 941 703 044 703 542 023 539 813 229*10^−6
+0
+0.8881648266154
+
+
+
+International 4 April 2021/Profrev ®
+Global 30 April 2021/Super Airish
+National 22 June 2021/Kikouks Paok, Limited- Profrevha ™· Micro Sustainable System· Simple Different Indonesia· LSIMODSE and GRN Acme
+
+
+Hengki Ardika
+
+130.823529411765
+derivate(x, 130.823529411765, 130.823529411765)
+
+Global
+International
+National
+
+Business
+Personal
+Secret
+
+product(x, 3.472(2)*10^-5, 0.028828188, 130.823529411765)
+130.823 529 411 765
+sum(x, 3.472(2)*10^-5, 0.028828188, 130.823529411765)
+130.823 529 411 765
+integral(3.472(2)*10^-5, 0.028828188, 130.823529411765, x)
+3.76686281704576
+
+
+
+Syndicate/3.76686281704576/cloud
+10 51 46 55 54 54 56 54 50 56 49 55 48 52 53 55 54 
+1010 110011 101110 110111 110110 110110 111000 110110 110010 111000 110001 110111 110000 110100 110101 110111 110110 
+12 63 56 67 66 66 70 66 62 70 61 67 60 64 65 67 66 
+A 33 2E 37 36 36 38 36 32 38 31 37 30 34 35 37 36 
+CjMuNzY2ODYyODE3MDQ1NzY=
+
+
+
+
+
+
+
+
+
+
+
+Hengki Ardika's Remainder: 8881648266154\Bank
+Hengki Ardika's Constant: 823529411765/Country
+16:17, Monday, 16 March 2022
+
+8881648266154 - 823529411765
+8058118854389
+
+8881648266154 / 823529411765
+10.7848586088974
+10
+646354148504
+646354148504 - 10
+646354148494/KINGDOM
+
+8058118854389 - (646354148504 - 10)
+7411764705895/FLAG
+
+55 52 49 49 55 54 52 55 48 53 56 57 53/AIRISH 
+110111 110100 110001 110001 110111 110110 110100 110111 110000 110101 111000 111001 110101 
+67 64 61 61 67 66 64 67 60 65 70 71 65 
+37 34 31 31 37 36 34 37 30 35 38 39 35 
+NzQxMTc2NDcwNTg5NQ==/SUPER AIRISH
+
+random * 8881648266154 + argument(823529411765)
+2911334654146.1
+
+random * 8881648266154 - argument(823529411765)
+2911334654146.1
+
+Kikouks Paok 0.1
+Kikouks Paok 2911334654146.1
+CLOUT: 2911334654146/Star Super Airish Airish Flag Kingdom
+
+
+
+
+
+Indonesia
+
+
+/Romania
+/Hungary
+/Czech Republic
+/Poland
+/Russia
+/Germany
+/Bulgaria
+/Yugoslavia
+/Austria
+/United Kingdom
+/United states of America
+/France
+/Finland
+/Cuba
+/Australia
+/China
+/Sweden
+/Turkey
+/Hongkong
+/Canada
+/India
+/Argentina
+/Taiwan
+/Korea
+/Japan
+/Greece
+/Mexico
+/Slovenia
+/Vietnam
+/Spain
+/Kazakhstan
+/Netherlands
+/Colombia
+/South Africa
+/Thailand
+/Brazil
+/Norway
+/Ukraine
+
+
+
+International 4 April 2021/Profrev ®/1444
+International Professional
+International Governance 
+International Government 
+
+Global 30 April 2021/Super Airish/2022
+Global New Government 
+Global Government 
+
+National 22 June 2021/Kikouks Paok, Limited- Profrevha ™· Micro Sustainable System· Simple Different Indonesia· LSIMODSE and GRN Acme/1956
+National Government
+
+Indonesia,
+17 August 1945
+Presidency ministry
+2022-1945
+77
+
+Presidential
+1956-1945
+11
+
+G-O-D
+77-11
+66
+
+
+
+product(x, 11, 66, 77)
+4.400 283 010 533 356 272 076 661 642 041 688 603 486 417 367 227 650 528 562 285 210 488 638 853 953 878 755 918 445 106 929 516 593*10^105/National Government
+
+
+
+sum(x, 11, 66, 77)
+4312/Presidency ministry/International Government
+
+
+
+integral(11, 66, 77, x)
+4235/Presidential/Global Government
+
+
+
+root(2, (4312^2 + 4235^2))
+77 root(2, 6161)
+6 043.886 911 582 644 760 099 857 292 277 534 124 083 103 734 544 924 771 247 746 677 193 952 361 587 049 119 119 974 527 077 952 807/Global New Government
+
+
+
+
+derivate(x, 11, 66)
+0
+
+
+Presidency ministry
+
+product(x, 11, 66, 77) * sum(x, 11, 66, 77) * integral(11, 66, 77, x)
+8.035 497 614 591 298 955 839 898 277 704 872 892 861 858 319 650 163 915 024 503 016 000 039 047 648 504 520 302 862 000 007 411 996*10^112
+
+
+Presidential
+
+derivate(x, 11, 66) + integral(11, 66, 77, x) + sum(x, 11, 66, 77) + product(x, 11, 66, 77)
+4.400 283 010 533 356 272 076 661 642 041 688 603 486 417 367 227 650 528 562 285 210 488 638 853 953 878 755 918 445 106 929 516 593*10^105
+
+G-O-D
+
+derivate(x, 11, 66) / integral(11, 66, 77, x) / sum(x, 11, 66, 77) / product(x, 11, 66, 77)
+0/G
+
+
+derivate(x, 11, 66) - integral(11, 66, 77, x) - sum(x, 11, 66, 77) - product(x, 11, 66, 77)
+−4.400 283 010 533 356 272 076 661 642 041 688 603 486 417 367 227 650 528 562 285 210 488 638 853 953 878 755 918 445 106 929 516 593*10^105/O
+
+
+product(x, 11, 66, 77) - sum(x, 11, 66, 77) - integral(11, 66, 77, x) - derivate(x, 11, 66)
+4.400 283 010 533 356 272 076 661 642 041 688 603 486 417 367 227 650 528 562 285 210 488 638 853 953 878 755 918 445 106 929 516 593*10^105/D
+
+
+Governmentalist
+*Hypotenuse 0
+
+root(2, (0^2 + 0^2))
+0
+
+
+
+United States of America,
+Presidency minister
+4 July 1776
+2022-1956
+246
+
+Presidential
+1956-1776
+180
+
+G-O-D
+246-180
+66
+
+
+Romania
+
+Presidency minister
+2022 - 1877
+145
+
+Presidential
+1956 - 1877
+79
+
+G-O-D
+145-79
+66
+
+Hungary
+Presidency minister
+2022 - 1991
+31
+
+Presidential
+1956 - 1991
+-35
+
+sum(x, 0, 12, 1) + integral(07, 43, 8, x) + product(x, 1955, 1962, 1986) + derivate(x, 36, 36)
+242 010 357 537 816 470 891 725 357
+
+-/√^*+
+-÷√^×+·
+
+_.•,°
+
+
+
+Conti:
+A1 a0.543 656 365 691 809 047 072 057 494 270 532 499 551 449 418 739 991 914 993 393 525 544 815 326 070 709 518 914 276 435 705 033 285
+B2 b1.087 312 731 383 618 094 144 114 988 541 064 999 102 898 837 479 983 829 986 787 051 089 630 652 141 419 037 828 552 871 410 066 571
+C3 c1.630 969 097 075 427 141 216 172 482 811 597 498 654 348 256 219 975 744 980 180 576 634 445 978 212 128 556 742 829 307 115 099 856
+D4 d2.174 625 462 767 236 188 288 229 977 082 129 998 205 797 674 959 967 659 973 574 102 179 261 304 282 838 075 657 105 742 820 133 142
+E5 e2.718 281 828 459 045 235 360 287 471 352 662 497 757 247 093 699 959 574 966 967 627 724 076 630 353 547 594 571 382 178 525 166 427
+F6 f3.261 938 194 150 854 282 432 344 965 623 194 997 308 696 512 439 951 489 960 361 153 268 891 956 424 257 113 485 658 614 230 199 713
+G7 g3.805 594 559 842 663 329 504 402 459 893 727 496 860 145 931 179 943 404 953 754 678 813 707 282 494 966 632 399 935 049 935 232 998
+H8 h4.349 250 925 534 472 376 576 459 954 164 259 996 411 595 349 919 935 319 947 148 204 358 522 608 565 676 151 314 211 485 640 266 284
+I9 i4.892 907 291 226 281 423 648 517 448 434 792 495 963 044 768 659 927 234 940 541 729 903 337 934 636 385 670 228 487 921 345 299 569
+J10 j5.436 563 656 918 090 470 720 574 942 705 324 995 514 494 187 399 919 149 933 935 255 448 153 260 707 095 189 142 764 357 050 332 855
+K11 k5.980 220 022 609 899 517 792 632 436 975 857 495 065 943 606 139 911 064 927 328 780 992 968 586 777 804 708 057 040 792 755 366 14
+L12 l6.523 876 388 301 708 564 864 689 931 246 389 994 617 393 024 879 902 979 920 722 306 537 783 912 848 514 226 971 317 228 460 399 426
+M13 m7.067 532 753 993 517 611 936 747 425 516 922 494 168 842 443 619 894 894 914 115 832 082 599 238 919 223 745 885 593 664 165 432 711
+N14 n7.611 189 119 685 326 659 008 804 919 787 454 993 720 291 862 359 886 809 907 509 357 627 414 564 989 933 264 799 870 099 870 465 997
+O15 o8.154 845 485 377 135 706 080 862 414 057 987 493 271 741 281 099 878 724 900 902 883 172 229 891 060 642 783 714 146 535 575 499 282
+P16 p8.698 501 851 068 944 753 152 919 908 328 519 992 823 190 699 839 870 639 894 296 408 717 045 217 131 352 302 628 422 971 280 532 568
+Q17 q9.242 158 216 760 753 800 224 977 402 599 052 492 374 640 118 579 862 554 887 689 934 261 860 543 202 061 821 542 699 406 985 565 853
+R18 r9.785 814 582 452 562 847 297 034 896 869 584 991 926 089 537 319 854 469 881 083 459 806 675 869 272 771 340 456 975 842 690 599 139
+S19 s10.329 470 948 144 371 894 369 092 391 140 117 491 477 538 956 059 846 384 874 476 985 351 491 195 343 480 859 371 252 278 395 632 42
+T20 t10.873 127 313 836 180 941 441 149 885 410 649 991 028 988 374 799 838 299 867 870 510 896 306 521 414 190 378 285 528 714 100 665 71
+U21 u11.416 783 679 527 989 988 513 207 379 681 182 490 580 437 793 539 830 214 861 264 036 441 121 847 484 899 897 199 805 149 805 699
+V22 v11.960 440 045 219 799 035 585 264 873 951 714 990 131 887 212 279 822 129 854 657 561 985 937 173 555 609 416 114 081 585 510 732 28
+X23 x12.504 096 410 911 608 082 657 322 368 222 247 489 683 336 631 019 814 044 848 051 087 530 752 499 626 318 935 028 358 021 215 765 57
+W24 w13.047 752 776 603 417 129 729 379 862 492 779 989 234 786 049 759 805 959 841 444 613 075 567 825 697 028 453 942 634 456 920 798 85
+Y25 y13.591 409 142 295 226 176 801 437 356 763 312 488 786 235 468 499 797 874 834 838 138 620 383 151 767 737 972 856 910 892 625 832 14
+Z26 z14.135 065 507 987 035 223 873 494 851 033 844 988 337 684 887 239 789 789 828 231 664 165 198 477 838 447 491 771 187 328 330 865 42
+
+10/10
+01/08
+30/04
+23/04
+01/46
+23/14
+
+46 * 45 * 46
+95220
+2^2 * 3^2 * 5 * 23^2
+
+180 / 46 * (46 * 45 * 46)
+372600
+2^3 * 3^4 * 5^2 * 23
+
+11 / 46 * (46 * 45 * 46)
+22770
+2 * 3^2 * 5 * 11 * 23
+
+Czechoslovakia/Ireland/Poland/Greece
+Presidential: 38/40/38/135
+European Union/Australasian
+
+
+
+
+1. Non Fungible Token (NFT)/Real Money/T/Salary/Net Worth/Wage
+
+((2022 / 16 * 31) - (2023 / 3 * 5.81))
+-0.25166666666667/NFT
+
+((2022 / 16 * 31) + (2023 / 3 * 5.81))
+7835.501(6)/Real Money
+
+((2022 / 16 * 31) + (2023 / 3 * 5.81))^2
+61395086.368336(1)/T
+
+((2022 / 16 * 31) - (2023 / 3 * 5.81))^2
+0.06333611111111/Salary
+
+root(2, (2022 / 16 * 31) - (2023 / 3 * 5.81))
+0.50166389810975 i
+-0.50166389810975 i/Net Worth
+
+root(2, (2022 / 16 * 31) + (2023 / 3 * 5.81))
+88.5183690917691
+-88.5183690917691/Wage
+
+
+2. Cryptography/Cryptocurrency/F/Salary/Net Worth/Wage
+((580000 / 16 * 31) + (580001 / 3 * 5.81))
+2247018.60(3)
+
+((580000 / 16 * 31) - (580001 / 3 * 5.81))
+481.396666666667
+
+((580000 / 16 * 31) + (580001 / 3 * 5.81))^2
+5049092603726.08/F
+
+((580000 / 16 * 31) - (580001 / 3 * 5.81))^2
+231742.750677778
+
+root(2, (580000 / 16 * 31) + (580001 / 3 * 5.81))
+1499.00587168074
+-1499.00587168074
+
+root(2, (580000 / 16 * 31) - (580001 / 3 * 5.81))
+21.9407535574024
+-21.9407535574024
+
+
+3. Currency/Real/N/Salary/Net Worth/Wage
+((2022 / 1.6 * 3.1) + (2023 / 0.3 * 2.3))
+19427.291(6)
+
+((2022 / 1.6 * 3.1) - (2023 / 0.3 * 2.3))
+-11592.041(6)
+
+((2022 / 1.6 * 3.1) + (2023 / 0.3 * 2.3))^2
+377419661.501736/N
+
+((2022 / 1.6 * 3.1) - (2023 / 0.3 * 2.3))^2
+134375430.001736
+
+root(2, ((2022 / 1.6 * 3.1) + (2023 / 0.3 * 2.3)))
+139.381819713572
+-139.381819713572
+
+root(2, ((2022 / 1.6 * 3.1) - (2023 / 0.3 * 2.3)))
+107.666344168764 i
+-107.666344168764 i
+
+
+4. Crypto/Money/💰/Salary/Net Worth/Wage
+((2022 / 16 * 31) - (2023 / 3 * 2.3))
+2366.658(3)
+
+((2022 / 16 * 31) + (2023 / 3 * 2.3))
+5468.591(6)
+
+((2022 / 16 * 31) - (2023 / 3 * 2.3))^2
+5601071.666736(1)
+
+((2022 / 16 * 31) + (2023 / 3 * 2.3))^2
+29905494.816736(1)
+
+root(2, ((2022 / 16 * 31) + (2023 / 3 * 2.3)))
+73.9499267522738
+-73.9499267522738
+
+
+root(910^0, 910^337)
+1.57379880861743*10^997
+
+
+
+root(2, ((2022 / 16 * 31) - (2023 / 3 * 2.3)))
+48.6483127490906
+-48.6483127490906
+
+Production
+[product(x, 0,  - 74,  - 73.9499267522738)
+1
+product(x, 0,  - 74, 73.9499267522738)
+1
+
+B19.5]of
+
+∅
+
+a[X]b
+97 91 88 93 98 
+1100001 1011011 1011000 1011101 1100010 
+141 133 130 135 142 
+61 5B 58 5D 62 
+YVtYXWI= 
+Inverness
+
+
+2 / 19 * 2841
+299.052631578947
+2 / 19 * 5431
+571.684210526316
+2 / 19 * 101100011001
+10642106421.1579
+
+
+
+DW=DR
+root(910^337, 910^337)
+1
+root(910^5, 910^337)
+1.00000000000368
+root(910^4, 910^337)
+1.00000000334835
+root(910^3, 910^337)
+1.00000304700463
+root(910^2, 910^337)
+1.00277661767373
+root(910^1, 910^337)
+12.468689879027
+root(910^0.5, 910^337)
+1.13961190582797*10^33
+
+!
+347
+Goodwill
+Wednesday
+573
++
+8
+∅
+-
+5
+77
+-66
++36
+30
+
+6
+156∅
+140∅
+2028∅
+2022∅
+6
+*/+-√^
+2022 * 1967 / 1956 + 1954 - 1444 root(e pi 910^337, 910^337)
+-1444 root(1.57379880861743*10^997 pi e, 1.57379880861743*10^997) + (1299883/326)
+(-470744 root(1.57379880861743*10^997 pi e, 1.57379880861743*10^997) + 1299883)/326
+2543.37116564417
+\
+(2022 * 1967 / 1956 + 1954 - 1444 root(e pi 910^337, 910^337)) + 1
+-1444 root(1.57379880861743*10^997 pi e, 1.57379880861743*10^997) + (1300209/326)
+(-470744 root(1.57379880861743*10^997 pi e, 1.57379880861743*10^997) + 1300209)/326
+2544.37116564417
+
+On this day Wednesday, 1 June
+Of the year 2022
+
+Kikouks Paok Limited is converted to PT H as subsidiary to the organization in honorable company among Asia and European of Czechoslovakia Poland China and Hongkong under International Mathematical Olympiad Board Licence (IMOBL)
+
+e * (9 / 5 * e)
+13.3003009780752
+
+Hengki Ardika, H.C
+
+"Air Hair Lair"
+
+PT H
+pyth(((16 / 5 * e)), ((9 / 5 * e)))
+(e root(2, 337))/5
+9.980 204 217 028 084 694 555 172 217 999 657 391 261 315 227 229 453 905 773 351 530 616 567 757 463 017 436 955 495 596 862 967 535
+
+product(x, 0, 10, pyth(((16 / 5 * e)), ((9 / 5 * e))))
+97 843 889 397.091 434 016 749 207 442 481 755 541 435 980 850 948 668 180 088 130 638 717 148 095 255 650 003 055 747 969 196 716 7
+PÍ
+
+product(x, 0, 14, pyth(((20 / 5 * e)), ((15 / 5 * e))))
+99 762 493 056 399 860.818 538 056 826 529 581 161 674 149 896 851 629 840 990 074 867 005 045 555 080 539 946 590 396 493 202 481 46
+TÓ
+
+product(x, 0, 5, pyth(((8 / 5 * e)), ((1 / 5 * e))))
+7 090.664 474 428 312 514 965 013 085 230 592 402 353 296 595 948 902 865 143 087 302 002 857 150 823 069 726 211 824 111 781 713 796
+HÁ
+
+product(x, 0, 12, pyth(((21 / 5 * e)), ((5 / 5 * e))))
+80 117 366 775 064.625 781 007 371 833 044 102 115 047 195 431 360 971 301 301 890 288 423 802 243 934 911 321 190 197 013 652 898 13
+ÉÚ
+
+
+Characters (278.52518), (926.337204)
+eucDist({926.337204}, {278.52518})
+647.812024
+
+2022/647/81\5
+
+2022
+2022 / 3 * 5.81
+3915.94
+(2022 / 3 * 5.81) - 2022
+1893.94
+
+2023
+2023 / 3 * 5.81
+3917.87(6)
+(2023 / 3 * 5.81) - 2023
+1894.87(6)
+
+2024
+2024 / 3 * 5.81
+3919.81(3)
+(2024 / 3 * 5.81) - 2024
+1895.81(3)
+
+2025
+(2025 / 3 * 5.81)
+3921.75
+(2025 / 3 * 5.81) - 2025
+1896.75
+
+
+1685 
+298.4
+(1685 / 3 * 298.4)
+167601.(3)
+
+(1686 / 3 * 298.4) - (1685 / 3 * 298.4)
+99.4666666666667
+
+
+2022
+358.08
+2022 / 3 * 358.08
+241345.92
+(2022 / 3 * 358.08) - 2022
+239323.92
+
+2023
+(2023 / 3 * 358.08)
+241465.28
+((2023 / 3 * 358.08) - 2023)
+239442.28
+((2023 / 3 * 358.08) - 2023) - 239323.92
+118.36
+
+EMINENT
+eucDist({926.337204}, {278.52518})^9
+2.00928268610597*10^25
+20 092 826 861 059 697 455 300 281.657 980 608 666 862 542 515 579 337 152 979 113 481 371 519 469 748 224
+
+INTERNET of THING (IoT)
+eucDist({926.337204}, {278.52518})^8
+3.10164463095234*10^22
+31 016 446 309 523 420 416 321.697 755 305 339 418 742 469 212 919 915 103 303 351 901 618 176
+
+ARTIFICIAL INTELLIGENCE (AI)
+eucDist({926.337204}, {278.52518})^7
+4.78787752626268*10^19
+47 878 775 262 626 833 268.413 828 878 399 051 479 696 630 658 587 335 982 055 424
+
+INTERNET
+eucDist({926.337204}, {278.52518})^6
+7.39084386964494*10^16
+73 908 438 696 449 439.889 392 711 979 669 972 102 426 784 623 230 976
+
+NUCLEAR
+eucDist({926.337204}, {278.52518})^5
+114089328321034
+114 089 328 321 033.818 738 431 925 091 390 356 938 522 624
+
+RADIOACTIVE
+eucDist({926.337204}, {278.52518})^4
+176114866804.377
+176 114 866 804.376 910 945 437 970 276 683 776
+
+ENERGY
+eucDist({926.337204}, {278.52518})^3
+271861065.06164
+271 861 065.061 640 336 187 149 824
+
+EMOTION
+eucDist({926.337204}, {278.52518})^2
+419660.418438977
+419 660.418 438 976 576
+
+MOTION
+eucDist({926.337204}, {278.52518})^1
+647.812024
+
+WORD
+eucDist({926.337204}, {278.52518})^0
+1
+
+LETTER
+eucDist({926.337204}, {278.52518})^0.5
+25.4521516575711
+25.452 151 657 571 113 883 463 723 479 810 848 442 729 732 651 438 765 473 652 223 084 944 839 551 161 956 020 561 164 224 417 018 73
+
+(242010357537816470891725357 / (010743081986 * 010708431986)
+(242010357537816470891725357 / (010708431986 * 010743081986)
+(242010357537816470891725357 / 010708431986 / 010743081986)
+(242010357537816470891725357 / 010743081986 / 010708431986)
+
+
+2 103 677.590 226 734 684 848 188 838 086 691 049 552 615 502 052 156 220 980 471 129 535 031 417 432 056 790 665 869 075 876 140 084
+
+2 103 677.590 226 734 684 848 188 838 086 691 049 552 615 502 052 156 220 980 471 129 535 031 417 432 056 790 665 869 075 876 140 084
+
+2 103 677.590 226 734 684 848 188 838 086 691 049 552 615 502 052 156 220 980 471 129 535 031 417 432 056 790 665 869 075 876 140 084
+
+2 103 677.590 226 734 684 848 188 838 086 691 049 552 615 502 052 156 220 980 471 129 535 031 417 432 056 790 665 869 075 876 140 084
+
+LUNAR
+
+Yellow Philanthropist
+Blue Entrepreneur
+White Professional
+
+product(x, 0, 1, 100000 / 581000)
+10000/337561
+0.029 624 275 316 165 078 311 771 798 282 384 517 168 748 759 483 471 135 587 345 694 555 946 925 148 343 558 645 696 629 646 197 28
+
+Non Fungible Token (NFT)
+Rp600/800Mb/1 Hour
+Rp2,220/3000Mb/3 Hour
+Rp1,620/2400Mb/2 Hour
+Rp810/1200Mb/1 Hour
+Cryptocurrency 1.48148148 10:56
+Crypto 0.148148148/0
+KP (100000 / 581000) - (1.48148148 / 10)
+KP 0.02396889158692
+Cryptograph 
+eucDist({0.02962427531616507831177179828238451716874875948347113558734569455594692514834355864569662964619728}, {0.02396889158692})
+0.00565538372925
+
+crossProduct({2.220, 600, 0}, {810, 1.620, 0})
+{0, 0, -485996.4036}
+0
+1
+{0, 0, -485996.4036}
+
+581000-485996.4036
+95003.5964
+
+95003 * 5964
+Rp 566597892
+
+(95003 * 5964) / 100000
+Rp 5665.97892
+
+566.597892Gb
+4115040Gb
+
+(566.597892 / 4115040) * 17146
+2.36082455
+
+(566.597892 / 4115040) * (17146 / 3)
+0.78694151(6)/lunar
+
+4151 / 3
+1383.(6)
+
+600Gb/566.597892Gb
+1.05895205130767/GB
+
+((95003 * 5964) / 100000) / 10^( - 9)
+Rp 5 665 978 920 000
+
+((95003 * 5964) / 100000) / 10^9
+Rp 5.66597892*10^-6
+
+adjugate({{5, 28, 2022}, {0, 0, 0}, {5, 31, 2022}})
+{{0, 6066, 0}, {0, 0, 0}, {0, -15, 0}}
+Determinant 0
+Trace 0
+Rank 1
+λ 0
+
+6066 - 15
+6051
+
+(6066 - 15) / 30
+201.7
+
+278.52518
+root(0.5, 278.52518)
+Rp 77576.2758940324
+
+62. Hengki Ardika Constanter
+
+000
+1 48 1 48 1 48
+1 110000 1 110000 1 110000 
+1 60 1 60 1 60 
+1 30 1 30 1 30 
+ATABMAEw
+
+F/G- identityMatrix(2)
+
+(pi - 2 pi * (1 - 2)) / 1.743
+(1000 pi)/581
+K down
+P up
+K 0.17211703958692 P
+IDR 100000
+KPARD 581000 
+ARD 5.81 
+
+product(x, 0, 6, 5.81)
+223477.048401504
+root(2, (product(x, 0, 6, 5.81)))
+472.73359136146
+(root(2, (product(x, 0, 6, 5.81)))) - 421.7
+
+Rp 51.03359136146
+COINBASE
+
+P up
+k
+
+(sum(x, 0, 12, 1) + integral(07, 43, 8, x) + product(x, 1955, 1962, 1986) + derivate(x, 36, 36)) + 5.5
+242 010 357 537 816 470 891 725 362.5
+
+Baby/Remainder
+Adult/Quotient
+
+Host IP: 21.64.85
+Leasing IP: 120.72.20.16
+Big Data: 4349650
+H.A: 08011986
+Pledged: 2032-2045-2080
+Pledge: 64-72-85-120
+Prostration: Ukraine 2024
+
+4349650/30800*22
+86993/28
+3106.89(285714)
+3106+25/28
+kuā
+
+5.5
+000107 08 432022
+
+1784 3 2022
+
+178.432.0.22
+
+178.431.9.86
+
+ASCII conversion
+49 55 56 46 52 51 49 46 57 46 56 54 
+110001 110111 111000 101110 110100 110011 110001 101110 111001 101110 111000 110110 
+61 67 70 56 64 63 61 56 71 56 70 66 
+31 37 38 2E 34 33 31 2E 39 2E 38 36 
+MTc4LjQzMS45Ljg2
+
+MTc4LjQzMS45Ljg2
+77 84 99 52 76 106 81 122 77 83 52 53 76 106 103 50 10 
+1001101 1010100 1100011 110100 1001100 1101010 1010001 1111010 1001101 1010011 110100 110101 1001100 1101010 1100111 110010 1010 
+115 124 143 64 114 152 121 172 115 123 64 65 114 152 147 62 12 
+4D 54 63 34 4C 6A 51 7A 4D 53 34 35 4C 6A 67 32 A 
+TVRjNExqUXpNUzQ1TGpnMgo=
+
+
+
+API 🔥
+35
+51 53 
+110011 110101 
+63 65 
+33 35 
+MzU=
+
+MzUKNTEgNTMgCjExMDAxMSAxMTAxMDEgCjYzIDY1IAozMyAzNSAKTXpVPQ==/No Restricted
+MzUgNTEgNTMgMTEwMDExIDExMDEwMSA2MyA2NSAzMyAzNSBNelU9/Restricted
+
+
+
+Kikouks Paok 0.1
+75 105 107 111 117 107 115 32 80 97 111 107 32 48 46 49 
+1001011 1101001 1101011 1101111 1110101 1101011 1110011 100000 1010000 1100001 1101111 1101011 100000 110000 101110 110001 
+113 151 153 157 165 153 163 40 120 141 157 153 40 60 56 61 
+4B 69 6B 6F 75 6B 73 20 50 61 6F 6B 20 30 2E 31 
+S2lrb3VrcyBQYW9rIDAuMQ==
+
+6F
+54 70 
+110110 1000110 
+66 106 
+36 46 
+NkY=
+
+NY downing street 94
+
+k
+107 
+1101011 
+153 
+6B 
+aw==
+
+WASHINGTON DIPLOMAT CAPITAL
+87 65 83 72 73 78 71 84 79 78 32 68 73 80 76 79 77 65 84 32 67 65 80 73 84 65 76 
+1010111 1000001 1010011 1001000 1001001 1001110 1000111 1010100 1001111 1001110 100000 1000100 1001001 1010000 1001100 1001111 1001101 1000001 1010100 100000 1000011 1000001 1010000 1001001 1010100 1000001 1001100 
+127 101 123 110 111 116 107 124 117 116 40 104 111 120 114 117 115 101 124 40 103 101 120 111 124 101 114 
+57 41 53 48 49 4E 47 54 4F 4E 20 44 49 50 4C 4F 4D 41 54 20 43 41 50 49 54 41 4C 
+V0FTSElOR1RPTiBESVBMT01BVCBDQVBJVEFM
+
+WASHINGTON DC
+87 65 83 72 73 78 71 84 79 78 32 68 67 
+1010111 1000001 1010011 1001000 1001001 1001110 1000111 1010100 1001111 1001110 100000 1000100 1000011 
+127 101 123 110 111 116 107 124 117 116 40 104 103 
+57 41 53 48 49 4E 47 54 4F 4E 20 44 43 
+V0FTSElOR1RPTiBEQw==
+
+Washington DC
+87 97 115 104 105 110 103 116 111 110 32 68 67 
+1010111 1100001 1110011 1101000 1101001 1101110 1100111 1110100 1101111 1101110 100000 1000100 1000011 
+127 141 163 150 151 156 147 164 157 156 40 104 103 
+57 61 73 68 69 6E 67 74 6F 6E 20 44 43 
+V2FzaGluZ3RvbiBEQw==
+
+Washington D.C
+87 97 115 104 105 110 103 116 111 110 32 68 46 67 
+1010111 1100001 1110011 1101000 1101001 1101110 1100111 1110100 1101111 1101110 100000 1000100 101110 1000011 
+127 141 163 150 151 156 147 164 157 156 40 104 56 103 
+57 61 73 68 69 6E 67 74 6F 6E 20 44 2E 43 
+V2FzaGluZ3RvbiBELkM=
+
+WASHINGTON D.C
+87 65 83 72 73 78 71 84 79 78 32 68 46 67 
+1010111 1000001 1010011 1001000 1001001 1001110 1000111 1010100 1001111 1001110 100000 1000100 101110 1000011 
+127 101 123 110 111 116 107 124 117 116 40 104 56 103 
+57 41 53 48 49 4E 47 54 4F 4E 20 44 2E 43 
+V0FTSElOR1RPTiBELkM=
+
+KIKOUKS PAOK 0.1
+75 73 75 79 85 75 83 32 80 65 79 75 32 48 46 49 
+1001011 1001001 1001011 1001111 1010101 1001011 1010011 100000 1010000 1000001 1001111 1001011 100000 110000 101110 110001 
+113 111 113 117 125 113 123 40 120 101 117 113 40 60 56 61 
+4B 49 4B 4F 55 4B 53 20 50 41 4F 4B 20 30 2E 31 
+S0lLT1VLUyBQQU9LIDAuMQ==
+
+Indonesia
+73 110 100 111 110 101 115 105 97 
+1001001 1101110 1100100 1101111 1101110 1100101 1110011 1101001 1100001 
+111 156 144 157 156 145 163 151 141 
+49 6E 64 6F 6E 65 73 69 61 
+SW5kb25lc2lh
+
+INDONESIA
+73 78 68 79 78 69 83 73 65 
+1001001 1001110 1000100 1001111 1001110 1000101 1010011 1001001 1000001 
+111 116 104 117 116 105 123 111 101 
+49 4E 44 4F 4E 45 53 49 41 
+SU5ET05FU0lB
+
+Title: Whole Government
+Subtitle/Diplomat: New Global Government/ardikahengki
+Journal: Statistical Economic/Statistician
+Study Case: 5635/Norway
+Date Release: 13:10, Tuesday 17 May 2022
+Published: 176/1149/426
+Small Data/Big Data (MSS/LSIMODSE): 22/30800
+Database (CLOUT): 2911334654146/Kikouks Paok
+G/P: 35
+G3/P5
+71 51 47 80 53 
+1000111 110011 101111 1010000 110101 
+107 63 57 120 65 
+47 33 2F 50 35 
+RzMvUDU=
+
+Subkeys:
+맦扚腄姱
+47590 25178 33092 23025 
+1011100111100110 110001001011010 1000000101000100 101100111110001 
+134746 61132 100504 54761 
+B9E6 625A 8144 59F1
+66em5oma6IWE5aex
+
+綺훼詤හ
+32186 55036 35428 3524 
+111110110111010 1101011011111100 1000101001100100 110111000100 
+76672 153374 105144 6704 
+7DBA D6FC 8A64 0DC4
+57a67Zu86Kmk4LeE
+
+Fingerprint: 7F31 3BE5 0D045 8D5D DF6D 339B 9E66 25A8 1445 9F
+
+Author/Philanthropist: Ardika Hengki/Hengki Ardika
+Email: 
+wednesday743ish@student.usu.id
+wednesday743ish@gmail.com
+hardika593@insite.4cd.edu
+Thunder⚡: 1046354166.(6)
+Cloud: 76686281704576
+Syndicate: 3
+G3
+71 51 
+1000111 110011 
+107 63 
+47 33 
+RzM=
+c²=√(a²+b²)
+
+121212121212121212121212
+49 50 49 50 49 50 49 50 49 50 49 50 49 50 49 50 49 50 49 50 49 50 49 50 
+110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 110001 110010 
+61 62 61 62 61 62 61 62 61 62 61 62 61 62 61 62 61 62 61 62 61 62 61 62 
+31 32 31 32 31 32 31 32 31 32 31 32 31 32 31 32 31 32 31 32 31 32 31 32 
+MTIxMjEyMTIxMjEyMTIxMjEyMTIxMjEy
+
+1111111111111111111111
+49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 
+110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 110001 
+61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 61 
+31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 31 
+MTExMTExMTExMTExMTExMTExMTExMQ==
+
+10101010101010101010
+49 48 49 48 49 48 49 48 49 48 49 48 49 48 49 48 49 48 49 48 
+110001 110000 110001 110000 110001 110000 110001 110000 110001 110000 110001 110000 110001 110000 110001 110000 110001 110000 110001 110000 
+61 60 61 60 61 60 61 60 61 60 61 60 61 60 61 60 61 60 61 60 
+31 30 31 30 31 30 31 30 31 30 31 30 31 30 31 30 31 30 31 30 
+MTAxMDEwMTAxMDEwMTAxMDEwMTA=
+
+999999999
+57 57 57 57 57 57 57 57 57 
+111001 111001 111001 111001 111001 111001 111001 111001 111001 
+71 71 71 71 71 71 71 71 71 
+39 39 39 39 39 39 39 39 39 
+OTk5OTk5OTk5
+
+
+88888888
+56 56 56 56 56 56 56 56 
+111000 111000 111000 111000 111000 111000 111000 111000 
+70 70 70 70 70 70 70 70 
+38 38 38 38 38 38 38 38 
+ODg4ODg4ODg=
+
+
+7777777
+55 55 55 55 55 55 55 
+110111 110111 110111 110111 110111 110111 110111 
+67 67 67 67 67 67 67 
+37 37 37 37 37 37 37 
+Nzc3Nzc3Nw==
+
+
+666666
+54 54 54 54 54 54 
+110110 110110 110110 110110 110110 110110 
+66 66 66 66 66 66 
+36 36 36 36 36 36 
+NjY2NjY2
+
+55555
+53 53 53 53 53 
+110101 110101 110101 110101 110101 
+65 65 65 65 65 
+35 35 35 35 35 
+NTU1NTU=
+
+
+4444
+52 52 52 52 
+110100 110100 110100 110100 
+34 34 34 34 
+NDQ0NA==
+
+
+333
+51 51 51 
+110011 110011 110011 
+63 63 63 
+33 33 33 
+MzMz
+
+22
+50 50 
+110010 110010 
+62 62 
+32 32 
+MjI=
+
+1
+49 
+110001 
+61 
+31 
+MQ==
+
+ 
+32 
+100000 
+40 
+20 
+IA==
+
+
+
+Capital: 5
+P5
+80 53 
+1010000 110101 
+120 65 
+50 35 
+UDU=
+
+P16/P5×G3
+80 49 54 47 80 53 215 71 51 
+1010000 110001 110110 101111 1010000 110101 11010111 1000111 110011 
+120 61 66 57 120 65 327 107 63 
+50 31 36 2F 50 35 D7 47 33 
+UDE2L1A1w5dHMw==
+
+HENGKIARD38
+72 69 78 71 75 73 65 82 68 51 56 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110011 111000 
+110 105 116 107 113 111 101 122 104 63 70 
+48 45 4E 47 4B 49 41 52 44 33 38 
+SEVOR0tJQVJEMzg=
+
+HENGKIARD49
+72 69 78 71 75 73 65 82 68 52 57 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110100 111001 
+110 105 116 107 113 111 101 122 104 64 71 
+48 45 4E 47 4B 49 41 52 44 34 39 
+SEVOR0tJQVJENDk=
+
+HENGKIARD50
+72 69 78 71 75 73 65 82 68 53 48 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110101 110000 
+110 105 116 107 113 111 101 122 104 65 60 
+48 45 4E 47 4B 49 41 52 44 35 30 
+SEVOR0tJQVJENTA=
+
+G7/G3×{(7 / 4 * 1) + (6 / 4 * 1) + (5 / 4 * 1) + (4 / 4 * 1) + (3 / 4 * 1) + (2 / 4 * 1) + (1 / 4 * 1)}
+71 55 47 71 51 215 123 40 55 32 47 32 52 32 42 32 49 41 32 43 32 40 54 32 47 32 52 32 42 32 49 41 32 43 32 40 53 32 47 32 52 32 42 32 49 41 32 43 32 40 52 32 47 32 52 32 42 32 49 41 32 43 32 40 51 32 47 32 52 32 42 32 49 41 32 43 32 40 50 32 47 32 52 32 42 32 49 41 32 43 32 40 49 32 47 32 52 32 42 32 49 41 125 
+1000111 110111 101111 1000111 110011 11010111 1111011 101000 110111 100000 101111 100000 110100 100000 101010 100000 110001 101001 100000 101011 100000 101000 110110 100000 101111 100000 110100 100000 101010 100000 110001 101001 100000 101011 100000 101000 110101 100000 101111 100000 110100 100000 101010 100000 110001 101001 100000 101011 100000 101000 110100 100000 101111 100000 110100 100000 101010 100000 110001 101001 100000 101011 100000 101000 110011 100000 101111 100000 110100 100000 101010 100000 110001 101001 100000 101011 100000 101000 110010 100000 101111 100000 110100 100000 101010 100000 110001 101001 100000 101011 100000 101000 110001 100000 101111 100000 110100 100000 101010 100000 110001 101001 1111101 
+107 67 57 107 63 327 173 50 67 40 57 40 64 40 52 40 61 51 40 53 40 50 66 40 57 40 64 40 52 40 61 51 40 53 40 50 65 40 57 40 64 40 52 40 61 51 40 53 40 50 64 40 57 40 64 40 52 40 61 51 40 53 40 50 63 40 57 40 64 40 52 40 61 51 40 53 40 50 62 40 57 40 64 40 52 40 61 51 40 53 40 50 61 40 57 40 64 40 52 40 61 51 175 
+47 37 2F 47 33 D7 7B 28 37 20 2F 20 34 20 2A 20 31 29 20 2B 20 28 36 20 2F 20 34 20 2A 20 31 29 20 2B 20 28 35 20 2F 20 34 20 2A 20 31 29 20 2B 20 28 34 20 2F 20 34 20 2A 20 31 29 20 2B 20 28 33 20 2F 20 34 20 2A 20 31 29 20 2B 20 28 32 20 2F 20 34 20 2A 20 31 29 20 2B 20 28 31 20 2F 20 34 20 2A 20 31 29 7D 
+RzcvRzPDl3soNyAvIDQgKiAxKSArICg2IC8gNCAqIDEpICsgKDUgLyA0ICogMSkgKyAoNCAvIDQg
+KiAxKSArICgzIC8gNCAqIDEpICsgKDIgLyA0ICogMSkgKyAoMSAvIDQgKiAxKX0=
+
+HENGKIARD61
+72 69 78 71 75 73 65 82 68 54 49 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110110 110001 
+110 105 116 107 113 111 101 122 104 66 61 
+48 45 4E 47 4B 49 41 52 44 36 31 
+SEVOR0tJQVJENjE=
+
+HENGKIARD72
+72 69 78 71 75 73 65 82 68 55 50 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110111 110010 
+110 105 116 107 113 111 101 122 104 67 62 
+48 45 4E 47 4B 49 41 52 44 37 32 
+SEVOR0tJQVJENzI=
+
+HENGKIARD83
+72 69 78 71 75 73 65 82 68 56 51 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 111000 110011 
+110 105 116 107 113 111 101 122 104 70 63 
+48 45 4E 47 4B 49 41 52 44 38 33 
+SEVOR0tJQVJEODM=
+
+HENGKIARD94
+72 69 78 71 75 73 65 82 68 57 52 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 111001 110100 
+110 105 116 107 113 111 101 122 104 71 64 
+48 45 4E 47 4B 49 41 52 44 39 34 
+SEVOR0tJQVJEOTQ=
+
+HENGKIARD05
+72 69 78 71 75 73 65 82 68 48 53 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110000 110101 
+110 105 116 107 113 111 101 122 104 60 65 
+48 45 4E 47 4B 49 41 52 44 30 35 
+SEVOR0tJQVJEMDU=
+
+HENGKIARD16
+72 69 78 71 75 73 65 82 68 49 54 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110001 110110 
+110 105 116 107 113 111 101 122 104 61 66 
+48 45 4E 47 4B 49 41 52 44 31 36 
+SEVOR0tJQVJEMTY=
+
+HENGKIARD27
+72 69 78 71 75 73 65 82 68 50 55 
+1001000 1000101 1001110 1000111 1001011 1001001 1000001 1010010 1000100 110010 110111 
+110 105 116 107 113 111 101 122 104 62 67 
+48 45 4E 47 4B 49 41 52 44 32 37 
+SEVOR0tJQVJEMjc=
+
+Hengkiard Global Owner
+72 101 110 103 107 105 97 114 100 32 71 108 111 98 97 108 32 79 119 110 101 114 
+1001000 1100101 1101110 1100111 1101011 1101001 1100001 1110010 1100100 100000 1000111 1101100 1101111 1100010 1100001 1101100 100000 1001111 1110111 1101110 1100101 1110010 
+110 145 156 147 153 151 141 162 144 40 107 154 157 142 141 154 40 117 167 156 145 162 
+48 65 6E 67 6B 69 61 72 64 20 47 6C 6F 62 61 6C 20 4F 77 6E 65 72 
+SGVuZ2tpYXJkIEdsb2JhbCBPd25lcg==
+
+GRN ACME
+71 82 78 32 65 67 77 69 
+1000111 1010010 1001110 100000 1000001 1000011 1001101 1000101 
+107 122 116 40 101 103 115 105 
+47 52 4E 20 41 43 4D 45 
+R1JOIEFDTUU=
+
+GN·R
+71 78 183 82 
+1000111 1001110 10110111 1010010 
+107 116 267 122 
+47 4E B7 52 
+R07Ct1I=
+
+BODH 
+66 79 68 72 32 
+1000010 1001111 1000100 1001000 100000 
+102 117 104 110 40 
+42 4F 44 48 20 
+Qk9ESCA=
+
+arctan(35, 36)
+44.193 070 544 897 625 623 004 657 650 092 423 899 448 425 077 556 475 114 409 864 341 415 256 771 275 600 981 592 747 702 415 457 55
+
+Profrevha ™
+80 114 111 102 114 101 118 104 97 32 8482 
+1010000 1110010 1101111 1100110 1110010 1100101 1110110 1101000 1100001 100000 10000100100010 
+120 162 157 146 162 145 166 150 141 40 20442 
+50 72 6F 66 72 65 76 68 61 20 2122 
+UHJvZnJldmhhIOKEog==
+
+Inventory:
+8881648266154
+T
+
+Hengki's Constant
+452425/secret
+
+Hengki Ardika's Constant
+823529411765/personal
+
+Ardika's constant
+028828188/business
+
+Hengki Ardika's Constantine
+935364585149
+18
+eucDist({935364585149}, {18})
+935 364 585 131
+
+Hengki Ardika's Constanter
+130.823529411765
+
+HA
+72 65 
+1001000 1000001 
+110 101 
+48 41 
+SEE=
+
+ha
+104 97 
+1101000 1100001 
+150 141 
+68 61 
+aGE=
+
+MSS/LSIMODSE
+22 / 30800
+1/1400
+0.000(714285)
+0
+22
+
+LSIMODSE/MSS
+30800 / 22
+1400
+1400
+0
+2^3 * 5^2 * 7
+MCD
+
+F6
+70 54 
+1000110 110110 
+106 66 
+46 36 
+RjY=
+
+New Global Government
+78 101 119 32 71 108 111 98 97 108 32 71 111 118 101 114 110 109 101 110 116 
+1001110 1100101 1110111 100000 1000111 1101100 1101111 1100010 1100001 1101100 100000 1000111 1101111 1110110 1100101 1110010 1101110 1101101 1100101 1101110 1110100 
+116 145 167 40 107 154 157 142 141 154 40 107 157 166 145 162 156 155 145 156 164 
+4E 65 77 20 47 6C 6F 62 61 6C 20 47 6F 76 65 72 6E 6D 65 6E 74 
+TmV3IEdsb2JhbCBHb3Zlcm5tZW50
+
+G7
+71 55 
+1000111 110111 
+107 67 
+47 37 
+Rzc=
+
+John Tyler University College Foundation
+JTUCF
+Arab
+log(1444, 1956)
+ln(1956)/(2 ln(38))
+1.041 715 098 669 280 564 160 372 832 294 154 571 582 026 787 048 383 334 570 122 062 834 970 196 973 924 302 715 829 622 507 096 786
+
+log(1444, 2022)
+ln(2022)/(2 ln(38))
+1.046 276 578 113 131 077 985 633 846 967 597 585 551 714 840 949 725 971 440 406 199 231 435 997 531 016 330 687 213 315 202 983 123
+
+India
+log(1956, 2022)
+ln(2022)/ln(1956)
+1.004 378 816 674 230 305 656 160 613 893 542 957 699 632 803 441 882 407 863 160 535 542 964 932 425 084 415 378 787 848 172 818 122
+
+log(1956, 1444)
+2 log(1956, 38)
+0.959 955 367 141 583 398 948 397 725 722 804 709 526 235 446 943 905 907 939 804 900 738 299 957 193 255 608 713 488 449 556 033 237
+
+Israel
+log(2022, 1956)
+ln(1956)/ln(2022)
+0.995 640 273 767 690 809 096 103 430 147 310 309 322 586 309 906 539 194 392 609 337 498 552 176 525 759 053 739 409 727 708 660 738
+
+log(2022, 1444)
+2 log(2022, 38)
+0.955 770 224 545 610 237 478 319 805 201 524 384 971 789 789 518 413 130 956 923 077 462 875 912 421 498 226 585 815 040 732 697 83
+
+ASCII: 32 74 84 85 67 32 
+BIN: 100000 1001010 1010100 1010101 1000011 100000 
+OCT: 40 112 124 125 103 40 
+HEX: 20 4A 54 55 43 20 
+BASE64: IEpUVUMg
+
+LSIMODSE\MSS, 140/006\176
+ISCW- 010708431986
+061722172022 - 010708431986
+51013740036
+
+ISBN (International Standard Book Number)
+100013011 * (97800.0100013011)
+9781273476060.24
+
+100013011 * 97800.013417313902
+9781273817705.96
+
+97866.3100013011 * 100013011
+9787904338689.54
+97866.310001301144089618432343666084 * 100013011
+9787904338689.54
+
+97866.3440896184323436660845 * 100013011
+9787907747964.79
+
+97866.36 * 100013011
+9787909339209.96
+
+97866.367 * 100013011
+9787910039301.04
+
+97866.3678 * 100013011
+9787910119311.45
+
+97866.36789 * 100013011
+9787910128312.62
+97866.3678910 * 100013011
+9787910128412.63
+
+97866.367891011 * 100013011
+9787910128413.73
+97866.36789101112 * 100013011
+9787910128413.74
+97866.3678910111213 * 100013011
+9787910128413.74
+97866.367891011121314 * 100013011
+9787910128413.74
+97866.36789101112131415 * 100013011
+9787910128413.74
+
+
+GRN Acme
+97866.31 * 100013011
+9787904338559.41
+
+Kikouks Paok I
+97866.32 * 100013011
+9787905338689.52
+
+Kikouks Paok II
+97866.33 * 100013011
+9787906338819.63
+
+University of Aceh Tamiang
+97866.34 * 100013011
+9787907338949.74
+
+University College
+97866.35 * 100013011
+9787908339079.85
+
+The Physicians
+97866.36 * 100013011
+9787909339209.96
+
+Australasian
+97866.37 * 100013011
+9787910339340.07
+
+Kikouks Paok Limited
+97866.38 * 100013011
+9787911339470.18
+
+Micro Sustainable System
+97866.39 * 100013011
+9787912339600.29
+
+Students Loan
+97866.310 * 100013011
+9787904338559.41
+
+Ghostlink
+97866.311 * 100013011
+9787904438572.42
+
+Prenuptial Agreement
+97866.312 * 100013011
+9787904538585.43
+
+Ghenkiard of Draiknehg University College
+97866.313 * 100013011
+9787904638598.44
+
+ISRC (International Standard Recording Code)
+97866.314 * 100013011
+9787904738611.45
+
+Simple Different (Simdif)
+97866.315 * 100013011
+9787904838624.47
+
+ISPC (International Standard Public Consumer)
+97866.316 * 100013011
+9787904938637.48
+
+World (Professional Political Champagne)
+97866.317 * 100013011
+9787905038650.49
+
+Global Demographic
+97866.318 * 100013011
+9787905138663.5
+
+Whole Government
+97866.319 * 100013011
+9787905238676.51
+
+Tripped Nitch
+97866.320 * 100013011
+9787905338689.52
+
+IFPI
+97866.321 * 100013011
+9787905438702.53
+
+John Tyler University College Foundation
+97800.015707963267949 * 100013011
+9 781 274 046 800.703 104 979 284 439
+9781274046800.7
+9781274046801
+2. Citation
+Cover
+Citation
+Abstract
+Description
+Result
+John Tyler University College
+John Tyler University College Secondary School
+John Tyler University College Primary School
+John Tyler University College Elementary School
+John Tyler University College Kindergarten School
+       6. Reference
+
+
+3. Abstract
+"The broading institution for university and the educational programs online on paralegals, RegTech, Cybersecurity, FinTech, E-commerce, those integrated over 38 countries in 2024
+
+4. Description
+Online Institution based in Washington DC for Kindergarten School, Elementary School, Primary School, Secondary School, University College, Company, Organisation, and Attorney.
+
+5. Result
+12. 0. 0 The Diplomats
+John Tyler University College
+
+
+Lunar: 157 100 070
+Prostration: Washington DC
+
+The regular conventional education  in university and college as online institution to undergraduate student, postgraduate student, lecturer and instructor; an academic institution for accelerated masters degree, vocationary and diploma to professional education emission.
+In yearly profitable Fields Medalist and Laureate which offer acceleration courses for pricing, selling and marketing in £125 per course submission profesional programs eminence.
+
+"The broading institution for university and the educational programs online on paralegals, RegTech, Cybersecurity, FinTech, E-commerce, those integrated over 38 countries in 2024
+
+*Special Prize
+
+Learners Indonesia | The Great Britains
+• Daily Scholarships Programme: Rp. 13,022 | Rp. 33,022 | Rp. 52,175 (3 days)
+• Monthly Scholarships Programme:Rp. 208,700 | Rp. 390,660 | Rp. 626,100 (3 months)
+• Scholarships Programme: Rp. 990,660 | Rp. 1,565,242/semester for certificate.* (2 semesters)
+• Semester programme: Rp. 3,913,105 | Rp. 4,214,543 (2 semesters Regular)
+• Monthly Course: Rp. 1,304,368  | Rp. 1,404,847 (2 months regular)
+• Daily Course: Rp. 11,180 | Rp. 46,828 | Rp. 52,175 (3 days regular)
+
+Advisers
+• Diplomas (Baccalaureate)
+1. First Year of Diploma (5 semester)
+Fee: (£26×5= £130)+(Advisers) | Sum: Rp. 2,600,000+ (Advisers)
+Occupation: Laureate One+++++++++ (Diploma I)
+
+2. Second Year of Diploma (10 semester)
+Fee: (£36×10= £360)+(Advisers) | Sum: Rp. 7,200,000+ (Advisers)
+Occupation: Laureate Two+++++++++ (Diploma II)
+
+3. Third Year of Diploma (15 semester)
+Fee: (£47×15= £705)+(Advisers) | Sum: Rp. 14,100,000+ (Advisers)
+Occupation: Laureate Three+++++++++ (Diploma III)
+
+4. Fourth Year of Diploma (20 semester)
+Fee: (£62×20= £1,240)+(Advisers) | Sum: Rp. 24,800,000+ (Advisers)
+Occupation: Laureate Four+++++++++ (Diploma IV)
+
+• Bachelor Degree (25 semesters)
+Fee: (£69×25= £1,725)+(Advisers) | Sum: Rp. 34,500,000+ (Advisers)
+Occupation: Fields Medalist+++++++++ (Bachelor and Bachelorette)
+
+• Accelerated Masters, Doctoral, and Professional (Professor*)(5 semesters)
+Master
+Fee: (£78×5= £390)+(Advisers) | Sum: Rp. 7,800,000+ (Advisers)
+Occupation: Fields+++++++++ (Reverend)
+
+Doctoral
+Fee: (£196×5= £980)+(Advisers) | Sum: Rp. 19,600,000+ (Advisers)
+Occupation: Medalist+++++++++ (Doctor)
+
+Professional/International
+Fee: (£211×5= £1,055)+(Advisers) | Sum: Rp. 21,100,000+ (Advisers)
+Occupation: Fields Medalist and Laureate+++++++++ (Professor)
+
+Professional/Global
+Fee: (£558×5= £2,790)+(Advisers) | Sum: Rp. 55,800,000+ (Advisers)
+Occupation: Fields Medalist and Laureate+++++++++ (Global Professor)
+
+
+Professional Teacher Development
+Professional Service Indonesia | The Great Britains
+Majors: Sustainability and EdTech
+Masters: Genealogy*
+Discipline: Mathematics Economics Statistics Ethical and Growth hacking
+Scholarships Programme: Rp. 8,585.33/ 1 day for certificate.*
+Semester programme: Rp. 238,320 | Rp. 1,030,240
+Monthly Course: Rp. 79,440 | Rp. 257,560
+Daily Course: Rp. 2,648 | Rp. 6,439 
+
+4 months accelerated Laureate+++++++++ for conversion (Indonesia | The Great Britains)
+Cost  | 10-30-31-134-142 (£) | i-2021-1986-1-8
+sum(x, 0, 9, 35)^integral(0, 9, 35, x)= 2.406 766 569 046 222 830 157 576 750 486 274 732 245 163 613 523 190 576 963 136 165 158 983 601 509 065 868 486 474 808 412 325 047*10^801
+
+Semester: £69 | Rp. 1,380,000 ~ £211 | Rp. 4,220,000
+Monthly: £62 | Rp. 1,240,000 ~ £196 | Rp. 3,920,000
+Scholarships: £47 | Rp. 940,000 ~ £78 | Rp. 1,560,000
+Monthly Scholarships Fee: £36 | Rp. 720,000 ~ £69 | Rp. 1,380,000
+Daily: £26 | Rp. 520,000 ~ £36 | Rp. 720,000
+
+
+Forfeit:
+£125| Associated
+£125| Adjunct
+£125| Emeritus
+John Tyler University College
+
+Coin:
+John Tyler University College
+125³= 1,953,125
+Rp=£
+
+-
+
+Right Issue
+6[-]7 | 2[+]3
+A72
+E27
+2[-]3 | 8[+]9
+R83
+N38
+3[-]4 | 9[+]10
+D94
+DENAR
+ARD
+1[-]2 | 7[+]8
+A72
+2[-]3 | 8[+]9
+R83
+3[-]4 | 9[+]10
+D94
+
+£
+Rp
+John Tyler;
+• Wednesday743ish Bank
+• Profrevha Bank Central
+• Etcetera Bank
+
+12.1. Secondary of John Tyler
+
+Professional Teacher Development
+Lunar: 157 100 070
+Prostration: Washington DC
+
+• Scholarships Programme: Rp. 879,663 / 1 semester for certificate.*
+• Fee: £32+ (adviser) | Rp 640,000 + (adviser)
+• Occupation: John Tyler Postgraduate High School
+
+12. 2.  Primary of John Tyler
+
+Professional Teacher Development
+Lunar: 157 100 070
+Prostration: Washington DC
+
+• Scholarships Programme: Rp. 697,836 / 1 semester for certificate.*
+• Fee: £29+ (adviser) | Rp. 580,000 + (adviser)
+• Occupation: John Tyler Postgraduate Middle School
+
+12. 3.  Elementary of John Tyler
+
+Professional Teacher Development
+Lunar: 157 100 070
+Prostration: Washington DC
+
+• Scholarships Programme: Rp. 697,836 / 1 semester for certificate.*
+• Fee: £26+ (adviser) | Rp 520,000 + (adviser)
+• Occupation: John Tyler Postgraduate Elementary School
+
+12. 4. Kinderga4rten of John Tyler
+
+Professional Teacher Development
+Lunar: 157 100 070
+Prostration: Washington DC
+
+• Scholarships Programme: Rp. 366,978 / 1 semester for certificate.*
+• Fee: £23+ (adviser) | Rp 460,000 + (adviser)
+• Occupation: John Tyler  Postgraduate Kindergarten
+
+6. Reference
+Lunar: 
+100013011 * 1.5707963267949
+157 100 070.310 497 928 443 9
+157 100 070
+
+EIMB***
+␥␈
+100018011 * 1.6
+160028817.6
+160028818
+
+␥l␈M
+9253 108 9224 77 
+10010000100101 1101100 10010000001000 1001101 
+22045 154 22010 115 
+2425 6C 2408 4D 
+4pClbOKQiE0=
+TOPMAB*
+
+HEARNGDIKIKA*
+Planet
+0100081986 * 1.6
+160131177.6
+160131178
+
+17/32
+18/33
+19/34
+20/35
+21/36
+22/37
+23/38
+
+KIKOUKS PAOK*
+1266000652229
+National
+DOI:
+0100081986 * 1.61266000652229
+161398216.195524
+161398216
+
+1266000652229 / 4
+316 500 163 057.25
+316 500 163 057
+Global
+DOI:
+0100081986 * 1.6316500163057
+163298774.088807
+163298774
+
+1266000652229 / 3
+422000217409.(6)
+422000217410
+International
+DOI:
+0100081986 * 1.6422000217410
+164354639.585082
+164354640
+
+ISBN:
+97800.015707963267949 * 100013011
+9 781 274 046 800.703 104 979 284 439
+9781274046800.7
+9781274046801
+Dr. Hengki Ardika, EIMB
+
+
+
+ⓔⓘⓖⓗⓣ
+100013011 * 1.013417313902
+101354916.962871
+
+100013011 * 0.889398 * 10^992
+8.895 137 195 737 8*10^999
+
+100013011 * 0.12911334654146
+12 913 014.547 897 850 936 06
+
+
+
+A= 1
+B= 2
+C= 3
+D= 4
+E= 5
+F= 6
+G= 7
+H= 8
+I= 9
+J= 10
+K= 11
+L= 12
+M= 13
+N= 14
+O= 1980-1900
+P= Fathered9·Y/Finite9·X
+Q= Date/Day
+R= Remainder
+S= (Fathered9/Finite9)·YX×{(Date/Day)-W}
+T= Production/(Ownership-W)
+U= Kikouks Paok/Limited/L
+V= Ownership= [(Finite9×Day)/{(√day² ± finite9²)/Z}]
+X= 6/0
+W=0
+Y= 9/0
+Z= Zairish/(26/-1)-1 | +2
+XYWZ
+
+
+
+((9 * 20) / ((root(2, 9^2 + 20^2)) / 2022)) / 12
+(30330 root(2, 481))/481
+1 382.928 962 598 048 849 076 721 443 957 482 339 937 040 706 417 444 540 866 679 838 047 867 394 982 063 334 208 417 792 973 209 889
+1382
+11.1475511765862
+
+(9 * 20) / ((root(2, 9^2 + 20^2)) / 2022)
+(363960 root(2, 481))/481
+16 595.147 551 176 586 188 920 657 327 489 788 079 244 488 477 009 334 490 400 158 056 574 408 739 784 760 010 501 013 515 678 518 67
+16595
+0.00160042034598
+
+180 / 0.0100
+18000
+2^4 * 3^2 * 5^3
+
+180 / 0.01
+18000
+
+18000 / 12
+1500
+
+1500 / 20
+75
+
+229-154
+
+0.0131/USD
+0.0119/EUR
+0.0100/GBP
+186.4864/IDR
+
+14!
+87,178,291,200
+
+
+(080000011986.87178291200 * 100013011)
+Q 8001 0420 7884 3139 479. T 967 468 032
+
+4097 6621 4806 0299 517
+
+P 4097 6621 4806 0299 517/ O 8001 0420 7884 3139 479*(080000011986.87178291200 * 100013011)
+Q 4 097 662 148 060 299 517. T 495 480 100 606 843 947 304 387 436 623 036 757 671 643 289 755 347 468 827 776 148 294 439 713 056 387 123
+
+S 16 790 835 079 646 148 000 710 801 063 750 433 289
+R 64 016 674 347 418 546 990 655 631 339 015 952 429.449 635 328
+
+U= arctan(R/P, R/T)
+U:
+arctan((64016674347418546990655631339015952429.449635328 / 4097662148060299517), (64016674347418546990655631339015952429.449635328 / 495480100606843947304387436623036757671643289755347468827776148294439713056387123))
+90
+2 * 3^2 * 5
+90°
+1.5707963267949 rad
+100 grad
+XC
+
+EIMB***
+Lunar: 
+100013011 * 1.5707963267949
+157 100 070.310 497 928 443 9
+157 100 070
+
+␥␈
+100018011 * 1.6
+160028817.6
+160028818
+
+␥l␈M
+9253 108 9224 77 
+10010000100101 1101100 10010000001000 1001101 
+22045 154 22010 115 
+2425 6C 2408 4D 
+4pClbOKQiE0=
+TOPMAB*
+
+HEARNGDIKIKA*
+Planet
+0100081986 * 1.6
+160131177.6
+160131178
+
+17/32
+18/33
+19/34
+20/35
+21/36
+22/37
+23/38
+
+KIKOUKS PAOK*
+1266000652229
+National
+DOI:
+0100081986 * 1.61266000652229
+161398216.195524
+161398216
+
+1266000652229 / 4
+316 500 163 057.25
+316 500 163 057
+Global
+DOI:
+0100081986 * 1.6316500163057
+163298774.088807
+163298774
+
+1266000652229 / 3
+422000217409.(6)
+422000217410
+International
+DOI:
+0100081986 * 1.6422000217410
+164354639.585082
+164354640
+
+432211
+
+(080000011986.871782912022 * 100013011)
+Q 8001 0420 7884 3139 479. T 969 668 318 242
+
+2022: 425.700149775337/1148.79480778832
+2003: 421.7/1138
+
+
+79480778832 / 149775337
+530.666 666 648 862 222 222 875 051 851 827 914 765 432 976 458 600 790 863 184 637 668 349 896 618 827 170 457 309 670 416 565 312 1
+Q 530
+R 99850222
+
+
+99850222 / 530
+188 396.6(45 283 018 867 92 relative)
+Q 188396
+R 342
+
+188396 / 342
+550.(865 497 076 023 391 812 relative)
+Q 550
+R 296
+
+550 / 296
+1.85(810 relative)
+Q 1
+R 254
+
+1 / 254
+0.0(03 937 007 874 015 748 031 496 062 992 125 984 251 968 5 relative)
+Q 0
+R 1
+
+100013011 * 2.279480778832
+227 977 736.207 613 383 152
+
+100013011 * 2.2149775337
+221 526 572.442 690 970 7
+
+10000013011 * 2.2149775337
+22 149 804 156.072 690 970 7
+
+10000013011 * 2.279480778832
+22 794 837 446.644 413 383 152
+
+10000013011 * 97800.02279777362215265722214980415622794837446
+Q 978 001 500 453 832. T 843 359 170 049 721 158 953 381 360 426 436 300 099 06
+978001500453833 E5
+
+BN
+66 78 
+1000010 1001110 
+102 116 
+42 4E 
+Qk4=
+
+
+4 
+100 
+4 
+4
+BN
+
+BN==
+
+
+3833 / 2425
+1.580 618 556 701 030 927 835 051 546 391 752 577 319 587 628 865 979 381 443 298 969 072 164 948 453 608 247 422 680 412 371 134 021
+Q 1
+R 1408
+
+1 / 1408
+0.0007102(27 relative)
+Q 0
+R 1
+
+
+911 14:14
+
+O 8001042078843139479 * (080000011986.87178291202 * 100013011) / P  4097662148060299517
+
+Company Constanter
+Q 15 622 731 214 607 813 939. T 327 718 577 016 632 980 368 239 056 612 806 113 352 054 747 132 906 831 290 652 462 855 796 468 136 478 25
+
+327718577016632980368239056612806 * 11335205474713290683129065246285579646813647825 / 4097662148060299517
+
+R 906 555 317 188 029 555 440 317 679 813 142 285 604 800 467 480 599 448 581 129.375 827 650 355 221 533 312 300 607 735 039 863 807 4
+
+15622731214607813939 * 4097662148060299517
+S 64 016 674 347 418 546 989 328 755 496 947 567 463
+
+OS
+8001042078843139479 * (080000011986.87178291202 * 100013011)
+O 64 016 674 347 418 546 990 671 635 505 204 808 464.969 390 553 38
+
+15622731214607813939 * 4097662148060299517
+S 64 016 674 347 418 546 989 328 755 496 947 567 463
+
+64 016 674 347 418 546 990 671 635 505 204 808 464.969 390 553 38
+64 016 674 347 418 546 989 328 755 496 947 567 463
+
+O/S
+64016674347418546990671635505204808464.96939055338 / 64016674347418546989328755496947567463
+1
+
+Professional Constanter
+149775337 79480778832
+
+(27 relative)
+(03 937 007 874 015 748 031 496 062 992 125 984 251 968 5 relative)
+(810 relative)
+(865 497 076 023 391 812 relative)
+(45 283 018 867 92 relative)
+
+£ 039 370 078 740 157 480 314 960 629 921 259 842 519 685/Clout/C/Cubic
+£ 865 497 076 023 391 812/Cloud/C/Centimetre
+£ 4 528 301 886 792/Thunder/T/The
+£ 810/Bank/H/Hengki Ardika
+£ 27/Donation/E/E5
+
+arctan(1, 0)
+90
+
+arctan(0, 1)
+0
+
+arctan(90, 0)
+90
+
+arctan(90, 1)
+89.363 406 424 036 513 532 401 439 016 163 882 982 426 632 291 161 565 010 624 857 213 646 880 752 115 175 404 020 602 188 406 395 15
+
+
+10000013011 * 97800.02279777362215265722214980415622794837446
+978 001 500 453 832.843 359 170 049 721 158 953 381 360 426 436 300 099 06
+EIMB: 978001500453833
+U: Hengki Ardika, E5
+The Centimetre Cubic
+100013011 * 97800.02279777362215265722214980415622794837446
+9 781 274 755 873.984 047 863 550 438 097 806 724 671 519 282 300 099 06
+ISBN: 9 781 274 755 873(4)
+
+0000
+48 48 48 48 
+110000 110000 110000 110000 
+60 60 60 60 
+30 30 30 30 
+MDAwMA==
+
+
+100013011 * 36697800.02279777362215265722214980415622794837446
+3 670 257 477 355 873.984 047 863 550 438 097 806 724 671 519 282 300 099 06
+
+331 * 2.298404786355043809780672467151928230009906
+760.771 984 283 519 501 037 402 586 627 288 244 133 278 886
+
+
+(080000011986.87178292022 * 100013011)
+8 001 042 078 843 139 480.789 574 982 42
+
+(080000011986.87178292317 * 100013011)
+8 001 042 078 843 139 481.084 613 364 87
+
+(2317 - 2022) - 665 + 665 + 27 = 75 + (295 - 75) + 27
+The equation is always true
+
+
+4097 6621 4806 0299 517. T 495 480 100 606 843 947 304 387 436 623 036 757 671 643 289 755 347 468 827 776 148 294 439 713 056 387 123
+
+3923 6339 0394 0025 194
+
+1000000000000013011 * 2.21
+2210 0000 0000 0028 754.31
+
+
+e * 5
+5 e
+13.591 409 142 295 226 176 801 437 356 763 312 488 786 235 468 499 797 874 834 838 138 620 383 151 767 737 972 856 910 892 625 832 14
+
+U:
+
+12th lion
+5th lion
+3th lion
+810
+27
+--
+67
+1310
+4th lion
+7th lion
+15th lion
+
+£ 039 370 078 740 157 480 314 960 629 921 259 842 519 685/Clout/C/Cubic
+£ 865 497 076 023 391 812/Cloud/C/Centimetre
+£ 4 528 301 886 792/Thunder/T/The
+£ 810/Bank/H/Hengki Ardika
+£ 27/Donation/E/E5
+
+(27 relative)
+(03 937 007 874 015 748 031 496 062 992 125 984 251 968 5 relative)
+(810 relative)
+(865 497 076 023 391 812 relative)
+(45 283 018 867 92 relative)
+
+16 / 15 * 31
+33.0(6)
+
+((3872/4097) * 8264474891279911738) / ((3872/6013) * 8264474891279911738)
+1.467 659 262 875 274 591 164 266 536 490 114 718 086 404 686 355 870 148 889 431 291 188 674 639 980 473 517 207 712 960 702 953 381
+
+3872/6013*8264 4748 9127 9911 738
+5 321 810 540 335 243 347.(669 383 003 492 433 061 699 650 75)
+
+(3872/4097) * 8264474891279911738
+7 810 604 534 790 290 029.(176 470 588 235 294 1)
+
+
+8001042078843139479 / 4097662148060299517 * (000000001982.87178291202 * x)
+x= 0
+
+3 871.729 781 221 662 454 682 103 218 062 382 527 932 776 916 115 929 268 527 254 860 715 189 257 853 615 464 343 508 519 725 905 845
+
+3872
+
+
+96939055338 / 79480778832 * 149775337
+182 674 099.261 154 040 549 525 550 225 423 588 737 991 142 587 851 484 882 389 608 439 059 891 672 199 913 905 342 894 740 596 419 1
+182 674 099
+
+79480778832 / 105814444 * 352101023467539
+264 474 891 279 911 738.612 305 594 120 968 967 147 812 069 966 553 904 493 416 796 670 972 443 043 787 103 393 937 409 905 967 090 8
+
+8264 4748 9127 9911 738
+
+arctan(142517702999600338417233368657902342381224315737393781844246977867283801474287653078282252394897465 / 4097662148060299517, 142517702999600338417233368657902342381224315737393781844246977867283801474287653078282252394897465 / 32771857701663298036823905661280611335205474713290683129065246285579646813647825)
+90
+
+0.142 517 702 999 600 338 417 233 368 657 902 342 381 224 315 737 393 781 844 246 977 867 283 801 474 287 653 078 282 252 394 897 465 R
+
+O 8001042078843139479 * (080000011986.87178291202 * 100013011) / P  4097662148060299517
+
+Company Constanter
+Q 15 622 731 214 607 813 939. T 327 718 577 016 632 980 368 239 056 612 806 113 352 054 747 132 906 831 290 652 462 855 796 468 136 478 25
+
+327718577016632980368239056612806 * 11335205474713290683129065246285579646813647825 / 4097662148060299517
+
+R 906 555 317 188 029 555 440 317 679 813 142 285 604 800 467 480 599 448 581 129.375 827 650 355 221 533 312 300 607 735 039 863 807 4
+
+15622731214607813939 * 4097662148060299517
+S 64 016 674 347 418 546 989 328 755 496 947 567 463
+
+OS
+8001042078843139479 * (080000011986.87178291202 * 100013011)
+O 64 016 674 347 418 546 990 671 635 505 204 808 464.969 390 553 38
+
+15622731214607813939 * 4097662148060299517
+S 64 016 674 347 418 546 989 328 755 496 947 567 463
+
+64 016 674 347 418 546 990 671 635 505 204 808 464.969 390 553 38
+64 016 674 347 418 546 989 328 755 496 947 567 463
+
+O/S
+64016674347418546990671635505204808464.96939055338 / 64016674347418546989328755496947567463
+1
+
+(2018 / 2022 * 425.700149775337) / 1148.79480778832 * 6020387222952711429
+2 226 515 767 286 061 883.936 893 502 107 740 849 158 334 420 405 303 664 535 986 100 151 851 939 668 576 318 912 490 323 325 697 412
+
+(2018 / 2022 * 425.700149775337) / 1148.79480778832 * 149775337
+55 391 312.390 954 303 584 715 772 252 265 721 463 930 959 122 497 186 929 328 943 049 443 984 102 301 865 314 433 493 991 005 919 76
+
+424.858012980529/
+2022: 425.700149775337/1148.79480778832
+2003: 421.7/1138
+
+429/1157.69978657814/2002.(99)
+
+6020 3872 2295 2711 429
+
+117 259 222 783 020 906 42
+6042 
+(5589885494590 / 15622731214607813939) * (8001042078843139479 * (080000011986.87178291202 * 100013011) / 4097662148060299517)
+5 589 885 494 590.000 000 117 259 222 783 020 906 426 150 414 076 195 333 771 719 643 247 302 535 581 325 583 260 342 091 841 772 368
+
+Company Constanter
+Q 15 622 731 214 607 813 939. T 327 718 577 016 632 980 368 239 056 612 806 113 352 054 747 132 906 831 290 652 462 855 796 468 136 478 25
+
+36590603072392624070984766535064383542396070245488740371544819362656411052731057163722 / 366801330273869
+99 755 917 038 448 499 703 046 099 559 919 401 878 996 740 748 703 888 231 370 464 759 817 564.563 968 676 378 988 218 414 483 054 39
+
+925117471*6042.352101023467539
+5 589 885 494 590.366 801 330 273 869/978001500453833 * (10000013011 * 97800.02279777362215265722214980415622794837446)
+
+(5589885494590.366801330273869/978001500453833) * (10000013011 * 97800.02279777362215265722214980415622794837446)
+5 589 885 494 590.365 906 030 723 926 240 709 847 665 350 643 835 423 960 702 454 887 403 715 448 193 626 564 110 527 310 571 637 22
+
+T: 
+arctan((360771 / 452425), (360771 / 94360602052583307165153362939050138855047790006494)) = 90
+The equation is always true
+
+O 925117471 / P 452425
+Q 2044
+R 360771
+
+925117471
+arctan(arctan(66189251174719, 0), 0)
+90
+
+P 66189251174719
+
+O 352101023467539 / 978001500453833 * (10000013011 * 97800.02279777362215265722214980415622794837446)
+
+Q 352 101 023 467 538. T 943 606 020 525 833 071 651 533 629 390 501 388 550 477 900 064 944 048 163 347 651 092 440 497 751 551 967 541 9
+
+U= arctan(R/P, R/T)
+
+tan(94360602052583307165153362939050138855047790006494)
+−0.105 104 235 265 676 462 511 502 380 139 881 915 250 246 649 545 686 883 153 930 145 302 194 527 313 340 185 186 661 741 266 270 568
+
+(tan(94360602052583307165153362939050138855047790006494)) / 2
+0.66189251174719
+
+tan(66189251174719)
+−0.869 286 737 816 226 662 200 095 638 703 942 090 668 090 497 782 454 839 835 731 964 398 345 126 095 956 395 998 495 723 841 408 092
+
+Expression of fraction: transpose({10}) * eucDist({8264474891279911738}, {6020387222952711429}) * crossProduct({8264474891279911738, 3872, 0}, {6020387222952711429, 3872, 0}) * dotProduct({6020387222952711429}, {8264474891279911738})
+Result: {0, 0, 9.70185270916476*10^78}
+Trace: 0
+Rank: 1
+
+10
+
+Expression or fraction: transpose({10}) * eucDist({8264474891279911738}, {6020387222952711429}) * crossProduct({8264474891279911738, 3872, 0}, {6020387222952711429, 6042, 0}) * dotProduct({6020387222952711429}, {8264474891279911738})
+{0, 0, 2.97260219662292*10^79}
+Trace: 0
+Rank: 1
+
+2022/3
+674
+2 * 337
+DCLXXIV
+500+100+50+24
+
+Performing Rights Organization (PRO) /140006176
+Interested Parties Information (IPI) /134173
+Composer Author and Publisher (CAE) / 13902
+PIC /13417313902
+
+Performing Rights Organization (PRO) /140006176 | 13417313902
+Interested Parties Information (IPI) /134173 | 140006176
+Composer Author and Publisher (CAE) / 13902 | 140006176
+PIC / 331\2317
+
+ISRC
+US-Z01-10-05105 \ Wand Cane
+US-Z04-10-05105 \ Close
+US-Z03-10-05105 \ Rights
+US-Z02-10-05105 \ Swine
+US-Z99-10-05105 \ W
+
+UPC/EAN
+122134 950042
+
+ISWC
+W-000-000-000-0
+10000013011 * 0.12911334654146
+1 291 135 145.308 351 850 936 06
+1 291 135 145
+
+ISRC/ISWC
+Record Label/Music Publisher
+
+P Line
+2022 Blockchain
+2022 Hengki Ardika Music/Blockchain/Blockchains | 140006176
+
+Record Label
+Wednesday743ish
+
+Music Publisher
+Blockchains
+
+
+12: 21, Saturday 22 May 2022
+
+lm=nCr/lcm=nPr
+
+PQUT
+U= O/P= S
+R= Q= T
+
+arctan(64016674347418546990671635505204808464.96939055338, 64016674347418546989328755496947567463)
+45
+3^2 * 5
+45°
+0.78539816339745 rad 
+50 grad
+XLV
+
+tan(64016674347418546990671635505204808464.96939055338)
+0.465 657 418 746 408 953 822 968 381 823 257 258 545 851 144 517 751 449 312 137 405 078 236 319 528 993 121 306 102 451 271 677 458
+
+Expression or fraction 
+adjugate({{1, 8, 1986}, {5, 23, 2022}, {12, 31, 2022}})
+{{-16176, 45390, -29502}, {14154, -21810, 7908}, {-121, 65, -17}}
+Determinant 20520562500
+Trace -38003
+Rank 3
+
+Characteristic Polinomial
+ - λ^3 - 38003 λ^2 + 293089500 λ + 20520562500
+Eigen values
+-44568.7853019117
+-69.3914507203193
+6635.176752632
+
+14155 / 5
+2831
+
+45392 / 8
+5674
+
+62 / 31
+2
+
+7908 / 2022
+3.910 979 228 486 646 884 272 997 032 640 949 554 896 142 433 234 421 364 985 163 204 747 774 480 712 166 172 106 824 925 816 023 739
+
+3.910979228486646884272997032640949554896142433234421364985163204747774480712166172106824925816023739 * 3
+11.7329376854599
+
+(3.910979228486646884272997032640949554896142433234421364985163204747774480712166172106824925816023739 / 4 / 2) = 3.910979228486646884272997032640949554896142433234421364985163204747774480712166172106824925816023739 / (6 / 3 * 4)
+true
+
+O5674 / P2831
+Q2
+R12
+
+S= P*Q
+2831*2
+S5662
+
+/8
+
+2.004 238 784 881 667 255 386 789 120 452 137 054 044 507 241 257 506 181 561 285 764 747 439 067 467 326 033 203 814 906 393 500 53
+
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8
+52 984 811 020 840 692 334 864 005 651 713 175 556 340 515 718 827 269 516 072 059 342 988 343 341 575 415 047 686 329 918 756.625
+((00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8) / 7)
+7 569 258 717 262 956 047 837 715 093 101 882 222 334 359 388 403 895 645 153 151 334 712 620 477 367 916 435 383 761 416 965.232 143
+(((00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8) / 7) / 6)
+1 261 543 119 543 826 007 972 952 515 516 980 370 389 059 898 067 315 940 858 858 555 785 436 746 227 986 072 563 960 236 160.872 024
+((((00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8) / 7) / 6) / 5)
+252 308 623 908 765 201 594 590 503 103 396 074 077 811 979 613 463 188 171 771 711 157 087 349 245 597 214 512 792 047 232.174 404 8
+(((((00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8) / 7) / 6) / 5) / 4)
+63 077 155 977 191 300 398 647 625 775 849 018 519 452 994 903 365 797 042 942 927 789 271 837 311 399 303 628 198 011 808.043 601 19
+((((((00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8) / 7) / 6) / 5) / 4) / 3)
+21 025 718 659 063 766 799 549 208 591 949 672 839 817 664 967 788 599 014 314 309 263 090 612 437 133 101 209 399 337 269.347 867 06
+(((((((00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 8) / 7) / 6) / 5) / 4) / 3) / 2)
+10 512 859 329 531 883 399 774 604 295 974 836 419 908 832 483 894 299 507 157 154 631 545 306 218 566 550 604 699 668 634.673 933 53
+
+[625
+232 143
+872 024
+174 404 8
+043 601 19
+347 867 06
+673 933 53]
+
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 9
+47 097 609 796 302 837 630 990 227 245 967 267 161 191 569 527 846 461 792 064 052 749 322 971 859 178 146 709 054 515 483 339.222 22
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 10
+42 387 848 816 672 553 867 891 204 521 370 540 445 072 412 575 061 815 612 857 647 474 390 674 673 260 332 038 149 063 935 005.3
+
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 10 / 9
+4 709 760 979 630 283 763 099 022 724 596 726 716 119 156 952 784 646 179 206 405 274 932 297 185 917 814 670 905 451 548 333.922 222
+
+adjugate({{7, 43}, {12, 18}})
+{{18, -43}, {-12, 7}}
+-390
+25
+2
+λ^2 - 25 λ - 390
+35.8719917850405
+-10.8719917850405
+{{-2.40599931542004}, {1}}
+{{1.48933264875337}, {1}}
+
+
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 7
+60 554 069 738 103 648 382 701 720 744 815 057 778 674 875 107 231 165 161 225 210 677 700 963 818 943 331 483 070 091 335 721.857 14
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 6
+70 646 414 694 454 256 446 485 340 868 950 900 741 787 354 291 769 692 688 096 079 123 984 457 788 767 220 063 581 773 225 008.833 33
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 5
+84 775 697 633 345 107 735 782 409 042 741 080 890 144 825 150 123 631 225 715 294 948 781 349 346 520 664 076 298 127 870 010.6
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 4
+105 969 622 041 681 384 669 728 011 303 426 351 112 681 031 437 654 539 032 144 118 685 976 686 683 150 830 095 372 659 837 513.25
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 3
+141 292 829 388 908 512 892 970 681 737 901 801 483 574 708 583 539 385 376 192 158 247 968 915 577 534 440 127 163 546 450 017.666 7
+00423878488166725538678912045213705404450724125750618156128576474743906746732603320381490639350053 / 2
+211 939 244 083 362 769 339 456 022 606 852 702 225 362 062 875 309 078 064 288 237 371 953 373 366 301 660 190 745 319 675 026.5
+
+[5
+666 7
+25
+6
+833 33
+857 14]
+
+[7]-[6]
+2022 * 4
+8088
+7908
+|[2022]|
+(2022 * 4) - 7908
+180
+
+17! - 14!
+355 600 249 804 800
+17! - 16!
+334 764 638 208 000
+
+(17! - 16!) / (17! - 14!)
+0
+334764638208000
+
+[51|2,5|78]
+149-42
+107
+
+Finished
+ASCII
+
+91 53 49 124 50 44 53 124 55 56 93 10 
+WzUxfDIsNXw3OF0=
+
+49 52 57 45 52 50 
+MTQ5LTQy
+
+49 48 55 
+MTA3
+
+
+
+
+
+
+
+
+
+k
+1101011 
+153 
+aw==
+
+G
+71 
+1000111 
+47
+Rw==
+
+kpć
+107 4 112 263 
+1101011 100 1110000 100000111 
+153 4 160 407 
+6B 4 70 107 
+awRwxIc=
+a3DEhw==
+
+c
+65533 99 65533 
+1111111111111101 1100011 1111111111111101 
+177775 143 177775 
+FFFD 63 FFFD 
+0GON
+
+Gk
+71 107 
+1000111 1101011
+107 153 
+47 6B 
+R2s=
+
+47 153
+47153
+乫
+'k
+
+
+(2022 * 2021) * (1755 / 4 / 2) * (22 / (5 / 3 * 4))
+23666744673/8
+2 958 343 084.125
+2 958 343 084
+
+(((2022 * 2021) * (1755 / 4 / 2) * (22 / (5 / 3 * 4))) * 5) - 4444444444
+82778167813/8
+10 347 270 976.625
+10 347 270 977
+
+adjugate({{5, 12, 0}, {1119, 2400, 2022}, {23, 31, 2022}})
+{{4790118, -24264, 24264}, {-2216112, 10110, -10110}, {-20511, 121, -1428}}
+6984148704516
+4798800
+ - λ^3 + 4798800 λ^2 + 11699471958 λ + 6984148704516
+
+ISBN=ISWC
+
+674
+54 55 52 
+110110 110111 110100 
+66 67 64 
+36 37 34 
+Njc0
+
+ٴ
+1652 
+11001110100 
+3164 
+674
+2bQ=
+
+Ƽ
+444 
+110111100 
+674
+1BC 
+xrw=
+
+ISBN=ISWC
+73 83 66 78 61 73 83 87 67 
+1001001 1010011 1000010 1001110 111101 1001001 1010011 1010111 1000011 
+111 123 102 116 75 111 123 127 103 
+49 53 42 4E 3D 49 53 57 43 
+SVNCTj1JU1dD
+
+ASCII: 73 83 66 78 61 73 83 87 67 444 1652 54 55 52 
+ISBN=ISWCƼٴ674
+SVNCTj1JU1dDxrzZtDY3NA==
+
+sfxasgфᙒTUR
+115 131 102 120 97 115 131 135 103 1092 5714 84 85 82 
+1110011 10000011 1100110 1111000 1100001 1110011 10000011 10000111 1100111 10001000100 1011001010010 1010100 1010101 1010010 
+163 203 146 170 141 163 203 207 147 2104 13122 124 125 122 
+73 83 66 78 61 73 83 87 67 444 1652 54 55 52 
+c8KDZnhhc8KDwodn0YThmZJUVVI=
+
+౜
+3164
+110001011100 
+6134 
+C5C 
+4LGc
+
+ㅤ
+12644 
+11000101100100 
+30544 
+3164
+44Wk
+
+៶睐
+6134 30544
+1011111110110 111011101010000 
+13766 73520 
+17F6 7750 
+4Z+2552Q
+
+ㅤ៶睐
+12644 6134 30544
+11000101100100 1011111110110 111011101010000 
+30544 13766 73520 
+3164 17F6 7750 
+44Wk4Z+2552Q
+
+44Wk4Z+2552Q44Wk 4LGcc8KDZnhhc8KDwodn0YThmZJUVVI=SVNCTj1JU1dDxrzZtDY3NA==SVNCTj1JU1dDxrw=2bQ=Njc0
+
+
+dotProduct({12644613430544, 613430544, 12644, 3164, 1151311021209711513113510310925714848582}, {7383667861738387674441652545552, 738366786173838767, 444, 1652, 545552})
+721 463 656 054 213 851 106 615 586 884 071 945 441 687 664
+
+adjugate({{91534912450445312455569310, 495257455250, 494855}, {71, 1074112263, 655339965533}, {47153, 71107, 47153}})
+{{-4.65486113136178*10^16, -2.33528395997488*10^16, 3.24562003121966*10^23}, {3.09012453914297*10^16, 4.31614572677585*10^30, -5.9986486370341*10^37}, {-50647610488642, -6.50877301961379*10^30, 9.83187719556547*10^34}}
+Determinant 1.81546131595508*10^85
+Trace 9.83230881013815*10^34
+Rank 3
+ - λ^3 + 9.83230881013815*10^34 λ^2 + 3.90014065881268*10^68 λ + 1.81546131595508*10^85
+
+
+(181546131595508*10^85 - 721463656054213851106615586884071945441687664)
+1.81546131595508*10^85/Data Scientists	
+
+8 9 A B C D E F /ISPC ®
+10 11 12 13 14 15 16 17 /Cyberspace ©
+1000 1001 1010 1011 1100 1101 1110 1111 /GrnX
+8 9 10 11 12 13 14 15 /ASCII
+
+conjugTrans({10001001101010111100110111101111})
+{1.00010011010101*10^31}
+
+adjugate({{1.00010011010101*10^31}})
+0 matrix is singular
+0
+
+10/10
+01/08
+30/04
+23/04
+01/46
+23/14
+
+1010/Time
+
+5 * 2 / 425.700149775337 * 421.7 * 26 * (10/10) * 26 * 421.7 * 425.700149775337 / 2 * 5
+3005342041/International Startup
+13^2 * 4217^2
+
+5 * 2 / 425.700149775337 * 421.7 * 26 * (10/10) * 26 * 421.7 * 425.700149775337 * 2 * 5
+12021368164/National Startup
+,2^2 * 13^2 * 4217^2
+
+5 * 2 * 425.700149775337 * 421.7 * 26 * (10/10) * 26 * 421.7 * 425.700149775337 / 2 * 5
+544629940525064/Global Start Up
+
+5 * 2 * 425.700149775337 * 421.7 * 26 * (10/10) * 26 * 421.7 * 425.700149775337 * 2 * 5
+2.17851976210025*10^15
+2 178 519 762 100 254.055 858 876 914 655 590 417 316/Enabler
+
+26/2/Day
+5/2*425.700149775337/421.7*26/10*10/26*421.7/425.700149775337*2/5
+1
+
+5/5/Month
+1
+
+2*425.700149775337/421.7*26/10*10/26*421.7/425.700149775337*2
+4
+2^2
+IV
+
+2022 / 2003/Year
+2022/2003
+1.00948577134299
+1+19/2003
+1
+19
+2022 / 2003 * 1138 / 1138 * 421.7 / 421.7 * 1138 / 1138 * 2003 / 2022
+1
+1
+
+2022 / 2003 * 1138 / 1138 * 421.7 / 421.7 * 1138 / 1138 * 2003
+2022
+2022
+
+
+2022 / 2003 * 1138 / 1138 * 421.7 / 421.7 * 1138 / 1138
+2022/2003
+1.00948577134299
+1.009 485 771 342 985 521 717 423 864 203 694 458 312 531 203 195 207 189 216 175 736 395 406 889 665 501 747 378 931 602 596 105 841
+1+19/2003
+
+2022 / 2003 * 1138 / 1138 * 421.7 / 421.7 * 1138
+2301036/2003
+1148.79480778832
+1 148.794 807 788 317 523 714 428 357 463 804 293 559 660 509 236 145 781 328 007 988 017 973 040 439 340 988 517 224 163 754 368 447
+1148+1592/2003
+
+2022 / 2003 * 1138 / 1138 * 421.7 / 421.7
+2022/2003
+1.00948577134299
+1.009 485 771 342 985 521 717 423 864 203 694 458 312 531 203 195 207 189 216 175 736 395 406 889 665 501 747 378 931 602 596 105 841
+1+19/2003
+
+2022 / 2003 * 1138 / 1138 * 421.7
+4263387/10015
+425.700149775337/international Mathematical Olympiad
+425.700 149 775 336 994 508 237 643 534 697 953 070 394 408 387 418 871 692 461 308 037 943 085 371 942 086 869 695 456 814 777 833 3
+425+7012/10015
+
+2022 / 2003 * 1138 / 1138
+2022/2003
+1.00948577134299
+1.009 485 771 342 985 521 717 423 864 203 694 458 312 531 203 195 207 189 216 175 736 395 406 889 665 501 747 378 931 602 596 105 841
+1+19/2003
+
+2022 / 2003 * 1138
+2301036/2003
+1148.79480778832
+1 148.794 807 788 317 523 714 428 357 463 804 293 559 660 509 236 145 781 328 007 988 017 973 040 439 340 988 517 224 163 754 368 447
+1148+1592/2003
+.
+
+
+
+
+crossProduct({12, 28, 00}, {07, 43, 00})
+
+Determinant-dotProduct=product(x, 0, total months, 1) + sum(x, 0, total hours, birthtime) + integral(0, total days, birthdate, x) + derivate(x, current year, birthyear)
+Trace= Off
+Rank= On
+L= 12
+λ=21/6
+π=22/7
+Π= 1
+Λ= 11
+
+λ=6/21*3.90014065881268*10^68
+1.11432590251791*10^68
+111 432 590 251 790 857 142 857 142 857 142 857 142 857 142 857 142 857 142 857 142 857 142.(857 142)
+
+Λ=1.1
+
+Relativity= 421.700
+1138 / 2003
+0.568 147 778 332 501 248 127 808 287 568 647 029 455 816 275 586 620 069 895 157 264 103 844 233 649 525 711 432 850 723 914 128 807
+0
+1138
+
+Universal= 0071.42/42
+1.70(047619)
+Q: 1
+R: 29.42
+
+047619 / 857142
+0.0(5)
+47619
+eucDist({0071}, {42})
+29
+
+Λ=1.1
+10/11= D=Δ=4
+Hongkong
+China
+Poland
+Czechoslovakia
+Australia- Indonesia
+√a²+b²=c= OGON
+65533 99 65533 
+1111111111111101 1100011 1111111111111101 
+177775 143 177775 
+FFFD 63 FFFD 
+·
+eucDist({Y}, {X})
+Dot Product= -(product(x, 0, total months, Birthmonth) + sum(x, 0, total hours, birthtime) + integral(0, total days, birthdate, x) + derivate(x, current year, birthyear)- Determinant
+crossProduct({current hour, current minute, 00}, {birthhour, birthminute, 00})
+identityMatrix(20)
+{{1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0}, {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1}}
+20
+20
+
+eigenValues({{71, 42}, {07, 43}})
+λ<sub>1</sub> = 7 root(2, 10) + 57
+λ<sub>2</sub> = -7 root(2, 10) + 57
+λ<sub>1</sub> = 79.135 943 621 178 655 323 992 254 811 029 029 736 036 885 975 276 517 788 002 533 969 548 161 070 474 667 549 409 736 758 655 102 07
+λ<sub>2</sub> = 34.864 056 378 821 344 676 007 745 188 970 970 263 963 114 024 723 482 211 997 466 030 451 838 929 525 332 450 590 263 241 344 897 93
+
+eigenVectors({{71, 42}, {07, 43}})
+v<sub>1</sub> = {{root(2, 10) + 2}, {1}}
+v<sub>2</sub> = {{ - root(2, 10) + 2}, {1}}
+v<sub>1</sub> = {{5.162 277 660 168 379 331 998 893 544 432 718 533 719 555 139 325 216 826 857 504 852 792 594 438 639 238 221 344 248 108 379 300 295}, {1}}
+v<sub>2</sub> = {{−1.162 277 660 168 379 331 998 893 544 432 718 533 719 555 139 325 216 826 857 504 852 792 594 438 639 238 221 344 248 108 379 300 295}, {1}}
+
+cofactors({{743, 742}, {742, 743}})
+{{743, -742}, {-742, 743}}
+1485
+1486
+2
+λ^2 - 1486 λ + 1485
+1485
+1485
+{{-1}, {1}}
+{{1}, {1}}
+
+rowReduce({743, 742})
+{1, 742/743}
+{1, 0.998 654 104 979 811 574 697 173 620 457 604 306 864 064 602 960 969 044 414 535 666 218 034 993 270 524 899 057 873 485 868 102 288}
+
+luDecomp({743})
+{1} * {743}
+
+transpose({743})
+{743}
+
+© Indonesia
+246 / 11
+22.(36)
+Q 22
+R 4
+
+P= 11
+S= 242
+T= (36)
+
+U= (P-R* 3 - 1) * pi
+U= ((P-R) * 3 - 1) * pi - 2 pi * (Q-2))
+T= {P} {R} * 3 - 1 / 1.743
+T= pi adjugate({P}) - transpose({R}) * {3} * 3 - 1 / 1.743
+τ= π*((P-R)*3-1)/1.(P-R)·31
+1.743= (0743+1000)/1000
+Q=O/S
+R=O-S
+P=O/Q.T
+O= P*Q.T
+S=-(O-R)
+
+
+
+adjugate({{5, 24, 0}, {1356, 2400, 2022}, {24, 31, 2022}})
+{{4790118, -48528, 48528}, {-2693304, 10110, -10110}, {-15564, 421, -20544}}
+{0, 0, 48407662692}
+
+rowReduce({149775337, 79480778832})
+{1, 530.666666648862}
+1
+1
+
+rowReduce({500, 665})
+{1, 1.33}
+
+KPC
+1954/1967/66/36
+0.000 418 093 834 463 941 225 507 061 805 994 190 335 827 346 503 503 087 132 980 371 414 535 115 602 731 261 094 250 418 093 834 464
+0
+0.0150513780407
+
+False Finished
+Project
+((5000 / 30) (5000 / 12) ((362022 - 10) / 31) + ((5000 + (362022 + 5000) + (1 / 449!) / 2023)))
+811330803.362007
+Eminent
+((x / 30) (y / 12) ((2022 - 10) / 31) + ((x + (2022 + y) + (1 / 449!) / 2023))) / product(x, 69, 78, 36)
+4.9310428228638*10^-17 x y + 2.73511122779125*10^-16 x + 2.73511122779125*10^-16 y + 5.53039490259391*10^-13
+
+4.9310428228638*10^-17 x y + 2.73511122779125*10^-16 x + 2.73511122779125*10^-16 y + 5.53039490259391*10^-13
+4.9310428228638*10^-17 y + 2.73511122779125*10^-16
+4.9310428228638*10^-17 x + 2.73511122779125*10^-16
+((4.9310428228638*10^-17 x^2 y)/2) + ((2.73511122779125*10^-16 x^2)/2) + 2.73511122779125*10^-16 x y + 5.53039490259391*10^-13 x
+((4.9310428228638*10^-17 x y^2)/2) + 2.73511122779125*10^-16 x y + ((2.73511122779125*10^-16 y^2)/2) + 5.53039490259391*10^-13 y
+Emitent
+((x / 30) (x / 12) ((2022 - 10) / 31) + ((x + (2022 + x) + (1 / 449!) / 2023))) / product(x, 69, 78, 36)
+4.9310428228638*10^-17 x^2 + 5.47022245558251*10^-16 x + 5.53039490259391*10^-13
+4.9310428228638*10^-17 (x + 5.54671968190855 - 105.757747222553 i) (x + 5.54671968190855 + 105.757747222553 i)
+
+5.530 394 902 593 91*10^−13
+0
+0
+5.515 224 007 314 52*10^−13
+4.9310428228638*10^-17 x^2 + 5.47022245558251*10^-16 x + 5.53039490259391*10^-13
+9.8620856457276*10^-17 x + 5.47022245558251*10^-16
+((4.9310428228638*10^-17 x^3)/3) + ((5.47022245558251*10^-16 x^2)/2) + 5.53039490259391*10^-13 x
+
+Emission
+((3 / 30) (6 / 12) ((2022 - 10) / 31) + ((3 + (2022 + 6) + (1 / 449!) / 2023)))
+315308/155
+2034.24516129032
+2034+38/155
+
+Project Emission
+((x / 30) (x / 12) ((2022 - 10) / 31) + ((x + (2022 + x) + (1 / 449!) / 2023)))
+((503 x^2)/2790) + 2 x + 2022
+(503 x^2 + 5580 x + 5641380)/2790
+0.18028673835125 (x + 5.54671968190855 - 105.757747222553 i) (x + 5.54671968190855 + 105.757747222553 i)
+
+2 022
+0
+0
+2 016.453 280 318 09
+0.18028673835125 x^2 + 2 x + 2022
+0.36057347670251 x + 2
+((0.18028673835125 x^3)/3) + x^2 + 2022 x
+
+Company and Organisation Worth
+Organization
+((x / 30) (x / 12) ((362022 - 10) / 31) + ((x + (362022 + x) + (1 / 449!) / 2023)))
+((90503 x^2)/2790) + 2 x + 362022
+(90503 x^2 + 5580 x + 1010041380)/2790
+32.4383512544803 (x + 0.03082770736882 - 105.642355742032 i) (x + 0.03082770736882 + 105.642355742032 i)
+
+362 022
+0
+0
+362 021.969 172 293
+32.4383512544803 x^2 + 2 x + 362022
+64.8767025089606 x + 2
+((32.4383512544803 x^3)/3) + x^2 + 362022 x
+
+Company
+(50000000 / 30) (50000000 / 12) ((2022 - 10) / 31) + ((50000000 + (2022 + 50000000) + (1 / 449!) / 2023))
+450716945880158
+450 716 945 880 158.(200 716 845 878 136)
+
+1986 January 8, Wednesday743ish
+25 July 1959
+25071959
+DataGraph
+·
+DataGrid
+Database
+Datacenter
+·
+Dataς
+
+Romania British Empire Russia
+IMO Board = Australia
+(Profinite ⁶⁶) = (Professional Finished ²⁰²⁵)
+Project ² = Eminent ² + Emitent ²
+((5000 / 30) (5000 / 12) ((362022 - 10) / 31) + ((5000 + (362022 + 5000) + (1 / 449!) / 2023)))^2 = (((x / 30) (y / 12) ((2022 - 10) / 31) + ((x + (2022 + y) + (1 / 449!) / 2023))) / product(x, 69, 78, 36))^2 + (((x / 30) (x / 12) ((2022 - 10) / 31) + ((x + (2022 + x) + (1 / 449!) / 2023))) / product(x, 69, 78, 36))^2
+y = ((2.69739011790685*10^-32 x^2 + 5.46908448526443*10^-29 x + root(2, -2.36491255971912*10^-65 x^6 - 7.87050422459207*10^-64 x^5 - 5.39930672220142*10^-61 x^4 - 1.18179465365707*10^-59 x^3 + 6.40226239153972*10^-15 x^2 + 7.10231096317926*10^-14 x + 1.96972640032506*10^-13) + 3.02524903844083*10^-28)/(-4.86303666418332*10^-33 x^2 - 5.3947802358137*10^-32 x - 1.49616668567796*10^-31))
+y = ((2.69739011790685*10^-32 x^2 + 5.46908448526443*10^-29 x - root(2, -2.36491255971912*10^-65 x^6 - 7.87050422459207*10^-64 x^5 - 5.39930672220142*10^-61 x^4 - 1.18179465365707*10^-59 x^3 + 6.40226239153972*10^-15 x^2 + 7.10231096317926*10^-14 x + 1.96972640032506*10^-13) + 3.02524903844083*10^-28)/(-4.86303666418332*10^-33 x^2 - 5.3947802358137*10^-32 x - 1.49616668567796*10^-31))
+
+y = ((2.69739011790685*10^-32 x^2 + 5.46908448526443*10^-29 x + root(2, -2.36491255971912*10^-65 x^6 - 7.87050422459207*10^-64 x^5 - 5.39930672220142*10^-61 x^4 - 1.18179465365707*10^-59 x^3 + 6.40226239153972*10^-15 x^2 + 7.10231096317926*10^-14 x + 1.96972640032506*10^-13) + 3.02524903844083*10^-28)/(-4.86303666418332*10^-33 x^2 - 5.3947802358137*10^-32 x - 1.49616668567796*10^-31))
+y = ((2.69739011790685*10^-32 x^2 + 5.46908448526443*10^-29 x - root(2, -2.36491255971912*10^-65 x^6 - 7.87050422459207*10^-64 x^5 - 5.39930672220142*10^-61 x^4 - 1.18179465365707*10^-59 x^3 + 6.40226239153972*10^-15 x^2 + 7.10231096317926*10^-14 x + 1.96972640032506*10^-13) + 3.02524903844083*10^-28)/(-4.86303666418332*10^-33 x^2 - 5.3947802358137*10^-32 x - 1.49616668567796*10^-31))
+
+Engineering Format
+y = ((2.69739011790685*10^-32 x^2 + 5.46908448526443*10^-29 x + root(2, -2.36491255971912*10^-65 x^6 - 7.87050422459207*10^-64 x^5 - 5.39930672220142*10^-61 x^4 - 1.18179465365707*10^-59 x^3 + 6.40226239153972*10^-15 x^2 + 7.10231096317926*10^-14 x + 1.96972640032506*10^-13) + 3.02524903844083*10^-28)/(-4.86303666418332*10^-33 x^2 - 5.3947802358137*10^-32 x - 1.49616668567796*10^-31))
+y = ((2.69739011790685*10^-32 x^2 + 5.46908448526443*10^-29 x - root(2, -2.36491255971912*10^-65 x^6 - 7.87050422459207*10^-64 x^5 - 5.39930672220142*10^-61 x^4 - 1.18179465365707*10^-59 x^3 + 6.40226239153972*10^-15 x^2 + 7.10231096317926*10^-14 x + 1.96972640032506*10^-13) + 3.02524903844083*10^-28)/(-4.86303666418332*10^-33 x^2 - 5.3947802358137*10^-32 x - 1.49616668567796*10^-31))
+
+product(x, sum(x, 2022, 2024, 36), integral(0, 2022, 2, x), 1.794)
+1.99040380703588*10^999
+1.990 403 807 035 879 470 664 049 846 742 104 639 162 058 028 888 140 334 882 883 868 388 076 418 412 695 495 062 650 421 800 085 92*10^999
+
+(pi - 2 pi * (1 - 2)) / 1.794
+(500 pi)/299
+5.25349942071872
+5
+Q
+0.45477796076938
+R
+
+x
+
+Pixel
+((500*10e(21/6))-11)
+17500 e - 11
+47558.9319980333
+
+X= 10
+
+x=23 / 5 * e
+x= 12.5040964109116
+
+product(x, 0.45477796076938, (23 / 5 * e), ((500 * 10 e (21/6)) - 11))
+7.13992455704028*10^17 e + 1.44375876198709*10^55 (e)^13 - 1.17975715979517*10^53 (e)^12 + 4.44936985979891*10^50 (e)^11 - 1.02547381530603*10^48 (e)^10 + 1.61145885262377*10^45 (e)^9 - 1.82325058754003*10^42 (e)^8 + 1.52805763527165*10^39 (e)^7 - 9.60493370742179*10^35 (e)^6 + 4.52804017635599*10^32 (e)^5 - 1.58122037904495*10^29 (e)^4 + 3.97563981017015*10^25 (e)^3 - 6.81538253172026*10^21 (e)^2 - 34522712143931
+6.36820761593197*10^60
+6 368 207 615 931 969 982 404 985 885 391 142 125 598 250 316 761 704 968 036 731.510 528 733 625 177 860 783 320 480 236 679 872 184
+
+(product(x, 0.45477796076938, (23 / 5 * e), ((500 * 10 e (21/6)) - 11))) / ((pi - 2 pi * (1 - 2)) / 1.794)
+((8.6336773966828*10^54 (e)^13)/(pi)) - ((7.05494781557509*10^52 (e)^12)/(pi)) + ((2.66072317615975*10^50 (e)^11)/(pi)) - ((6.13233341553008*10^47 (e)^10)/(pi)) + ((9.63652393869013*10^44 (e)^9)/(pi)) - ((1.09030385134894*10^42 (e)^8)/(pi)) + ((9.13778465892445*10^38 (e)^7)/(pi)) - ((5.74375035703823*10^35 (e)^6)/(pi)) + ((2.70776802546088*10^32 (e)^5)/(pi)) - ((9.45569786668878*10^28 (e)^4)/(pi)) + ((2.37743260648175*10^25 (e)^3)/(pi)) - ((4.07559875396872*10^21 (e)^2)/(pi)) + ((4.26967488511008*10^17 e)/(pi)) - (20644581862070.7/(pi))
+(1/(pi)) (4.26967488511008*10^17 e + 8.6336773966828*10^54 (e)^13 - 7.05494781557509*10^52 (e)^12 + 2.66072317615975*10^50 (e)^11 - 6.13233341553008*10^47 (e)^10 + 9.63652393869013*10^44 (e)^9 - 1.09030385134894*10^42 (e)^8 + 9.13778465892445*10^38 (e)^7 - 5.74375035703823*10^35 (e)^6 + 2.70776802546088*10^32 (e)^5 - 9.45569786668878*10^28 (e)^4 + 2.37743260648175*10^25 (e)^3 - 4.07559875396872*10^21 (e)^2 - 20644581862070.7)
+1.21218393797039*10^60
+1 212 183 937 970 388 473 241 131 594 756 580 954 204 146 983 989 942 250 337 870.133 240 398 119 879 718 881 728 628 309 319 085 488
+
+D= 500
+2022/3
+674
+DCLXXIV
+2022/20
+202.2+1+2
+205.2
+kMGTPEZY= ΛΟΘΥΤςΦ ΣΜΒΨΖ
+yzăfpnmm= yzafpnμm
+
+
+adjugate({{5, 29, 2022}, {0, 0, 0}, {5, 31, 2022}})
+{{0, 4044, 0}, {0, 0, 0}, {0, -10, 0}}
+
+((4044 - 10) / 31)
+130.129032258065
+
+Hengki Ardika's Constanter
+130.823529411765
+
+144
+18 * 8
+
+7*17
+119
+
+((4044 - 10) / 31) - ((119 + (1986 + 119) + (1 / 36!) / 17))
+-2093.87096774194
+=
+((4044 - 10) / 31) - ((119 + (1986 + 119) + (1 / 36!)))
+-2093.87096774194
+
+(4044 - 10) / 100013011
+4.033 475 204 541 137 152 645 069 350 026 868 004 203 973 021 070 228 552 563 026 024 683 928 374 079 248 548 971 293 345 022 879 073*10^−5
+
+((4044 - 10) / 100013011) * 100013011
+4034
+Scientific Calculator (SC)
+SCIENCE
+(19 / 5 * e) * (3 / 5 * e) * (9 / 5 * e) * (5 / 5 * e) * (14 / 5 * e) * (3 / 5 * e) * (5 / 5 * e)
+7560.97857007986
+83 67 73 69 78 67 69 /ASCII
+
+🌏Æ8
+55356 57103 198 56 
+
+🇲🇨Æ8
+55356 56818 55356 56808 198 56 
+
+⚡Æ8
+9889 198 56 
+
+X-Æ8
+88 45 198 56 
+
+8c/Social
+OGON/Science
+8c
+OGON
+Language
+Æ8
+
+Ending
+X]b
+88 93 98
+
+Hertex
+root(8 / 3 (3 / 5 * e), 22)
+6.622831646725
+
+Vortex
+22^(8 / 3 (3 / 5 * e))
+156.634556090662
+
+(22^(8 / 3 (3 / 5 * e))) / (root(8 / 3 (3 / 5 * e), 22))
+23.6506927015302
+
+1965
+-
+1962
+3
+
+(((4044 - 10) / 31) - ((17 * 7) + (1986 (17 * 7)) + (1 / 36!) / 17))
+-236322.870967742
+Y minimum
+-200k
+
+Hertex Y
+^ 8 / 3 (3 / 5 * e)
+H.C=  Hedonism Chancellor
+H⁸.C³
+(8 / 5 * e)^8 * (3 / 5 * e)^3
+555460.157972543
+Y maximum
+500k
+
+300k X
+
+((8 / 5 * e)^8 * (3 / 5 * e)^3) - (((4044 - 10) / 31) - ((17 * 7) + (1986 (17 * 7)) + (1 / 36!) / 17))
+791783.028940285
+Y
+X
+
+((((4044 - 10) / 31) - (555460.157972543 + (1986 + 555460.157972543) + (1 / 36!) / 17)))
+-1112776.18691283
+X minimum
+-1M
+
+(((((4044 - 10) / 31) - (-236322.870967742) + (1986 + -236322.870967742) + (1 / 36!) / 17)))
+2116.12903225806
+X maximum
+2k
+
+-998k Y 
+
+((((4044 - 10) / 31) - (555460.157972543 + (1986 + 555460.157972543) + (1 / 36!) / 17))) - ((((((4044 - 10) / 31) - -236322.870967742 + (1986 + -236322.870967742) + (1 / 36!) / 17))))
+-1114892.31594509
+X
+Y
+Vortex X
+
+Hertex Y- Vortex X
+791783.028940285--1114892.31594509
+1906675.34488538
+W
+
+A
+1 / 25 * (791783.028940285 - -1114892.31594509)
+76267.013795415
+
+B
+2 / 25 * (791783.028940285 - -1114892.31594509)
+152534.02759083
+
+C
+3 / 25 * (791783.028940285 - -1114892.31594509)
+228801.041386245
+
+D
+4 / 25 * (791783.028940285 - -1114892.31594509)
+305068.05518166
+
+E
+5 / 25 * (791783.028940285 - -1114892.31594509)
+381335.068977075
+
+F
+6 / 25 * (791783.028940285 - -1114892.31594509)
+457602.08277249
+
+G
+7 / 25 * (791783.028940285 - -1114892.31594509)
+533869.096567905
+
+H
+8 / 25 * (791783.028940285 - -1114892.31594509)
+610136.11036332
+
+I
+9 / 25 * (791783.028940285 - -1114892.31594509)
+686403.124158735
+
+J
+10 / 25 * (791783.028940285 - -1114892.31594509)
+762670.13795415
+
+K
+11 / 25 * (791783.028940285 - -1114892.31594509)
+838937.151749565
+
+L
+12 / 25 * (791783.028940285 - -1114892.31594509)
+915204.16554498
+
+M
+13 / 25 * (791783.028940285 - -1114892.31594509)
+991471.179340395
+
+N
+14 / 25 * (791783.028940285 - -1114892.31594509)
+1067738.19313581
+
+O
+15 / 25 * (791783.028940285 - -1114892.31594509)
+1144005.20693123
+
+P
+16 / 25 * (791783.028940285 - -1114892.31594509)
+1220272.22072664
+
+Q
+17 / 25 * (791783.028940285 - -1114892.31594509)
+1296539.23452206
+
+R
+18 / 25 * (791783.028940285 - -1114892.31594509)
+1372806.24831747
+
+S
+19 / 25 * (791783.028940285 - -1114892.31594509)
+1449073.26211289
+
+T
+20 / 25 * (791783.028940285 - -1114892.31594509)
+1525340.2759083
+
+U
+21 / 25 * (791783.028940285 - -1114892.31594509)
+1601607.28970372
+
+V
+22 / 25 * (791783.028940285 - -1114892.31594509)
+1677874.30349913
+
+X
+23 / 25 * (791783.028940285 - -1114892.31594509)
+1754141.31729455
+
+Y
+24 / 25 * (791783.028940285 - -1114892.31594509)
+1830408.33108996
+
+Z
+26 / 25 * (791783.028940285 - -1114892.31594509)
+1982942.35868079
+
+Citation
+H index
+hï index
+G index
+
+Beginning
+a[
+97 91 
+1100001 1011011 
+141 133 
+61 5B 
+YVs=
+
+
+(0 - 1969) + (1986 - 1959)
+-1942
+(0 - 1969) - (1986 - 1959)
+-1996
+
+(1955 - 1969) + (2017 - 1959)
+44
+
+(1955 - 1969) - (2017 - 1959)
+-72
+
+
+(1917 - 1969) - (1982 - 1959)
+-75
+(1917 - 1969) + (1982 - 1959)
+-29
+(1917 - 1969) * (1982 - 1959)
+-1196
+(1917 - 1969) / (1982 - 1959)
+-2.26086956521739
+(1917 - 1969) e (1982 - 1959)
+-3251.06506683702
+(1917 - 1969) pi (1982 - 1959)
+-3757.34481369339
+(1917 - 1969) i (1982 - 1959)
+-1196 i
+(1917 - 1969) ln((1982 - 1959))
+-163.045699228316
+(1917 - 1969) log((1982 - 1959))
+-70.8098474729148
+(1917 - 1969)^(1982 - 1959)
+-2.93816988845485*10^39
+(1917 - 1969) root(2, (1982 - 1959))
+-249.383239212261
+(1917 - 1969)^2 (1982 - 1959)
+62192
+
+(1917 - 1969)^-1 (1982 - 1959)
+-0.44(230769)
+(1917 - 1969) tan((1982 - 1959))
+-82.5839603363462
+(1917 - 1969) cos((1982 - 1959))
+(1917 - 1969) sin((1982 - 1959))
+44.0034610171089
+(1917 - 1969) arctan((1982 - 1959))
+-79.421962432975
+(1917 - 1969) arccos((1982 - 1959))
+-199.064760509321 i
+(1917 - 1969) arcsin((1982 - 1959))
+-81.6814089933346 + 199.064760509321 i
+(1917 - 1969)^3 (1982 - 1959)
+-3233984
+(1917 - 1969) 10^(1982 - 1959)
+-5.2*10^24
+(1917 - 1969) (e)^(1982 - 1959)
+-506729779204.943
+(1917 - 1969) y (1982 - 1959)
+-1196 y
+(1917 - 1969) x (1982 - 1959)
+-1196 x
+(1917 - 1969) random (1982 - 1959)
+-90.9743256595664
+(1917 - 1969) mod (1982 - 1959)
+17
+(1917 - 1969) imaginary((1982 - 1959))
+0
+(1917 - 1969) argument((1982 - 1959))
+0
+
+Æ= ( 3 / 5 * e)^3
+Æ= 4.33847597540854
+æ= root(3, 75 e)/5
+(root(3, 75 e) (e)^((2 i pi)/3))/5
+(root(3, 75 e) (e)^( - ((2 i pi)/3)))/5
+1.1771051074186
+1.177 105 107 418 598 338 135 205 869 352 844 046 297 197 119 576 893 577 517 318 733 966 153 263 204 093 560 703 452 540 754 358 744
+-0.5885525537093 + 1.01940292594892 i
+-0.5885525537093 - 1.01940292594892 i
+
+
+H
+17*7=119
+H= ¹119
+
+Ghï=·
+(1.5707963267949 * 2) - pi
+6.76153735661672*10^-15
+
+E=(CM)²·
+E= ((3 / 5 * e) * 3.065 662 009 762 019 346 629 364 751 345 507 228 715 092 758 598 065 287 565 306 680 812 179 131 207 498 361 309 560 619 549 330 365)²·
+
+hï= (25)
+· Hypotenuse 25
+Hi= hi
+
+h= (OG-10)*(OG-20)
+
+H / Hi
+119 / 25
+4.76
+4
+Q
+19
+R
+
+A= PP·¹
+D= Eigen Values
+P= Eigen vector 1
+P·¹= Eigen vector 0
+
+P- line: 2022 Kikouks Paok
+3957054 - 0x0 - ({{1.02034097163667, -0.9855761454608}, {1, 1}} * {{3949.78694052132, 0}, {0, 26.2130594786803}} * {{0.49852508434994, 0.49133443104913}, {-0.49852508434994, 0.50866556895087}})
+0x0 matrix is singular
+0x78C27C
+1
+λ^0x2 + 0xFFFFFFFFFF873D84 λ
+0x78C27C
+0x0
+{{0x1}, {0x1}}
+{{0xFFFFFFFFFFFFFFFF}, {0x1}}
+
+Olympiad 27
+The Olympians 27
+Crazys Bampot Out Of The Town
+Anjink
+G
+
+<愾
+60 24894 
+111100 110000100111110 
+74 60476 
+3C 613E
+POaEvg==
+
+ν6
+3 957 054
+11 1110111101 110110 
+3 1675 66 
+3 3BD 36 
+A869Ng==
+
+愾
+3957054 
+1111000110000100111110 
+17060476
+3C613E 
+5oS+
+
+6024894 - 3957054
+2067840
+2^7 * 3^2 * 5 * 359
+
+趀
+2067840
+111111000110110000000 
+7706600 
+1F8D80 
+6LaA
+
+谧
+494631 
+1111000110000100111 
+1706047 
+78C27
+6LCn
+
+
+
+Lu decomposition
+luDecomp({{63, 2022}, {08011986, 000000000}})
+{{1, 0}, {2670662/21, 1}} * {{63, 2022}, {0, -257146598.(285714)}}
+
+63BC
+2022BCE
+08011986AD
+36ADE
+
+Derivative
+derivate(x, 63, 36)
+0
+
+Integral
+integral(36, 63, 2022, x)
+54594
+
+Summary
+sum(x, 36, 63, 2022)
+56616
+2^3 * 3 * 7 * 337
+
+Diagonalization
+Expression
+diagonalize({{2022, 1967}, {1956, 1954}})
+Result
+{{(root(2, 240538)/489) + (17/978),  - (root(2, 240538)/489) + (17/978)}, {1, 1}} * {{4 root(2, 240538) + 1988, 0}, {0, -4 root(2, 240538) + 1988}} * {{(489 root(2, 240538))/481076, -1.76687259393526*10^-5 root(2, 240538) + (1/2)}, { - ((489 root(2, 240538))/481076), ((17 root(2, 240538))/962152) + (1/2)}}
+Decimal value
+{{1.02034097163667, -0.9855761454608}, {1, 1}} * {{3949.78694052132, 0}, {0, 26.2130594786803}} * {{0.49852508434994, 0.49133443104913}, {-0.49852508434994, 0.50866556895087}}
+
+Product
+Expression
+(product(x, 15705853.0287658, -2712432.21758067, 408946702.677843)) - 1
+Decimal value
+0
+
+crossProduct
+Expression
+crossProduct({2.3957054, 3976.3957054, 103536.3957054}, {3949.78694052132, 26.2130594786803, 0.3957054})
+Result
+{-2712432.21758067, 408946702.677843, -15705853.0287658}
+Trace
+-2712432.21758067
+Rank
+1
+
+dotProduct
+Expression
+dotProduct({2022}, {1957})
+Decimal value
+3957054
+Prime Factorization
+2 * 3 * 19 * 103 * 337
+
+Adjugate
+Expression
+adjugate({{2022, 1967}, {1956, 1954}})
+{{1954, -1967}, {-1956, 2022}}
+Determinant
+103536
+Trace
+3976
+Rank
+2
+Characteristic Polinomial/ LoTutsf smbßz
+λ^2 - 3976 λ + 103536
+Eigen Values
+3949.78694052132
+26.2130594786803
+Eigen Vectors
+{{-0.9855761454608}, {1}}
+{{1.02034097163667}, {1}}
+
+OG
+International Mathematical Olympiad first Event
+21 July 1959
+
+∅
+((2022 - 10) / 31) + ((5000 + (2022 + 5000) + (1 / 449!) / 17))
+374694/31
+12086.9032258065
+12086+28/31
+
+62021+22/7
+434169/7
+62024.(142857)
+62024+1/7
+
+11986+08/16
+11986 + (08/16)
+23973/2
+11986.5
+11986+1/2
+
+((12186 + 28) / 31)
+394
+2 * 197
+CCCXCIV
+
+((12186 + 28) / 31) - 1
+393
+3 * 131
+CCCXCIII
+
+((112186 + 28) / 31) -1
+112183/31
+3 618.(806 451 612 903 225)
+3618+25/31
+
+((12086 + 28) / 31) - 1
+12083/31
+389.(774 193 548 387 096)
+389+24/31
+
+81989+28/31
+81989 + (28/31)
+81 989.(903 225 806 451 612)
+81989+28/31
+
+3200918 + 31 / 16
+51214719/16
+3200919.9375
+3200919+15/16
+
+31/30+20
+631/30
+21.0(3)
+21+1/30
+
+20 + (31/30)
+631/30
+21.0(3)
+21+1/30
+
+
+
+O ((2022 - 10) / 31) - ((250000000 + (2022 + 250000000) + (1 / 449!) / 17))
+−500 001 957.(096 774 193 548 387)
+
+G ((2022 - 10) / 31) - ((250000000 + (2022 + 250000000) + (1 / 449!) / 17)) x y
+-500002022 x y + (2012/31)
+2 (-250001011 x y + (1006/31))
+(-15500062682 x y + 2012)/31
+
+-500002022 x y + 64.9032258064516
+-500002022 y
+-500002022 x
+-250001011 x^2 y + 64.9032258064516 x
+-250001011 x y^2 + 64.9032258064516 y
+
+0
+((4044 - 10) / 31) - ((x + (1986 + x) + (1 / 36!) / 17))
+-2 x - (57532/31)
+2 ( - x - (28766/31))
+(-62 x - 57532)/31
+
+−1 855.870 967 741 94
+0
+−2 x - 1 855.870 967 741 935 483 870 967 741 935 483 870 967 741 935 642 001 571 641 149 388 970 474 545 545 334 767 804 371 264 331 410 858
+-2
+ - x^2 - 1855.87096774194 x
+
+G
+((4044 - 10) / 31) - ((x + (1986 + x) + (1 / 36!) / y))
+-2 x - ((2.68822026628664*10^-42)/y) - (57532/31)
+
+-2 x - ((2.68822026628664*10^-42)/y) - 1855.87096774194
+
+−2 x - ((2.688 220 266 286 636 386 691 615 661 367 465 246 222 698 590 408 178 138 699 979 370 596 654 326 184 377 075 038 127 964 638 702 973*10^−42)/y) - 1 855.(870 967 741 935 483)
+-2
+ - x^2 - ((2.68822026628664*10^-42 x)/y) - 1855.87096774194 x
+
+130.823529411765 - 130.129032258065
+0.6944971537
+random * 0.6944971537
+0.37768000575684
+0.377 680 005 756 839 992 665 681 641 465 400 495 064 165 377 534 931 053 669 595 654 563 905 213 276 628 540 622 746 392 547 824 43
+
+product(x, 0, 1, random * 0.6944971537)
+0.3527421557705
+0.352 742 155 770 504 400 276 615 012 489 973 528 278 132 201 319 493 077 857 245 465 672 597 605 492 512 741 596 248 929 873 855 836
+
+argument(product(x, 0, 1, random * 0.6944971537))
+0
+
+(Birthyear-1959)
+OG
+ON
+(Birthyear-1969)
+
+rank({product(x, 421.7 / 1138, 421.7, 421.7 * (421.7 / 1138))})
+1
+I
+
+OG/ON
+(6.76153735661672*10^-15) / (product(x, 421.7 / 1138, 421.7, 421.7 * (421.7 / 1138)))
+1.04481833248873*10^-940
+1.044 818 332 488 727 531 060 354 486 142 846 518 158 322 489 080 242 006 634 742 414 625 907 008 433 896 906 935 982 655 535 557 108*10^−940
+
+15 / 25 * (791783.028940285 - -1114892.31594509) * (21 / 25 * (791783.028940285 - -1114892.31594509)) * (20 / 25 * (791783.028940285 - -1114892.31594509)) * (5 / 25 * (791783.028940285 - -1114892.31594509)) * (18 / 25 * (791783.028940285 - -1114892.31594509)) * 42 * (19 / 25 * (791783.028940285 - -1114892.31594509)) * (16 / 25 * (791783.028940285 - -1114892.31594509)) * (1 / 25 * (791783.028940285 - -1114892.31594509)) * (3 / 25 * (791783.028940285 - -1114892.31594509)) * (5 / 25 * (791783.028940285 - -1114892.31594509))
+7.23043810723183*10^59
+723 043 810 723 183 145 134 765 432 591 176 821 855 274 182 890 499 351 322 452.245 499 223 353 719 213 511 906 533 505 051 678 713 7
+
+IAIIOT
+51125302022 / 51425342022 * (product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^8))
+0
+
+51125302022 / 51425342022 * (product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^7))
+0
+
+51125302022 / 51425342022 * (product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^6))
+0
+
+Nuclear
+51125302022 / 51425342022 * (product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^5))
+1.971 895 493 913 693 440 507 559 262 996 090 846 072 178 586 601 119 187 756 070 374 033 694 522 441 406 166 725 423 028 321 788 93*10^−910
+
+Radioactive
+51125302022 / 51425342022 * (product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^4))
+1.719 486 835 634 870 939 836 179 189 712 905 497 170 024 464 888 922 784 206 282 986 566 186 025 639 980 103 965 224 676 828 191 235*10^−728
+
+Energy
+51125302022 / 51425342022 * (product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^3))
+1.499 387 258 121 615 560 090 689 200 605 807 749 175 595 227 591 892 497 541 453 514 217 115 300 345 342 473 531 488 591 945 496 758*10^−546
+
+Emotion
+1.307 461 100 152 818 063 832 719 810 920 048 085 200 231 050 025 792 701 352 443 544 998 175 528 567 183 565 094 032 389 728 948 817*10^−364
+
+Motion
+51125302022 / 51425342022 * product(x, 421.7 / 1138, 421.7, (421.7 / 1138))
+1.140 102 077 801 012 762 073 386 113 113 628 644 959 606 545 832 868 414 720 459 336 084 296 763 672 935 848 550 418 104 011 319 224*10^−182
+
+Word
+51125302022 / 51425342022 * product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^0)
+0.994 165 522 518 612 681 362 245 894 446 955 555 923 516 809 468 814 620 458 646 212 793 485 813 250 270 889 953 323 799 402 770 65
+
+Letter
+51125302022 / 51425342022 * product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^0.5)
+1.064 636 171 610 564 742 383 532 783 800 770 462 254 669 932 811 336 197 521 781 195 344 323 284 076 230 802 136 892 925 951 732 28*10^−91
+
+
+Eminent
+51125302022 / 51425342022 * product(x, 421.7 / 1138, 421.7, (421.7 / 1138)^9)
+0
+
+E= mc²
+E= (product(x, 0, 8, 13 / 5 * e)) (3 / 5 * e)^2
+E= 1954.62132443136 (e)^11
+E= 117031274.178551
+E= 117 031 274.178 550 900 601 329 621 480 419 726 959 518 165 553 686 388 646 677 577 944 848 068 435 031 685 338 277 422 684 347 071 5
+
+E= cmc
+E= product(x, 0, 19, (13 / 5 * e)) (3 / 5 * e) (3 / 5 * e)
+E= 257 186 437 106 613 461.873 386 678 557 190 045 981 547 023 903 323 385 656 165 047 306 514 388 274 404 960 322 108 025 532 211 489 7
+
+E= cm
+E= (3 / 5 * e) (13 / 5 * e) 
+é= 11.5269275143318
+E= product(x, 0, 12, (13 / 5 * e)) (3 / 5 * e)
+E= 179030704498.954
+
+E= (mc)²
+E= ((product(x, 0, 12, (13 / 5 * e)) (3 / 5 * e)) (product(x, 0, 19, (13 / 5 * e)) (3 / 5 * e) (3 / 5 * e)))
+E= 10680073320019.8 (e)^36
+E= 46 044 269 022 772 811 077 233 194 914.396 196 825 449 542 364 284 323 520 256 450 660 116 634 879 308 805 987 722 313 689 372 969 5
+
+E= (mc)²/mc²
+E= ((product(x, 0, 12, (13 / 5 * e)) (3 / 5 * e))(product(x, 0, 19, (13 / 5 * e)) (3 / 5 * e) (3 / 5 * e)/ (product(x, 0, 8, 13 / 5 * e)) (3 / 5 * e)^2))
+E= 708135885.439214 (e)^29
+E= 2 783 918 893 465 645 620 300.301 723 195 429 409 972 020 660 710 649 253 405 201 768 483 812 750 270 641 723 088 555 305 815 080 149
+
+/
+
+ANDROID
+65 78 68 82 79 73 68 
+QU5EUk9JRA==
+
+CYBORG
+67 89 66 79 82 71 
+Q1lCT1JH
+
+2003
+50 48 48 51 
+MjAwMw==
+421.7 / 1138
+0.370 562 390 158 172 231 985 940 246 045 694 200 351 493 848 857 644 991 212 653 778 558 875 219 683 655 536 028 119 507 908 611 599
+
+2022
+50 48 50 50 
+MjAyMg==
+2022 / 2003 * 421.7 / 1138
+0.374 077 460 259 522 842 274 374 027 710 630 890 220 030 235 841 317 110 450 317 493 882 199 547 778 507 984 947 008 310 030 560 486
+
+(2022 / 2003 * 421.7 / 1138) / 3 * 4
+0.498 769 947 012 697 123 032 498 703 614 174 520 293 373 647 788 422 813 933 756 658 509 599 397 038 010 646 596 011 080 040 747 315
+
+  
+IA==
+32 
+100000 
+40
+20
+
+ 10
+IDEw
+
+ 10 W
+32 49 48 32 87 
+IDEwIFc=
+
+51425342022/10
+5142534202
+
+W
+87 
+Vw==
+
+IIOT
+9678
+OTY3OA==
+
+SUlPVA==
+
+IAIIOT
+SUFJSU9U
+
+AIIOT
+65 73 73 79 84 
+1000001 1001001 1001001 1001111 1010100 
+101 111 111 117 124 
+41 49 49 4F 54 
+QUlJT1Q=
+
+EMITENT
+conjugTrans({8}) transpose(adjugate({8}))
+{0}
+
+Revisionist
+CYBORG
+(2022 / 2003 * 1138)
+1 148.794 807 788 317 523 714 428 357 463 804 293 559 660 509 236 145 781 328 007 988 017 973 040 439 340 988 517 224 163 754 368 447
+
+(2022 / 2003 * 1138) / 1148.794807788317523714428357463804293559660509236145781328007988017973040439340988517224163754368447
+1/CYBORG
+
+2022 / 2003 * (421.7 / 1138)
+0.37407746025952/Android
+
+2022 / 2003 * (1138 / 2003)
+0.57353709824679/Cyborg
+
+eucDist({0.57353709824679}, {0.37407746025952})
+0.19945963798727/Micro Sustainable System
+
+1001110 1010101 1000011 1001100 1000101 1000001 1010010 
+116 125 103 114 105 101 122 
+4E 55 43 4C 45 41 52 
+
+69 77 73 84 69 78 84 10 49 48 48 49 49 49 48 32 49 48 49 48 49 48 49 32 49 48 48 48 48 49 49 32 49 48 48 49 49 48 48 32 49 48 48 48 49 48 49 32 49 48 48 48 48 48 49 32 49 48 49 48 48 49 48 32 10 49 49 54 32 49 50 53 32 49 48 51 32 49 49 52 32 49 48 53 32 49 48 49 32 49 50 50 32 10 52 69 32 53 53 32 52 51 32 52 67 32 52 53 32 52 49 32 53 50 32 
+1000101 1001101 1001001 1010100 1000101 1001110 1010100 1010 110001 110000 110000 110001 110001 110001 110000 100000 110001 110000 110001 110000 110001 110000 110001 100000 110001 110000 110000 110000 110000 110001 110001 100000 110001 110000 110000 110001 110001 110000 110000 100000 110001 110000 110000 110000 110001 110000 110001 100000 110001 110000 110000 110000 110000 110000 110001 100000 110001 110000 110001 110000 110000 110001 110000 100000 1010 110001 110001 110110 100000 110001 110010 110101 100000 110001 110000 110011 100000 110001 110001 110100 100000 110001 110000 110101 100000 110001 110000 110001 100000 110001 110010 110010 100000 1010 110100 1000101 100000 110101 110101 100000 110100 110011 100000 110100 1000011 100000 110100 110101 100000 110100 110001 100000 110101 110010 100000 
+105 115 111 124 105 116 124 12 61 60 60 61 61 61 60 40 61 60 61 60 61 60 61 40 61 60 60 60 60 61 61 40 61 60 60 61 61 60 60 40 61 60 60 60 61 60 61 40 61 60 60 60 60 60 61 40 61 60 61 60 60 61 60 40 12 61 61 66 40 61 62 65 40 61 60 63 40 61 61 64 40 61 60 65 40 61 60 61 40 61 62 62 40 12 64 105 40 65 65 40 64 63 40 64 103 40 64 65 40 64 61 40 65 62 40 
+45 4D 49 54 45 4E 54 A 31 30 30 31 31 31 30 20 31 30 31 30 31 30 31 20 31 30 30 30 30 31 31 20 31 30 30 31 31 30 30 20 31 30 30 30 31 30 31 20 31 30 30 30 30 30 31 20 31 30 31 30 30 31 30 20 A 31 31 36 20 31 32 35 20 31 30 33 20 31 31 34 20 31 30 35 20 31 30 31 20 31 32 32 20 A 34 45 20 35 35 20 34 33 20 34 43 20 34 35 20 34 31 20 35 32 20 
+RU1JVEVOVAoxMDAxMTEwIDEwMTAxMDEgMTAwMDAxMSAxMDAxMTAwIDEwMDAxMDEgMTAwMDAwMSAx
+MDEwMDEwIAoxMTYgMTI1IDEwMyAxMTQgMTA1IDEwMSAxMjIgCjRFIDU1IDQzIDRDIDQ1IDQxIDUy
+IA==
+
+
+
+NUCLEAR
+78 85 67 76 69 65 82 
+TlVDTEVBUg==
+
+RADIOACTIVE
+82 65 68 73 79 65 67 84 73 86 69 
+UkFESU9BQ1RJVkU=
+
+EMOTION
+69 77 79 84 73 79 78 
+RU1PVElPTg==
+
+MOTION
+77 79 84 73 79 78 
+TU9USU9O
+
+ENERGY
+69 78 69 82 71 89 
+RU5FUkdZ
+
+WORD
+87 79 82 68 
+V09SRA==
+
+LETTER
+76 69 84 84 69 82 
+TEVUVEVS
+
+EMINENT
+69 77 73 78 69 78 84 
+RU1JTkVOVA==
+
+
+XWYZ
+XYWZ
+24/23*5142534202
+5 366 122 645.(565 217 391 304 347 826 086 9)
+root(2, 5366122645^2 + 5142534202^2)
+7 432 424 251.879 165 490 685 541 602 298 642 173 011 868 006 643 511 159 326 583 431 365 079 602 568 444 412 906 583 591 963 910 152
+
+PROXY
+5652173913043478260869 / 8
+706 521 739 130 434 782 608.625
+565 217 391 304 347 826 086 9 5 366 122 645
+
+HOSTNAME
+59 Canadian 95
+
+PORT
+599/5
+
+Ukraine 38 Argentina
+
+ANDROID
+(2003 / 2003 * 1138) / 1138
+1
+
+(421.7 / 1138)
+0.37056239015817/Android
+
+1138 / 2003
+0.5681477783325/Cyborg
+
+eucDist({0.5681477783325}, {0.37056239015817})
+0.19758538817433/Micro Sustainable System
+
+eucDist({0.5681477783325}, {0.37056239015817}) * 421.7
+83.321758193115
+83.321 758 193 114 961/GRN Acme
+961
+GN·R
+1000111 1001110 10110111 1010010 /GrnX
+107 116 267 122 /Cyberspace ©
+47 4E B7 52 A /ISPC ®
+
+R07Ct1I=
+
+ASCII
+EIMB 1012
+69 73 77 66 32 49 48 49 50 
+Emsieleij1026
+69 109 115 105 101 108 101 105 106 49 48 50 54 
+
+GrnX
+71 114 110 88 
+
+Cyberspace ©
+67 121 98 101 114 115 112 97 99 101 32 169 
+
+ISPC ®
+73 83 80 67 32 174 
+
+LUNAR
+76 85 78 65 82 
+
+WTAB
+87 84 65 66 
+
+TMDP
+84 77 68 80 
+
+Cilukba Peekaboo
+67 105 108 117 107 98 97 32 80 101 101 107 97 98 111 111 
+
+
+CYBORG
+(2022 / 2003 * 1138)
+1 148.794 807 788 317 523 714 428 357 463 804 293 559 660 509 236 145 781 328 007 988 017 973 040 439 340 988 517 224 163 754 368 447
+
+(2022 / 2003 * 1138) / 1148.794807788317523714428357463804293559660509236145781328007988017973040439340988517224163754368447
+1/CYBORG
+((2022 / 2003 * 1138) / 1148.794807788317523714428357463804293559660509236145781328007988017973040439340988517224163754368447) / 9
+0.(1)
+
+CYBORG 1
+67 89 66 79 82 71 32 49 
+
+Cyborg 6
+CYBORG 1/6
+67 89 66 79 82 71 32 49 47 54 
+
+Cyborg 16
+CYBORG 1/16
+67 89 66 79 82 71 32 49 47 49 54 
+
+
+ANDROID 9 10
+65 78 68 82 79 73 68 32 57 32 49 48 
+
+2022 / 2003 * (421.7 / 1138)
+0.37407746025952/Android
+
+2022 / 2003 * (1138 / 2003)
+0.57353709824679/Cyborg
+
+eucDist({0.57353709824679}, {0.37407746025952})
+0.19945963798727/Micro Sustainable System
+
+eucDist({0.57353709824679}, {0.37407746025952}) * 425.700149775337
+84.9099977653153/GRN Acme
+84.909 997 765 315 336 441 365 959 99
+36 441 365 959 99
+GN·R
+
+
+65 68 84 79 85 83 
+
+((2022 / 2003 * 1138) / 1148.794807788317523714428357463804293559660509236145781328007988017973040439340988517224163754368447) / 10
+0.1
+
+((2022 / 2003 * 1138) / 1148.794807788317523714428357463804293559660509236145781328007988017973040439340988517224163754368447) / 910^337
+6.35405233835761*10^-998
+6.354 052 338 357 606 117 553 001 495 575 468 022 916 872 833 659 577 011 772 306 643 513 699 567 416 539 651 285 751 464 915 565 322*10^−998
+
+(((2022 / 2003 * 1138) / 1148.794807788317523714428357463804293559660509236145781328007988017973040439340988517224163754368447) / 910^337) / 635.40
+1.00000823707233*10^-1000
+1.000 008 237 072 333 351 833 963 093 417 605 921 138 947 565 889 137 080 858 090 438 072 662 821 437 919 365 956 208 917 991 118 244*10^−1 000
+
+635.4999999999999 * 100013011
+63 558 268 490.499 989 998 698 9
+63558268490.5
+
+635.4999999999999 * 10000013011
+6 355 008 268 490.498 999 998 698 9
+6355008268490.5
+
+337.9999999999999 * 100013011
+33804397718
+
+635.4 - 337
+298.4
+
+(635.4 - 337) * 100013011
+29843882482.4
+
+(1 / 910^337) / 635.4
+1.000 008 237 072 333 351 833 963 093 417 605 921 138 947 565 889 137 080 858 090 438 072 662 821 437 919 365 956 208 917 991 118 244*10^−1 000
+
+O 635.4 / 337 S
+3177/1685
+1.885 459 940 652 818 991 097 922 848 664 688 427 299 703 264 094 955 489 614 243 323 442 136 498 516 320 474 777 448 071 216 617 211
+1+1492/1685
+1
+Q
+298.4
+R
+
+Operation System
+
+3177-1492
+635.4 - 337 S
+
+1685
+298.4
+
+1685 - 298.4
+1386.6
+
+product(x, 0, 300, 298.4)
+8.211 915 256 577 328 614 835 721 341 936 648 551 814 001 734 975 536 908 115 280 393 981 765 744 137 049 083 606 970 467 826 485 003*10^744
+
+product(x, 0, 9, 8.211)
+1 393 030 166.469 389 377 564 001 522 567 137 886 601
+
+ç
+kPI
+1 000/1000*581
+581
+
+MPI
+1 000 000/1000*581
+581000
+
+YPI
+((10^24)/1000) * 581
+5.81*10^23
+
+9.42477796076938
+3 pi
+PIXEL
+(pi - 2 pi * (1 - 2)) 
+9.42477796076938
+
+Pixel
+(22/7)*10*(5/e)*(30/21/6)-(11)
+(5500/(147 e)) - 11
+11 ((500/(147 e)) - 1)
+(-1617 e + 5500)/(147 e)
+2.76419677852335
+
+product(x, 0, 2, 1.72117039586919)
+5.09884256732617
+1000 / 581
+1.72117039586919
+(1000 pi)/581
+5.40721627123889
+
+1685/298.4
+5.646 782 841 823 056 300 268 096 514 745 308 310 991 957 104 557 640 750 670 241 286 863 270 777 479 892 761 394 101 876 675 603 217
+5
+Q
+193
+R
+
+2022 / 1685 * 298.4
+358.08
+
+1986 / 1685 * 298.4
+351.704 688 427 299 703 264 094 955 489 614 243 323 442 136 498 516 320 474 777 448 071 216 617 210 682 492 581 602 373 887 240 356 1
+
+36 / 1685 * 298.4
+6.375 311 572 700 296 735 905 044 510 385 756 676 557 863 501 483 679 525 222 551 928 783 382 789 317 507 418 397 626 112 759 643 917
+
+1 / 1685 * 298.4
+0.177 091 988 130 563 798 219 584 569 732 937 685 459 940 652 818 991 097 922 848 664 688 427 299 703 264 094 955 489 614 243 323 442
+
+0 / 1685 * 298.4
+0
+
+
+
+(1986 / 1685 * 635.4) / (2022 / 1685 * 337)
+1051587/567845
+1.851 890 920 937 932 006 093 212 056 106 860 146 694 960 772 746 083 878 523 188 546 170 169 676 584 279 160 686 454 930 482 790 198
+1+483742/567845
+1
+344.5046884273
+R
+
+1986 / 1685 * 635.4
+6309522/8425
+748.904 688 427 299 703 264 094 955 489 614 243 323 442 136 498 516 320 474 777 448 071 216 617 210 682 492 581 602 373 887 240 356 1
+748+7622/8425
+O
+
+1986 / 1685 * 337
+1986/5
+397.2
+397+1/5
+S
+
+O (1986 / 1685 * 635.4) / (1986 / 1685 * 337) S
+3177/1685
+1.885 459 940 652 818 991 097 922 848 664 688 427 299 703 264 094 955 489 614 243 323 442 136 498 516 320 474 777 448 071 216 617 211
+1+1492/1685
+1
+Q
+351.7046884273
+R
+U= (P-R* 3 - 1) * pi
+U= ((P-R) * 3 - 1) * pi - 2 pi * (Q-2))
+
+pi - 2 pi * (1 - 2)
+3 pi
+9.424 777 960 769 379 715 387 930 149 838 508 652 591 508 198 125 317 462 924 833 776 923 449 218 858 626 995 884 104 476 026 351 204
+U
+
+T= {P} {R} * 3 - 1 / 1.743
+T= pi adjugate({P}) - transpose({R}) * {3} * 3 - 1 / 1.743
+
+(pi - 2 pi * (1 - 2)) / 1.743
+(1000 pi)/581
+5.407 216 271 238 886 813 188 714 945 403 619 422 026 109 121 127 548 745 223 656 785 383 505 002 213 784 851 339 130 508 334 108 551
+5
+0.70977796076938
+T
+
+P=O/Q.T
+1986 / 1685 * 635.4) / (1986 / 1685 * 635.4) / (1986 / 1685 * 337) . (pi - 2 pi * (1 - 2)) / 1.743)
+
+1.743= (0743+1000)/1000
+
+identityMatrix(2) pi adjugate({1}) - transpose({0}) * {3} * 3 - 1 / 1.743
+
+determinant(identityMatrix(2)) pi adjugate({1}) - transpose({0}) * {3} * 3 - 1 / 1.743
+Result as fraction { - (1000/1743)}
+Factors out (1/1743) {-1000}
+Determinant -0.57372346528973
+Trace -0.57372346528973
+Rank 1
+Characteristic Polinomial - λ - 0.57372346528973
+Eigen values -0.57372346528973
+Eigen vectors {1}
+{−0.573 723 465 289 730 349 971 313 826 735 513 482 501 434 308 663 224 325 874 928 284 566 838 783 706 253 585 771 658 060 814 687 321}
+Decimal values
+
+(determinant(identityMatrix(2)) pi adjugate({1}) - transpose({0}) * {3} * 3 - 1 / 1.743) / 351.7046884273
+{-0.00163126476322}
+
+rank({(trace((determinant(identityMatrix(2)) pi adjugate({1}) - transpose({0}) * {3} * 3 - 1 / 1.743)) / 351.7046884273)})
+1
+I
+
+luDecomp({rank({(trace((determinant(identityMatrix(2)) pi adjugate({1}) - transpose({0}) * {3} * 3 - 1 / 1.743)) / 351.7046884273)})})
+{1} * {1}
+
+
+
+
+
+75 105 107 111 117 107 115 32 80 97 111 107 32 48 46 49 
+
+luDecomp({89101112})
+{1} * {89101112}
+United Nations University College, The University Hengki Ardika Neurodevelopmental, Kikouks Paok University College, Ghenkiard of Draiknehg University College, John Tyler University College
+Right
+Left
+
+
+
+66 79 68 72 
+
+69 73 77 66 
+
+
+85 65 69 73 79 
+
+87 101 100 110 101 115 100 97 121 55 52 51 105 115 104 
+
+
+65 105 114 105 115 104 
+
+84 114 105 112 112 101 100 32 78 105 116 99 104 
+
+
+80 114 111 102 100 111 114 104 97 
+
+71 104 111 115 116 108 105 110 107 
+1000111 1101000 1101111 1110011 1110100 1101100 1101001 1101110 1101011 
+107 150 157 163 164 154 151 156 153 
+107 150 157 163 164 154 151 156 153 
+47 68 6F 73 74 6C 69 6E 6B 
+R2hvc3RsaW5r
+
+
+
+71 82 78 32 65 99 109 101 
+
+
+
+
+80 82 79 68 85 67 84 73 79 78 
+
+
+
+76 83 73 77 79 68 83 69 
+
+
+
+
+87 69 65 80 79 78 
+
+77 105 99 114 111 32 83 117 115 116 97 105 110 97 98 108 101 32 83 121 115 116 101 109 
+
+
+75 105 107 111 117 107 115 32 80 97 111 107 32 66 97 110 107 
+
+
+
+
+
+84 73 75 73 66 65 82 
+
+50 52 32 56 48 
+
+
+78 105 110 101 32 66 117 115 105 110 101 115 115 32 77 97 114 107 101 116 
+
+75 105 107 111 117 107 115 32 80 97 111 107 32 79 110 101 32 80 117 98 108 105 99 97 116 105 111 110 
+
+
+
+80 114 111 102 114 101 118 32 174 
+
+66 108 111 99 107 99 104 97 105 110 
+
+
+80 114 111 102 114 101 118 104 97 32 8482 
+
+73 78 68 79 78 69 83 73 65 
+
+
+
+71 79 86 69 82 78 77 69 78 84 
+
+80 114 101 110 117 112 116 105 97 108 32 65 103 114 101 101 109 101 110 116 
+
+
+75 105 107 111 117 107 115 32 80 97 111 107 
+
+
+78 111 110 32 70 117 110 103 105 98 108 101 32 84 111 107 101 110 
+
+
+923 959 952 933 932 962 934 32 931 924 914 936 918 
+
+
+
+80 76 65 78 69 84 
+
+
+
+Unfinished
+Finished
+False Finished 
+LSIMODSE=MSS
+False
+Ultra Airish
+FUCKOFFLIOSCC
+Thunder Cloud/Project Emissions
+
+Cyborg
+OQ(2022 / 5)P
+DV 404.4
+MN 404+2/5
+
+Android
+OQ(36 / 5)P
+DV 7.2
+MN 7+1/5
+
+Eminent/Emitent/Emission/Project
+E (31/3)/(12/4)/(2022/5)
+DV 10.(3)/3/404.4
+MN (10+1/3)/III/404+2/5
+Q 10/3/404
+R 1/0/2
+
+Clout/Properties/Cloud/thunder
+E (36 / 5) / (2022 / 5)
+F 6/337
+DV 0.017 804 154 302 670 623 145 400 593 471 810 089 020 771 513 353 115 727 002 967 359 050 445 103 857 566 765 578 635 014 836 795 252
+Q 0
+R 7.2
+
+DV
+7.2 / ((10.(3)/3)/404.4) / 0.017804154302670623145400593471810089020771513353115727002967359050445103857566765578635014836795252
+47 479.169 032 258 064 516 129 032 258 064 516 129 032 258 064 516 129 032 258 064 516 129 032 258 064 516 129 032 258 064 516 129 63
+
+10.(3)x/3/404.4y
+3x/4y=9/6
+404/10
+040.400
+07.70
+
+10 / 7.2 * ((36 + x) / 5)
+((5 x)/18) + 10
+5 ((x/18) + 2)
+(5 x + 180)/18
+
+
+10
+0
+0.2(7) x + 10
+0.2(7)
+((0.2(7) x^2)/2) + 10 x
+
+
+
+
+
+
+///
+
+(3 / 3) (36 / 3)
+12
+(4 / 3) (36 / 3)
+16
+(5 / 3) (36 / 3)
+20
+
+
+eucDist({12, 16, 20}, {108, 144, 180})
+160 root(2, 2)
+226.274169979695
+
+
+(3 / 3) (36 * 3)
+108
+(4 / 3) (36 * 3)
+144
+(5 / 3) (36 * 3)
+180
+
+46 54 4 4
+
+
+G.D
+37.6.9.86
+
+
+
+Vortex 156
+Vertex 0
+Hertex 6
+Hortex
+0
+
+156 0 6 0
+
+
+139-156
+-17
+0
+6-6
+0
+
+
+
+
+
+
+2003
+44-10
+34
+423.4
+423.4 - 421.7
+1.7
+
+421.7
+1959
+Romania 1
+1-10
+-9
+42-9
+33
+330.0
+Norway
+63-10
+53
+425.3
+2022
+
+26567.42830182663831638826301428567265670000000000000000000000 = 31 x
+
+x = 857.013816187956 - 376.730313667 - 25812.8074593045 + 26567.42830182663831638826301428567265670000000000000000000000
+x = 1234.90434504309
+x = (1.234 904 345 043 087 656 342 746 308 198 229 614 242 726 778 596 578 231 670 283 926 771 034 231 427 283 467 717 828 365 115 681*10^3)
+
+(978.12345 * 10000000000)
+9781234500000 (13 digits)
+
+(987.12345 * 10000000)
+9871234500 (10 digits)
+
+(789.12345 * 100000000)
+78912345000 (11 digits)
+
+(978.12345 * 10000000000) - (987.12345 * 10000000) - (789.12345 * 100000000)
+9692450920500 (13 digits)
+
+(978.12345 * 10000000000) (987.12345 * 10000000) (789.12345 * 100000000)
+
+7 619 212 555 575 228 509 636 250 000 000 000
+   656 342 746 308 198 229 614 242 726 778 596 578
+
+7       619 212 555 5      75 228 509 636 25         0 000 000 000
+         656 342 746 3       08 198 229 614 24         2 726 778 596.      578
+
+product(x, 5, 8, 7)
+2401
+
+product(x, 5, 7, 8)
+512
+
+product(x, 7, 8, 5)
+25
+
+1234[5]678910111213141516
+1234[.]90434504309
+
+5=.
+6=9
+7=0
+8=4
+9=3
+10=4
+11=5
+12=0
+13=4
+14=3
+15=0
+16=9
+
+Zo
+Rk
+
+26567.42830182663831638826301428567265670000000000000000000000 = 31 x
+x = 857.013816187956
+
+Ω
+ω
+857.013816187956
+857.013816187956 / 376.730313667
+2.27487352383724
+ώ
+26567.42830182663831638826301428567265670000000000000000000000 / 25812.8074593045
+1.02923435754564
+`
+Ω
+
+26567.42830182663831638826301428567265670000000000000000000000 - 25812.8074593045
+754.620842522132
+
+857.013816187956 - 376.730313667
+480.283502520956
+
+(26567.42830182663831638826301428567265670000000000000000000000 - 25812.8074593045) - (857.013816187956 - 376.730313667)
+274.337340001182
+
+- (26567.42830182663831638826301428567265670000000000000000000000 - 25812.8074593045) - (857.013816187956 - 376.730313667)
+-1234.90434504309
+
+278.52518 - (26567.42830182663831638826301428567265670000000000000000000000 - 25812.8074593045) - (857.013816187956 - 376.730313667)
+−956.379 165 043 094 316 388 263 014 285 672 656 7
+
+4097 6621 4806 0299
+
+
+4097 6621 3363 2235
+
+6072 1116 1807 2792
+
+9285 0743 8542 3639
+
+
+July 21, 1959
+
+
+517^368
+
+(26567.42830182663831638826301428567265670000000000000000000000 - 25812.8074593045) - (857.013816187956 - 376.730313667) * 517 + 4097662148060299
+4 097 662 147 812 747.050 039 187 886 316 388 263 014 285 672 656 7
+
+000001
+LSIMODSE BANK
+
+
+278.52518 * 278
+1935750001/25000
+77430.00004
+0000
+NN
+4
+WN
+
+
+product(x, 0, 12, 6) + sum(x, 0, 14, 50) + integral(0, 30, 5, x) + derivate(x, 2022, _) * 0
+13060694916
+
+adjugate({{6, 14, 50}, {5, 2022, 0}, {0, 0, 0}})
+{{0, 0, -101100}, {0, 0, 250}, {0, 0, 12062}}
+0
+12062
+1
+
+
+100000000015005 * 345
+3.45000000051767*10^16
+34 500 000 005 176 725
+
+root(0.5, 7522850963625)
+56 593 286 620 913 591 073 140 625
+
+root(0.5, 0819822961424)
+672 109 688 078 017 392 107 776
+
+root(999999999999999, (((77430 / 278) - root(2, 77430))))
+1
+9.999 999 999 999 986 633 100 546 418 465 449 247 135 831 960 390 246 392 951 821 566 585 163 851 122 269 893 749 254 880 268 954 095*10^−1
+
+root(0.999999999999999, (((77430 / 278) - root(2, 77430))))
+0.2627138280861
+
+(((77430 / 278) - root(2, 77430)))
+0.2627138280861
+
+
+root(4, 7522850963625)
+1656.13453880798
+1656.13453880798 i
+-1656.13453880798
+-1656.13453880798 i
+
+
+
+x = 857.013816187956 - 376.730313667 - 25812.8074593045 + 26567.42830182663831638826301428567265670000000000000000000000
+x = 1234.90434504309
+x = (1.234 904 345 043 087 656 342 746 308 198 229 614 242 726 778 596 578 231 670 283 926 771 034 231 427 283 467 717 828 365 115 681*10^3)
+
+product(x, 7, 8, 9)
+81
+product(x, 7, 9, 8)
+512
+product(x, 8, 9, 7)
+49
+
+(978.12345 * 10000000000)
+9781234500000 (13 digits)/ISBN
+
+(987.12345 * 10000000)
+9871234500 (10 digits)/ISWC
+
+(789.12345 * 100000000)
+78912345000 (11 digits)/ISCW-PRO
+
+(978.12345 * 10000000000) - (987.12345 * 10000000) - (789.12345 * 100000000)
+9692450920500 (13 digits)
+
+(978.12345 * 10000000000) (987.12345 * 10000000) (789.12345 * 100000000)
+
+7 619 212 555 575 228 509 636 250 000 000 000
+   656 342 746 308 198 229 614 242 726 778 596 578
+
+7       619 212 555 5      75 228 509 636 25         0 000 000 000
+         656 342 746 3       08 198 229 614 24         2 726 778 596.      578
+
+product(x, 5, 8, 7)
+2401
+
+product(x, 5, 7, 8)
+512
+
+product(x, 7, 8, 5)
+25
+
+512^2 - 81^2
+255583
+
+81 - 22
+59
+Romania
+172/2018
+
+81-23
+58
+Brazil
+171/2017
+
+
+
+1234.90434504309
+1234[5]678910111213141516
+1234[.]90434504309
+
+5=.
+6=9
+7=0
+8=4
+9=3
+10=4
+11=5
+12=0
+13=4
+14=3
+15=0
+16=9
+
+Zo
+Rk
+
+root(0.5, 77430)
+5995404900
+2^2 * 3^2 * 5^2 * 29^2 * 89^2
+
+Cover/Romania
+Citation/Hungary
+Selection/Czech Republic
+Identification/Poland
+Governance, Airish, Super Airish/Russia
+Governor/Germany
+President interim/Bulgaria
+Byte/Yugoslavia
+Bytes/Austria
+
+Conti:
+A1 a0.543 656 365 691 809 047 072 057 494 270 532 499 551 449 418 739 991 914 993 393 525 544 815 326 070 709 518 914 276 435 705 033 285
+B2 b1.087 312 731 383 618 094 144 114 988 541 064 999 102 898 837 479 983 829 986 787 051 089 630 652 141 419 037 828 552 871 410 066 571
+C3 c1.630 969 097 075 427 141 216 172 482 811 597 498 654 348 256 219 975 744 980 180 576 634 445 978 212 128 556 742 829 307 115 099 856
+D4 d2.174 625 462 767 236 188 288 229 977 082 129 998 205 797 674 959 967 659 973 574 102 179 261 304 282 838 075 657 105 742 820 133 142
+E5 e2.718 281 828 459 045 235 360 287 471 352 662 497 757 247 093 699 959 574 966 967 627 724 076 630 353 547 594 571 382 178 525 166 427
+F6 f3.261 938 194 150 854 282 432 344 965 623 194 997 308 696 512 439 951 489 960 361 153 268 891 956 424 257 113 485 658 614 230 199 713
+G7 g3.805 594 559 842 663 329 504 402 459 893 727 496 860 145 931 179 943 404 953 754 678 813 707 282 494 966 632 399 935 049 935 232 998
+H8 h4.349 250 925 534 472 376 576 459 954 164 259 996 411 595 349 919 935 319 947 148 204 358 522 608 565 676 151 314 211 485 640 266 284
+I9 i4.892 907 291 226 281 423 648 517 448 434 792 495 963 044 768 659 927 234 940 541 729 903 337 934 636 385 670 228 487 921 345 299 569
+J10 j5.436 563 656 918 090 470 720 574 942 705 324 995 514 494 187 399 919 149 933 935 255 448 153 260 707 095 189 142 764 357 050 332 855
+K11 k5.980 220 022 609 899 517 792 632 436 975 857 495 065 943 606 139 911 064 927 328 780 992 968 586 777 804 708 057 040 792 755 366 14
+L12 l6.523 876 388 301 708 564 864 689 931 246 389 994 617 393 024 879 902 979 920 722 306 537 783 912 848 514 226 971 317 228 460 399 426
+M13 m7.067 532 753 993 517 611 936 747 425 516 922 494 168 842 443 619 894 894 914 115 832 082 599 238 919 223 745 885 593 664 165 432 711
+N14 n7.611 189 119 685 326 659 008 804 919 787 454 993 720 291 862 359 886 809 907 509 357 627 414 564 989 933 264 799 870 099 870 465 997
+O15 o8.154 845 485 377 135 706 080 862 414 057 987 493 271 741 281 099 878 724 900 902 883 172 229 891 060 642 783 714 146 535 575 499 282
+P16 p8.698 501 851 068 944 753 152 919 908 328 519 992 823 190 699 839 870 639 894 296 408 717 045 217 131 352 302 628 422 971 280 532 568
+Q17 q9.242 158 216 760 753 800 224 977 402 599 052 492 374 640 118 579 862 554 887 689 934 261 860 543 202 061 821 542 699 406 985 565 853
+R18 r9.785 814 582 452 562 847 297 034 896 869 584 991 926 089 537 319 854 469 881 083 459 806 675 869 272 771 340 456 975 842 690 599 139
+S19 s10.329 470 948 144 371 894 369 092 391 140 117 491 477 538 956 059 846 384 874 476 985 351 491 195 343 480 859 371 252 278 395 632 42
+T20 t10.873 127 313 836 180 941 441 149 885 410 649 991 028 988 374 799 838 299 867 870 510 896 306 521 414 190 378 285 528 714 100 665 71
+U21 u11.416 783 679 527 989 988 513 207 379 681 182 490 580 437 793 539 830 214 861 264 036 441 121 847 484 899 897 199 805 149 805 699
+V22 v11.960 440 045 219 799 035 585 264 873 951 714 990 131 887 212 279 822 129 854 657 561 985 937 173 555 609 416 114 081 585 510 732 28
+X23 x12.504 096 410 911 608 082 657 322 368 222 247 489 683 336 631 019 814 044 848 051 087 530 752 499 626 318 935 028 358 021 215 765 57
+W24 w13.047 752 776 603 417 129 729 379 862 492 779 989 234 786 049 759 805 959 841 444 613 075 567 825 697 028 453 942 634 456 920 798 85
+Y25 y13.591 409 142 295 226 176 801 437 356 763 312 488 786 235 468 499 797 874 834 838 138 620 383 151 767 737 972 856 910 892 625 832 14
+Z26 z14.135 065 507 987 035 223 873 494 851 033 844 988 337 684 887 239 789 789 828 231 664 165 198 477 838 447 491 771 187 328 330 865 42
+
+Hertex
+root(8 / 3 (3 / 5 * e), 22)
+6.622831646725
+
+Vortex
+22^(8 / 3 (3 / 5 * e))
+156.634556090662
+
+(22^(8 / 3 (3 / 5 * e))) / (root(8 / 3 (3 / 5 * e), 22))
+23.6506927015302
+
+1965
+-
+1962
+3
+
+(((4044 - 10) / 31) - ((17 * 7) + (1986 (17 * 7)) + (1 / 36!) / 17))
+-236322.870967742
+Y minimum
+-200k
+
+Hertex Y
+^ 8 / 3 (3 / 5 * e)
+H.C=  Hedonism Chancellor
+H⁸.C³
+(8 / 5 * e)^8 * (3 / 5 * e)^3
+555460.157972543
+Y maximum
+500k
+
+300k X
+
+((8 / 5 * e)^8 * (3 / 5 * e)^3) - (((4044 - 10) / 31) - ((17 * 7) + (1986 (17 * 7)) + (1 / 36!) / 17))
+791783.028940285
+Y
+X
+
+((((4044 - 10) / 31) - (555460.157972543 + (1986 + 555460.157972543) + (1 / 36!) / 17)))
+-1112776.18691283
+X minimum
+-1M
+
+(((((4044 - 10) / 31) - (-236322.870967742) + (1986 + -236322.870967742) + (1 / 36!) / 17)))
+2116.12903225806
+X maximum
+2k
+
+-998k Y 
+
+((((4044 - 10) / 31) - (555460.157972543 + (1986 + 555460.157972543) + (1 / 36!) / 17))) - ((((((4044 - 10) / 31) - -236322.870967742 + (1986 + -236322.870967742) + (1 / 36!) / 17))))
+-1114892.31594509
+X
+Y
+Vortex X
+
+Hertex Y- Vortex X
+791783.028940285--1114892.31594509
+1906675.34488538
+W
+
+Prize
+
+A
+1 / 25 * (791783.028940285 - -1114892.31594509)
+76267.013795415
+
+B
+2 / 25 * (791783.028940285 - -1114892.31594509)
+152534.02759083
+
+C
+3 / 25 * (791783.028940285 - -1114892.31594509)
+228801.041386245
+
+D
+4 / 25 * (791783.028940285 - -1114892.31594509)
+305068.05518166
+
+E
+5 / 25 * (791783.028940285 - -1114892.31594509)
+381335.068977075
+
+F
+6 / 25 * (791783.028940285 - -1114892.31594509)
+457602.08277249
+
+G
+7 / 25 * (791783.028940285 - -1114892.31594509)
+533869.096567905
+
+H
+8 / 25 * (791783.028940285 - -1114892.31594509)
+610136.11036332
+
+I
+9 / 25 * (791783.028940285 - -1114892.31594509)
+686403.124158735
+
+J
+10 / 25 * (791783.028940285 - -1114892.31594509)
+762670.13795415
+
+K
+11 / 25 * (791783.028940285 - -1114892.31594509)
+838937.151749565
+
+L
+12 / 25 * (791783.028940285 - -1114892.31594509)
+915204.16554498
+
+M
+13 / 25 * (791783.028940285 - -1114892.31594509)
+991471.179340395
+
+N
+14 / 25 * (791783.028940285 - -1114892.31594509)
+1067738.19313581
+
+O
+15 / 25 * (791783.028940285 - -1114892.31594509)
+1144005.20693123
+
+P
+16 / 25 * (791783.028940285 - -1114892.31594509)
+1220272.22072664
+
+Q
+17 / 25 * (791783.028940285 - -1114892.31594509)
+1296539.23452206
+
+R
+18 / 25 * (791783.028940285 - -1114892.31594509)
+1372806.24831747
+
+S
+19 / 25 * (791783.028940285 - -1114892.31594509)
+1449073.26211289
+
+T
+20 / 25 * (791783.028940285 - -1114892.31594509)
+1525340.2759083
+
+U
+21 / 25 * (791783.028940285 - -1114892.31594509)
+1601607.28970372
+
+V
+22 / 25 * (791783.028940285 - -1114892.31594509)
+1677874.30349913
+
+X
+23 / 25 * (791783.028940285 - -1114892.31594509)
+1754141.31729455
+
+Y
+24 / 25 * (791783.028940285 - -1114892.31594509)
+1830408.33108996
+
+Z
+26 / 25 * (791783.028940285 - -1114892.31594509)
+1982942.35868079
+
+
+Airbnb Office
+24 / 80
+3/10
+0.3
+O
+Q
+24
+R
+
+Airbnb
+80/24
+10/3
+3.(3)
+3+1/3
+3
+Q
+8
+R
+Pence.Shilling
+50.50
+Profit: 19.5%
+Discount: 20%
+2022/6/4
+2/0/1
+
+Office:
+Constant
+9m² * Rp 700000
+Rp 6300000
+
+Sale
+(3m² / 9m² * Rp 700000 * 80)
+Rp 18666666.(6)
+
+(((3 / 9 * 700000 * 80) + (19.5% * (3 / 9 * 700000 * 80)))
+Rp 22306666.(6)
+
+Profit
+(3m² / 9m² * Rp 700000 * 80) - (9m² * Rp 700000)
+Rp 12 366 666.(6)
+
+((3 / 9 * 700000 * 80) - (9 * 700000)) + (19.5% * ((3 / 9 * 700000 * 80) - (9 * 700000)))
+Rp 14 778 166.(6)
+
+
+Building
+Constant
+80² * Rp 700000
+Rp 56000000
+
+80m² * Rp 700000 * 80
+Rp 4480000000
+
+80m² * Rp 700000 * 24
+Rp 1344000000
+
+
+
+Land
+Constant
+494m² * Rp 82000
+Rp 40508000
+
+
+Profit
+(22m² / 828m²) * Rp 82000 * 24
+Rp 52289.8550724638
+
+
+(29 / 828) * 700000 * 80 * 24 * 82000
+Rp 3 859 942 028 985.51
+
+9 / 4
+2.25
+8 / 5
+1.6
+7 / 6
+1.1(6)
+
+root(0.5, (tan((45)) * sin(45)))
+0.5
+2107A 2257A 2263A
+KPA
+HADC
+CH
+Χ
+
+19.500 - (10 * (31 / 16)) = 0.05^3 * 1000
+True
+β
+Β
+SS
+
+Special Prize
+arctan(1, 66) * arctan(1959, 2025)
+38.238456068091/Degrees
+0.01164809982409/Radians
+47.2079704544333/Gradians
+
+arctan(1, 1) * arctan(1959, 1959)
+2025/degrees
+0.61685027506808/radians
+2500/gradians
+
+Nobel Prize Laureate
+arctan(1, 63) * arctan(1959, 2022)
+40.0976397548623/degrees
+0.01221443956166/radians
+49.5032589566201/gradians
+
+arctan(90, 0) * arctan(1959, 1980)
+4022.5087592438/degrees
+1.22532623931028/radians
+4966.06019659728/gradians
+
+Master
+arctan(90, 0) * arctan(1959, 1980) * 10^10
+40225087592438/degrees
+arctan(90, 0) * arctan(1959, 1980) * 10^14
+122532623931028/radians
+arctan(90, 0) * arctan(1959, 1980) * 10^11
+496606019659728/gradians
+
+arctan(1, 63) * arctan(1959, 2022) * 10^13
+400976397548623/degrees
+arctan(1, 63) * arctan(1959, 2022) * 10^16
+122144395616631/radians
+arctan(1, 63) * arctan(1959, 2022) * 10^13
+495032589566201/gradians
+
+Doctoral
+arctan(1, 1) * arctan(1959, 1959) * 10^10
+20250000000000/degrees
+arctan(1, 1) * arctan(1959, 1959) * 10^15
+616850275068085/radians
+arctan(1, 1) * arctan(1959, 1959) * 10^10
+25000000000000/gradians
+
+arctan(1, 66) * arctan(1959, 2025) * 10^12
+38238456068091 Doctor/degrees
+arctan(1, 66) * arctan(1959, 2025) * 10^16
+116480998240893/radians
+arctan(1, 66) * arctan(1959, 2025) * 10^13
+472079704544333/gradians
+
+arctan(1, 66) * arctan(1959, 2025) * 10^13
+382384560680910/degrees
+arctan(1, 66) * arctan(1959, 2025) * 10^13
+472079704544333/radians
+arctan(1, 66) * arctan(1959, 2025) * 10^12
+38238456068091/gradians
+
+
+[Kikouks Paok A
+KPA
+Kikouks Paok Z
+KPZ]
+
+
+Belltower Fund Group
+AngelList Advisor, LLC
+Spy Agent Intelligent
+{Kikouks Paok Limited, Venture
+KPA-KPZ
+KPARD}
+(Profrevha Trademark
+Premiere Profrevha Organisation)
+Tripped Nitch
+Kikouks Paok Limited
+nCr(36, 22) nPr(36, 22)
+16 198 955 100 776 131 984 453 916 373 811 200 000 000
+Spyagentintelligent
+0705230311990593
+Kikouks Paok Limited
+
+7       619 212 555 5      75 228 509 636 25         0 000 000 000
+         656 342 746 3       08 198 229 614 24         2 726 778 596       578
+198601086563427463/Government Identification
+202106222726778596/Governance Identification
+198601086563427463 / 010000001
+19 860 106 670.(332 079 266 792 07)
+root(0.5, 33207926679207)
+1 102 766 394 331 588 050 686 148 849/Airish
+202.212345 * 100000000
+20221234500
+198601081234500
+8.6010819 * 100000000
+860108190
+2.1062220 * 100000000
+210622200
+2.2061520 * 100000000
+220615200
+
+20220615000
+
+00000000000
+
+2.206152008011986 * 100000000
+220615208.011986/University
+2.10622208011986 * 100000000
+210622208.011986/College
+
+
+
+2.106222008011986 * 100000000
+210 622 200.801 198 6/University College
+2.206222008011986 * 100000000
+220 622 200.801 198 6/University College
+
+08011986
+
+(2.206222008011986 * 100000000) * 08011986
+1 767 621 984 108 391.966 419 6
+
+000
+
+202106222726778596 - (2.206222008011986 * 100000000) * 08011986
+200 338 600 742 670 204.033 580 4
+202206220009664196
+202206220009664196 - (202106222726778596 - (2.206222008011986 * 100000000) * 08011986)
+1 867 619 266 993 991.966 419 6
+
+20220622000966419603358049664196
+
+20220622000966419603358049664196 - (202206220009664196 - (202106222726778596 - (2.206222008011986 * 100000000) * 08011986))
+20 220 622 000 966 417 735 738 782 670 204.033 580 4
+
+20220622000966419603358049664196 - (202206220009664196 - (202106222726778596 - (2.206222008011986 * 100000000) * 08011986)) / 3 / 4 / 5 / 10 / 11 / 12 / 31 / 30 / (product(x, 36, 78, 69))
+20 220 622 000 966 419 603 358 049 664 196
+Ultra Airish
+
+(20220622000966419603358049664196 - (202206220009664196 - (202106222726778596 - (2.206222008011986 * 100000000) * 08011986)) / 3 / 4 / 5 / 10 / 11 / 12 / 31 / 30 / (product(x, 36, 78, 69))) / 4
+5 055 155 500 241 604 900 839 512 416 049
+Super Airish
+
+
+
+ID/NIP: 100013011
+Name/Nama: Hengki Ardika
+Birthday/Tanggal lahir: 08-01-1986
+P/Pegawai: 2022
+
+Kualasimpang; Attorney, 15 June 2022; 15-06-2022
+
+H. Ardika
+Professional
+/5
+
+198601086563427463 / 100013011
+1 985 752 499.376 580 743 079 517 923 922 918 389 088 395 708 834 323 566 160 806 817 424 984 835 223 089 123 874 092 741 793 365 265
+
+19860108 1985 752 499
+12/752
+5/499
+31302928
+31302928 / 8
+3912866
+31302928 / 4
+7825732
+31302928 / 2
+15651464
+
+product(x, 36, 78, 69) * 31302928
+368 210 241 568 146 400 310 134 668 327 260 502 206 913 542 289 739 975 034 781 987 031 465 927 673 204 628 652 752
+
+product(x, 3, 5, 4) * 31302928
+2003387392
+
+2003/1138/421.7
+
+20031138421.7
+
+product(x, 36, 78, 69) - (20031138421.7 * 2003387392 * 10)
+11 762 805 114 209 967 844 226 414 485 164 470 946 836 460 227 929 475 959 398 092 891 684 611 281 449 245
+
+20030113804217
+
+20030113804217 - 2003387392
+20028110416825
+
+arctan(202106222726778596, 210622200.8011986)
+89.99999994029/degrees
+1.57079632575276/radians
+99.9999999336556/gradians
+
+arctan(202106222726778596, 210622200.8011986) - (arctan(90, 1))
+0.636 593 516 253 483 406 586 053 710 505 864 217 182 528 006 189 155 324 589 319 249 828 525 320 733 659 557 646 160 042 944 343 958
+
+
+(root(0.5, (97007710299228 / 2))) / 4 / 3 / 2
+98 025 998 515 614 022 763 514 541.5
+Supremacy
+(root(0.5, (97007710299228 / 2))) / 4 / 3
+196 051 997 031 228 045 527 029 083
+Vice President
+(root(0.5, (97007710299228 / 2))) / 4
+588 155 991 093 684 136 581 087 249
+President
+root(0.5, 56462864353713) / 3
+1 062 685 017 008 598 051 058 962 123
+
+198601081985752499 / 010000001
+19 860 106 212.(564 628 643 537 13)
+
+֣
+9700771
+100101000000010110100011 
+45002643 
+9405A3 
+1qM=
+
+KP2TSP 2M
+(root(0.5, (198601081985752499 / 100013011)) / 150000000) * product(x, 36, 78, 69)
+309 221 625 150 762 121 927 834 199 436 425 770 999 399 310 972 844 408 122 114 109 617 972 338 317 191 033 801 707 734.715 707 976 6
+
+(root(0.5, (198601081985752499 / 100013011)) / 200000000) * product(x, 36, 78, 69) * 10^10
+2 319 162 188 630 715 914 458 756 495 773 193 282 495 494 832 296 333 060 915 855 822 134 792 537 378 932 753 512 808 010 367 809 825
+
+((2022 - 10) / 31) - ((150000000 + (2022 + 150000000) + (1 / 449!) / 17))
+−300 001 957.(096 774 193 548 387)
+
+
+
+
+Supreme Code
+Professional Finished
+
+Ghenkiard of Draiknehg University College
+
+ ISSUES
+Close
+Rights
+Wand Cane
+W
+Swine
+
+
+
+39503722 - 2022205 - 876627 - 2185 - 2047 - 36
+36600622
+
+36  Chancellor
+2047 University
+2185   College
+876627  Faculty
+2022205  Study Program
+39503722  List
+
+
+
+0169= 070523031
+2015= 00 1990 593
+
+070523031 / 1990593
+23507677/663531
+35.428 151 812 047 967 615 680 352 538 163 250 850 374 737 578 199 059 275 301 380 041 022 951 452 155 212 039 829 337 287 933 796 61
+35+284092/663531
+35
+Q
+852276
+R
+
+35 = 852276
+36  = 876627
+
+2021 = 1 996 520.3(24 069 478 908 188 585 607 940 446 650 1)
+2021 = 00 1996 520
+0175 = 73026807.2485207
+0175 = 073026807
+0176 = 073444103
+2022 = 00 1997 508
+
+2047 / 2015 * 001990593
+2022205.39503722
+2047 = 00 2022 205
+
+0201 / 169 * 070523031
+83876504.3254438
+0201= 083876504
+
+220 622 200
+
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3))
+130032/Diploma
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3))
+43344/Bachelor
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3 / 3))
+14448/Master
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3 / 3 / 3))
+4816/Doctoral
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3 / 3 / 3 / 3))
+1605.(3)/Professional
+
+(((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5) - (31 / 30 / 5) - ((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5))
+-0.20666666666667
+
+
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 5^3) - (29 / 28 / 4)) - (31 / 30 / 5) - ((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5))
+1514.9690(714285)
+
+2022 / 1514.9690 * (714285)
+953342.45783247
+
+2022 / 1515 * (714285)
+953322.(9504)
+
+2.206222008011986 * 100000000
+220 622 200.801 198 6/University College
+
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3 / 3 / 3 / 3)) + (((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3 / 3 / 3))) + (((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3 / 3))) + (((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3 / 3))) + (((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3))) + (((((10 * 9 * 10)^2 - (9 * 8 * 9)^2))))
+584341.(3)/College
+
+220622200 - 599999
+220022201/University
+
+
+
+Laureate 4-
+Postgraduate 4
+220622200 - 210622208
+9999992/Postgraduates
+
+Laureate 10
+
+(((230622200 - 220622200) / 622200) - (31 / 30 / 5) - (29 / 28 / 4)) / 0.5
+31.2128146668503
+
+
+
+083876504 * 0201 * 204700
+3 451 073 594 128 800 (16 digits)
+
+((product(x, 36, 78, 69)) / ((((1957 / 0245 * 917) / 001997508) * 2022) / 176 * 073444103)) * 10^27
+3 801 718 337 602 421 849 098 906 150 241 585 561 857 125 234 511 663 334 086 347 966 696 516 873 357 466 458 593 187 277 994 011 467
+
+((((1957 / 0245 * 917) / 001997508) * 2022) / 176 * 073444103)
+3094075.90716683
+
+(103878506 / 083876504 * 201) / 2047 * 002022205
+245917.122740935
+00 0245 917
+
+083876504 * 0201 * 20470
+345107359412880 (15 digits)
+083876504 * 0201 * 2047
+34510735941288 (14 digits)
+083876504 * 0201 * 204
+3439272170016 (13 digits)
+083876504 * 0201 * 20
+337183546080 (12 digits)
+083876504 * 0201 * 2
+33718354608 (11 digits)
+083876504 * 0201
+16859177304 (11 digits)
+083876504 * 020
+1677530080 (10 digits)
+083876504 * 02
+167753008 (9 digits)
+083876504 * 0
+-0-
+083876504 (9 digits)
+08387650 (8 digits)
+0838765 (7 digits)
+083876 (6 digits)
+08387 (5 digits)
+0838 (4 digits)
+083 (3 digits)
+08 (2 digits)
+0 (1 digits)
+
+7101
+
+7101 / 2015 * 001990593
+7014988.03622829
+7101 = 00 7014 988
+
+((0201 + (7101 - 2047)) / 169) * 070523031
+2 192 890 697.662 721 893 491 124 260 355 029 585 798 816 568 047 337 278 106 508 875 739 644 970 414 201 183 431 952 662 721 893 491
+
+((7101 - 2022) + 176) / 169 * 070523031
+2192890697.66272
+
+220622201 / 083876504 * 0201
+528.694 691 435 875 772 790 911 743 293 449 617 308 799 613 298 141 276 846 731 714 044 734 148 671 718 601 910 256 059 313 106 325 9
+
+220622201 / 070523031 * 169
+528.694 689 384 521 774 170 483 398 536 855 286 324 831 954 542 623 104 216 833 788 666 854 094 799 186 949 296 039 190 374 560 049 8
+
+
+(220622201 / 070523031 * 169) - (220622201 / 083876504 * 0201)
+-2.05135399862043*10^-6
+
+-) Unfinished
++) Finished
+
+(220622201 / 083876504 * 0201) - (220622201 / 070523031 * 169)
+2.05135399862043*10^-6
+False Finished
+401
+5
+pyth(5, 4)
+6.40312423743285
+
+3
+log(5, 4)
+(2 ln(2))/ln(5)
+0.86135311614679
+False Finished
+Inverness of Production
+
+((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968))
+ - (6260670/31)
+−201 957.(096 774 193 548 387)
+-201957-3/31
+
+30 / 31
+0.(967 741 935 483 870)
+967.(741 935 483 870 967)*10^-3
+
+(30 / 31) * 12
+360/31
+11.(612 903 225 806 451)
+11+19/31
+
+(30 / 31) * 12 * 4
+1440/31
+46.(451 612 903 225 806)
+46+14/31
+
+((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968 / 9999999999^99 / (30 / 31) * 12 * 4))
+ - (6260670/31)
+−201 957.(096 774 193 548 387)
+−201.95(7 096 774 193 548 38)*10^3
+-201957-3/31
+
+((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / (pi * 143)!) / 1445 / 1955 / 1968))
+
+
+449! (743 - 449)!
+CAPTIONS
+lowercase
+Number
+Numeric
+Supreme294!
+Kikoukspaokltd294!
+Supreme449!
+Kikoukspaokltd449!
+Goodwillkikoukspaok294!
+kikoukspaok2nd!
+💯
+
+(30 / 31) + (((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968 / 9999999999^99 / (30 / 31) * 12 * 4)))
+ - (6260640/31)
+−201 956.(129 032 258 064 516)
+-201956-4/31
+
+x real((30 / 31) + (((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968 / 9999999999^99 / (30 / 31) * 12 * 4))))
+-201956.129032258 x
+
+0
+-201956.129032258
+ - ((201956.129032258 x^2)/2)
+
+y imaginary((30 / 31) + (((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968 / 9999999999^99 / (30 / 31) * 12 * 4))))
+0
+
+Indonesia Calendar
+lcm(2573, 2022, 1956, 1444)
+612 273 889 716
+2^2 * 3 * 19^2 * 31 * 83 * 163 * 337
+
+IMO Calendar
+arctan(2573.2022, 1956.1444)
+52.7579582643069
+0.92080007834191
+58.6199536270076
+
+x real((30 / 31)) + (((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968 / 2023 / 9999999999^99 / (30 / 31) * 12 * 4))) - 201956.129032258 x
+-201955.161290323 x - (6260670/31)
+
+x imaginary((30 / 31)) + (((2022 - 10) / 31) - ((100000 + (2022 + 100000) + (1 / 449!) / 1445 / 1955 / 1968 / 2023 / 9999999999^99 / (30 / 31) * 12 * 4))) - 201956.129032258 x
+-201956.129032258 x - (6260670/31)
+
+(root(0.5, (2573^2 - 2022^2 - 1967^2 - 1956^2 - 1954^2 - 1444^2))) + 1266000652229/NIB
+123 731 917 862 853
+123 731 917/SIUP
+917 862 853/TDP
+
+
+
+110130001 - 010000001
+ΣΠΙΞιΙΙΙΗ - ιΣιιιιιιΠ
+100130000
+ΣιntegralιntegralΠÜÄËÏÖιntegralιntegralιntegralιntegral
+
+sum(x, 0, 0.5, 1) integral(2, 3, 4, x) integral(5, 6, product(x, 7, 8, 9), x) product(x, 10, 11, 12) integral(13, 14, integral(15, 16, integral(11, 17, integral(6, 19, 2022, x), x), x), x)
+7358397696
+2^8 * 3^8 * 13 * 337
+Sunday, 11:17 19 June 2022
+
+
+DVC Academia
+Inverness of Production
+
+product(x, 0, 07.43, 10.32) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)
+128 658 943.770 894 049 057 177 6
+
+product(x, 0, 07.43, 10.35) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)
+131 681 615.696 340 375 039 062 5
+
+product(x, 0, 07.43, 10.36) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)
+132 702 887.680 549 583 067 545 6
+
+product(x, 0, 07.43, 10.37) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)
+133 731 083.513 489 894 851 792 1
+
+
+Trace and Eigen Value
+
+adjugate({{(product(x, 0, 07.43, 10.32) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)), (product(x, 0, 07.43, 10.35) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022))}, {(product(x, 0, 07.43, 10.36) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)), (product(x, 0, 07.43, 10.37) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022))}})
+{{133731083.51349, -131681615.69634}, {-132702887.68055, 128658943.770894}}
+-268830703161919
+262390027.284384
+
+adjugate({{(product(x, 0, 07.43, 10.51) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)), (product(x, 0, 07.43, 10.50) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022))}, {(product(x, 0, 07.43, 10.49) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)), (product(x, 0, 07.43, 10.47) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022))}})
+293278489.629039
+
+adjugate({{(product(x, 0, 07.43, 10.52) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)), (product(x, 0, 07.43, 10.53) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022))}, {(product(x, 0, 07.43, 10.54) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022)), (product(x, 0, 07.43, 10.55) + sum(x, 0, 31, 20) + integral(0, 12, 6, x) + derivate(x, 0, 2022))}})
+303482046.939705
+
+
+
+Ineptitude of Inception
+
+24-00
+
+(14 * 13 * 14) - (29 / 28 / 4)
+2547.7410(714285)
+
+ISBN: 
+978.6520220625 * 10000000000
+9 786 520 220 625
+
+2022 / 19775771250 * x = 9786520220625
+x = (9.57151262198712*10^19)
+x = (95.715 126 219 871 183 002 596 439 169 139 465 875 370 919 881 305 637 982 195 845 697 329 376 854 599 406 528 189 910 979 228 486 65*10^18)
+95 715 126 219 871 200 000
+Æ
+20220625 * 978
+19775771250
+
+(random * 978 * 10000000000) - 1384220622200
+978824215601.185
+
+
+Professional Finished
+
+
+False Finished
+
+adjugate({{2015, 169}, {2022, 176}})
+2191
+λ1 2185.08627469329
+λ2 5.91372530671074
+L
+
+
+2047
+2047 / 2015 * 001990593
+2022205.39503722
+2022205
+
+2185
+2185 / 2047 * 2022205
+2158533.42696629
+
+
+#Hengkiard Global Owner
+##*Ascension
+
+GMT-7 10:07 AM, 5 May 2022; HEARNGDIKIKA Holiday
+
+ΛοθΥΤςΦ ΣΜΒΨΖ
+Lotutsf smbßz
+
+Government/+1/2/Product/date/LSIMODSE/176
+21/6 λ 11Λ
+20/5 ο 12 Ο
+19/4 θ 13 Θ
+18/3 υ 14 Υ
+17/2 τ 15 Τ
+16/1 ς 16 ς
+15/0 φ 17 Φ
+
+Governance/-2/1/Summary/month/MSS/169.587097
+14/-1 σ 18 Σ
+13/-2 μ 19 Μ
+12/-3 β 20 Β
+11/-4 ψ 21 Ψ
+10/-5 ζ 22 Ζ
+
+Professional/0/integral/Year/GrnX- Cyberspace- ISPC- UAEIO- IAIIOT- BODH-CCLA- Plaintiff- Product- Kikouks Paok Limited\Adtous/36- 2022 | 1986
+9/-6 л 23 Л 17
+8/-7 д 24 Д 16 
+7/-8 ж 25 Ж 15
+6/-9 э 26 Э 14
+5/-10 з 27 З 13
+4/-11 щ 28 Щ 12
+3/-12 ш 29 Ш 11
+2/-13 ц 30 Ц 10
+1/-14 й 31 Й 9
+0/-15 ы 32 Ы 8
+-1/-16 я 33 Я 7
+-2/-17 ч 34 Ч 6
+-3/-18 с 35 С 5
+-4/-19 и 36 И 4
+-5/-20 ь 37 Ь 3
+-6/-21 б 38 Б 2
+-7/-22 ю 39 Ю 1
+
+Scientific Calculator/Derivative/GRN Acme- Kikouks Paok Limited\Hengkiard | 425.70015/1148.79481\2022
+
+product(x, 0, 31, 5) + sum(x, 0, 12, 5) + integral(1444, 1956, 2022, x)
+23 283 064 365 386 963 925 954
+Hengki Ardika
+
+adjugate({{5, 12, 0}, {1007, 2400, 2022}, {5, 31, 2022}})
+
+{{4790118, -24264, 24264}, {-2026044, 10110, -10110}, {19217, -95, -84}}
+
+Determinant/130999115844
+
+Trace/4800144
+
+Rank/3
+
+Characteristic Polynomial/ 
+- λ^3 + 4800144 λ^2 + 1602299526 λ + 130999115844
+
+Eigen Value/
+λ1/-190.647795306348
+λ2/-143.137066654482
+λ3/4800477.78486196
+
+Eigen Vector/
+V1/{{0}, {0}, {0}}
+V3/{{0}, {0}, {0}}
+V3/{{0}, {0}, {0}}
+
+
+(2022-2015)+169, LSIMODSE; 176
+2022/2015×169, MSS; 169.587097
+36- 2022 | 1986, Adtous; 36- 2022/1986
+(2022/2003×1138)/1138×421.7, GRN Acme; 425.70015
+2022/2003×1138, Kikouks Paok Limited; 1148.79481
+0-2022, Hengkiard; 2022
+
+Hengkiard Global Owner
+Professional Diplomat:
+176/169.587097/36- 2022/1986/425.70015/1148.79481/2022, Hengki Ardika
+0.028828188
+
+
+S, 0 Grade; Kindergarten
+R, 1st Grade
+Q, 2nd Grade
+P, 3rd Grade
+O, 4th Grade
+N, 5th Grade
+M, 6th Grade
+L, 7th Grade
+K, 8th Grade
+J, 9th Grade
+I, 10th Grade
+H, 11th Grade
+G, 12th Grade
+A, Diploma
+B, Bachelor
+C, Master
+D, Doctor
+F, Professional
+
+
+#Principle Agreement
+
+##National
+EIMB- ISPC ®
+1266000652229
+DOI
+(042312002022 - 010708431986)^2 + (042300122022 - 010743081986)^2
+1 994 632 414 854 063 922 592
+1.994 632 414 854 063 922 592*10^21
+10²¹=Z
+• Terms and Privacy/Authenticator and Generator
+
+
+##International
+BODH- Cyberspace ©
+1266000652229/3
+2 422000217409
+DOI
+042312002022 - 010708431986
+31603570036
+• Policy/Creative Commons Licence Attribution
+
+##Global
+UAEIO- GrnX
+1266000652229/4
+1 316500163057
+DOI LUNAR
+042300122022 - 010743081986
+31557040036
+LUNARS
+31557040046
+• Condition/Verificator
+
+Kikouks Paok 0.1
+010708431986
+
+##PRENUM
+Tenant
+Student: 3/5×(age)
+Teacher: 5/3×(age)
+
+Applicant:
+Learner: 2/5×(age)
+Adviser: 5/2×(age)
+
+Appellant:
+Professional Teacher Development: product ((x, 2/5×(age), 5/2×(age), (age))
+Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+22
+Fields Medalist: product ((x, 2/5×(age), 5/2×(age), (age))+(age)
+Fields Medalist Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+nCr(22,age,-)\Hertex
+Second Minister: product ((x, 2/5×(age), 5/2×(age), (age))+nPr(22,age,-)\Vortex
+Prime Minister: ^hortex 22 product((x, 2/5×(age), 5/2×(age), (age))
+President and other: ^vertex (age) product((x, 2/5×(age), 5/2×(age), (age))
+
+Provided by GrnX, MSS |
+
+
+##PRENUP
+Tenant
+Student: 3/5×(age)
+Teacher: 5/3×(age)
+
+Applicant:
+Learner: 2/5×(age)
+Adviser: 5/2×(age)
+
+Appellant:
+Professional Teacher Development: product ((x, 2/5×(age), 5/2×(age), (age))
+Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+22
+Fields Medalist: product ((x, 2/5×(age), 5/2×(age), (age))+(age)
+Fields Medalist Laureate: product ((x, 2/5×(age), 5/2×(age), (age))× 22
+Fields Medalist Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+nCr(22,age,-)/Hertex
+Fields Medalist Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+nCr(22,age,-)√Hertex
+Second Minister: product ((x, 2/5×(age), 5/2×(age), (age))× (age)
+Second Minister: product ((x, 2/5×(age), 5/2×(age), (age))+nPr(22,age,-)/Vortex
+Second Minister: product ((x, 2/5×(age), 5/2×(age), (age))+nPr(22,age,-)√Vortex
+Prime Minister: ^hortex 22 product((x, 2/5×(age), 5/2×(age), (age))× (age)+ nCr(age, 22)√Hertex
+Prime Minister: ^hortex 22 product((x, 2/5×(age), 5/2×(age), (age))× 22\Hertex
+Prime Minister: ^hortex 22 product((x, 2/5×(age), 5/2×(age), (age))+ nPr(age, 22)× 22√Hertex
+President and other: ^vertex (age) product((x, 2/5×(age), 5/2×(age), (age))× (age)+ nPr(age, 22)√Vortex
+President and other: ^vertex (age) product((x, 2/5×(age), 5/2×(age), (age))× (age)\Vortex
+President and other: ^vertex (age) product((x, 2/5×(age), 5/2×(age), (age))+nPr(age, 22)× (age)√Vortex
+
+##(√) Government
+##(\\) Governance
+##(/) Professional
+
+Provided by ISPC®
+
+
+##Principal
+Tenant:
+Learner: 2/5×(age)
+Teacher: 5/3×(age)
+
+Applicant:
+Student: 3/5×(age)
+Adviser: 5/2×(age)
+
+Appellant:
+Professional Teacher Development: product ((x, 2/5×(age), 5/2×(age), (age))
+Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+22
+Fields Medalist: product ((x, 2/5×(age), 5/2×(age), (age))+(age)
+Fields Medalist Laureate: product ((x, 2/5×(age), 5/2×(age), (age))+nCr(22,age)
+Second Minister: product ((x, 2/5×(age), 5/2×(age), (age))+nPr(22,age)
+Prime Minister: product((x, 2/5×(age), 5/2×(age), (age))+ nPr(age, 22)+22
+President:  product((x, 2/5×(age), 5/2×(age), (age))+nPr(age, 22)+(age)
+
+Provided by Cyberspace ®
+
+
+#Principal Agreement
+
+
+1. AEOUI/Government- Fields Medalist Laureate
+Government airish country is to sustainability background in prosperous national, international, and global with established world for front selection governance
+
+2. AEIUO/Government- Second Minister
+Government airish country is to sustainability background in prosperous national, international, and global with established world for teaching selection governance
+
+3. AUIEO/Government- Prime Minister
+Government airish country is to sustainability background in prosperous national, international, and global with established world for tutorial selection governance
+
+4. AIUEO/Government- President
+Government airish country is to sustainability background in prosperous national, international, and global with established world for ment selection governance
+
+5. IAUEO/Government- Fields Medalist
+airish country is to sustainability background in prosperous national, international, and global with established world for house office selection government and governance selection 
+
+6. OAUEI/Government- Laureate
+airish country is to sustainability background in prosperous national, international, and global with established world for field's selection government and governance selection 
+
+7. AUOIE/Government- Professional Teacher Development
+airish country is to sustainability background in prosperous national, international, and global with established world for secondary selection government and governance selection 
+
+8. AUIOE/Government- Adviser
+airish country is to sustainability background in prosperous national, international, and global with established world for primary selection government and governance selection 
+
+9. EAUOI/Government- Learner
+Government of airish to sustainability background in prosperous national, international, and global with established world for president selection country and house office selection governance
+
+10. EAUIO/Government- Teacher
+Government of airish to sustainability background in prosperous national, international, and global with established world for field's selection country and ment selection governance
+
+11. EAOIU/Government- Student
+Governance of airish to sustainability background in prosperous national, international, and global with established world for secondary selection country and tutorial selection government
+
+12. EAIOU/Governance- Learner
+Governance of airish to sustainability background in prosperous national, international, and global with established world for primary selection country and teaching selection government
+
+13. EOIAU/Governance- Student
+Governance of airish to sustainability background in prosperous national, international, and global with established world for presidential selection country and front selection government
+
+14. EIOAU/Governance- Teacher
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for front selection governance
+
+15. OIEAU/Governance- Adviser
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for teaching selection governance
+
+16. IOEAU/Governance- Professional Teacher Development
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for tutorial selection governance
+
+
+17. UOIEA/Governance- Laureate
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for ment selection governance.
+
+
+18. UIOEA/Governance- Fields Medalist
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for house office selection government.
+
+19. UAOIE/Governance- Fields Medalist Laureate
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for field's selection government.
+
+
+20. UAIOE/Governance- Second Minister
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for governance selection government.
+
+21. UAEOI/Governance- Prime Minister
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for secondary selection government.
+
+22. UAEIO/Governance- President
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for primary selection credit.
+
+@EMSIELEIJ Internet Project- emsieleij 1026
+@emsieleij\earth planet world Project- no virus/Weapon Roleplay, 
+BODH, Regulation and Provision
+Regulatory EIMB 22,
+UAEIO/Governance- President
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for primary selection credit.
+
+Provisional EIMB 4,
+AIUEO/Government- President
+Government airish country is to sustainability background in prosperous national, international, and global with established world for ment selection governance
+
+BODH, Regulation and Provision
+Regulatory EIMB 21,
+UAEOI/Governance- Prime Minister
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for secondary selection government.
+
+Provisional EIMB 3,
+AUIEO/Government- Prime Minister
+Government airish country is to sustainability background in prosperous national, international, and global with established world for tutorial selection governance
+
+UAEIO, Second Minister
+Airish Ministry, Hengki Ardika Constitution ISPC ®+ Cyberspace ©+ GrnX
+S.A.I Regulation and Provision, 20 UAIOE
+Profrevha Regulatory and Provisional, 2 AEIUO
+
+UAIOE/Governance- Second Minister
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for governance selection government.
+
+AEIUO/Government- Second Minister
+Government airish country is to sustainability background in prosperous national, international, and global with established world for teaching selection governance
+
+Ghenkiard of Draiknehg University College, UAEIO FRAT ISPC ®
+Profdorha Regulation and Provision
+Olympian Cyborg Regulatory and Provisional, 16 IOEAU
+Learner Regulatory and Provisional, 7 AUOIE
+
+AUOIE/Government- Professional Teacher Development
+airish country is to sustainability background in prosperous national, international, and global with established world for secondary selection government and governance selection 
+
+
+IOEAU/Governance- Professional Teacher Development
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for tutorial selection governance
+
+University College North Sumatera, UAEIO FRAT + Cyberspace ©
+
+University of North Sumatera
+University of Aceh Tamiang,
+University of Profrevha,
+Regulation and Provision
+GRN Acme Regulatory and Provisional, 19 UAOIE
+UAOIE/Governance- Fields Medalist Laureate
+Production of Kikouks Paok Limited to sustainability background in prosperous national, international, and global with established world for field's selection government.
+
+Kikouks Paok University College
+Regulation and Provision
+United Nations University College Regulatory and Provisional, 1 AEOUI
+AEOUI/Government- Fields Medalist Laureate
+Government airish country is to sustainability background in prosperous national, international, and global with established world for front selection governance
+
+University of Indonesia UAEIO FRAT + GrnX
+Regulation and Provision
+University of Profdorha Regulatory and Provisional, #The Great Brittains Tripped Nitch
+
+Profrevhatm740 and Profrevha One- Weapon Roleplay/adtous
+• Scholarship and Profession: Premiere Profrevha Organisation, Agency
+- Professional: Hengki Ardika
+President
+Prime Minister
+Second Minister
+Fields Medalist Laureate
+Fields Medalist
+Laureate
+Professional Teacher Development
+Adviser
+Learner
+Teacher
+Student
+- Successor: Hengki Ardika
+Akseleran
+RRR
+Volunteer
+Contender Officer
+Promoter Officer
+General Marketing Sponsorship
+Chief Technology Officer
+Chief Executive Officer
+Director
+Owner
+Founder
+
+Determinant
+
+
+
+
+Rank
+
+Airish
+Ultra Airish
+Super Airish
+Kikouks Paok
+Premiere Profrevha Organisation
+Ghostlink
+Micro Sustainable System (MSS)
+LSIMODSE (London Start Up International Mathematical Olympiad Data Scientists and Enabler
+Profrevha Trademark
+Profrevha One
+Spyagentintelligent
+Profrevha Trademark 740
+GRN Acme
+Tripped Nitch
+Nine Business Market
+One Publications
+Blockchains
+Blockchain
+Kikouks Paok, LLC
+Kikouks Paok Bank
+Etcetera Bank
+Wednesday743ish Bank
+Profrevha Bank
+HADC, LLC
+Kikouks Paok 0.1
+
+On
+Kikouks Paok Limited (Professor)
+Profdorha (Doctor)
+Profrevha Trademark (Statistician)
+
+Off
+Whole Government/Professional
+World (Professional Political Champagne)/Doctoral
+Global Demographic/Master
+Kikouks Paok Ltd/Bachelor/Fields Medalist laureate
+GRN Acme/Laureate 9/Fields Medalist
+John Tyler University College Foundation/Laureate 8/Young Field Medal
+Ghenkiard of Draiknehg University College/Laureate 7
+University College/Laureate 6
+Physician (The University Hengki Ardika Neurodevelopmental)/Laureate 5
+University of Aceh Tamiang/Laureate 4
+Kikouks Paok 2/Laureate 3
+Australasian/Laureate 2
+Students Loan/Laureate 1
+ISPC (International Standard Public Consumer)/Diploma IV
+Prenuptial Agreement (PRENUP)/Diploma III
+Kikouks Paok 1/Diploma II
+International Demographic/Diploma I
+National Demographic/Postgraduate 4
+Science Olympian/Postgraduate 3
+Social Olympian/Postgraduate 2
+Wednesday743ish/Postgraduate 1
+Hengki Ardika (Ηενγκι Αρδικα, της κκ)/Diplomat
+
+Unfinished
+
+Profdorha 2022
+
+Son
+random * 20220620
+952 494.165 792 841 158 501 160 052 731 183 591 057 395 705 361 783 576 320 134 554 073 526 227 168 403 475 616 153 678 874 810 888 8
+
+Of
+random * 20220620 - random * 20210622
+−9 195 034.373 962 878 949 547 050 574 319 067 528 310 086 822 335 893 952 656 619 277 568 519 630 838 146 319 048 231 321 909 686 159
+
+Professional
+random * 20220620 - random * 20210622 + random * 19860108 + random * 00000000
+5 118 163.316 328 972 764 006 426 625 117 470 228 752 028 950 624 615 477 722 391 811 622 563 844 419 863 833 069 243 400 339 344 777
+
+Signature
+(random * 20220620 - random * 20210622 + random * 19860108 + random * 00000000) argument(20220620)
+0
+
+Prince
+(random * 123020220620 - random * 074320210622 + random * 074319860108 + random * 000000000000)
+22 041 917 584.560 609 928 816 661 603 829 541 031 056 344 042 198 853 855 798 509 190 733 471 215 269 868 432 974 348 322 400 309 61
+
+King
+(random * 123020220620 - random * 074320210622 + random * 074319860108 + random * 00000000) * 000000011 mod 449!
+242 461 093 430.166 709 216 983 277 642 124 951 341 619 784 464 187 392 413 783 601 098 068 183 367 968 552 762 717 831 546 403 405 7
+
+Of
+(random * 123020220620 - random * 074320210622 + random * 074319860108 + random * 00000000) * 000000011 mod 449! / conjugate(449!)
+6.294 534 449 554 151 361 500 330 748 259 725 232 766 328 090 068 548 688 063 877 127 198 284 010 103 732 060 356 825 763 773 177 184*10^−987
+
+Kingdom
+000000011
+integral(4, 5, integral(6, 7, integral(8, 9, integral(10, 11, integral(12, 13, integral(14, 15, integral(_, _, 16, x), x), x), x), x), x), x) sum(x, 17, 18, 19) product(x, 06, 20, 2022)
+340 399 450 493 880 093 012 635 950 411 245 802 613 553 175 567 269 888
+
+
+
+
+
+
+
+
+
+
+
+
+
+Father
+pi * 20 / 36 * 876627
+1530002.74618803
+
+Airish Kingdom
+000000015
+(6mother+9father)
+
+Kingdom of Airish
+000000110
+integral(6, 7, integral(8, 9, integral(10, 11, integral(12, 13, integral(14, 15, integral(_, _, 16, x), x), x), x), x), x) sum(x, 17, 18, 19) product(x, 06, 20, 2022) derivate(x, 0, _) * 0
+0
+
+Airish
+integral(4, 5, integral(6, 7, integral(8, 9, integral(10, 11, integral(12, 13, integral(_, _, 14, x), x), x), x), x), x) sum(x, 14, 15, 16) product(x, 17, 18, 19) integral(6, 20, 2022, x)
+57227452800
+
+
+MO= My Own
+9 Validation 36.
+5 Verification 05
+2 Identification 22.
+4 Business 21
+9 Personal 07.
+4 Secret 43
+
+random * 20220621
+14620139.1569936
+
+14620139
+
+
+random * 08011986 random * 198601080
+560 562 772 671 446.721 002 217 229 702 429 397 062 137 239 266 461 780 771 795 902 896 769 688 914 589 182 920 540 044 359 621 717 2
+560562772671447
+Supremacist
+BODH ⓟ1⃝   
+EIMB ⓗ2⃝   
+Country ⓔ3⃝   
+Planet ⓝ4⃝   
+Laureate ⓖ5⃝   
+Fields Medalist ⓚ6⃝   
+Fields Medalist Laureate ⓘ7⃝   
+Second Minister ⓐ8⃝   
+Prime Minister ⓡ9⃝   
+President ⓓ1⃝   0⃝   
+
+Presidency Constitution
+Bureaucrate Conventional
+Republic
+Democratic
+Educational Science
+Social Ecosystem
+Custom Excise
+Supreme Law
+9. Defender military
+10. Government
+
+
+((adjugate({{0.543656365691809047072057494270532499551449418739991914993393525544815326070709518914276435705033285, 14.13506550798703522387349485103384498833768488723978978982823166416519847783844749177118732833086542}, {76267.013795415, 1982942.35868079}}))^2 + ((dotProduct({root(8 / 3 (3 / 5 * e), 22)}, {22^(8 / 3 (3 / 5 * e))})^2)))
+{{22^((5/(4 e)) + ((16 e)/5)) + 3932061475889.77, 22^((5/(4 e)) + ((16 e)/5)) - 28029027.8231336}, {22^((5/(4 e)) + ((16 e)/5)) - 151233133688.068, 22^((5/(4 e)) + ((16 e)/5)) + 1078039.53165899}}
+8.04251940172057*10^24
+7871265007526.69
+2
+λ^2 - 7871265007526.69 λ + 8.04251940172057*10^24
+6664493768642.51
+1206771238884.17
+{{2.58192578366952}, {1}}
+{{-0.41951410654655}, {1}}
+
+{{5 901 662 702 688.462 786 858 994 393 140 307 094 838 314 653 250 209 171 343 231 481 367 604 104 731 389 704 979 836 245 385 501 282, 1 969 573 197 770.868 736 214 333 767 419 139 022 964 211 928 360 928 384 864 279 307 921 543 590 509 644 789 378 195 901 131 867 711}, {1 818 368 093 110.623 757 655 195 801 752 428 309 172 349 087 220 840 969 101 478 471 666 488 339 297 300 418 870 077 855 993 973 825, 1 969 602 304 838.223 528 833 836 595 049 396 311 936 737 653 562 736 383 966 053 555 260 567 589 844 290 607 931 679 407 696 036 654}}
+
+TOOR
+pyth(x, y)
+
+ROOT
+
+dotProduct({root(8 / 3 (3 / 5 * e), 22)}, {22^(8 / 3 (3 / 5 * e))})
+1 037.364 295 047 961 049 113 033 443 401 484 933 521 300 118 276 947 005 320 520 755 095 160 421 145 614 664 294 387 153 373 349 112
+
+(adjugate({{0.543656365691809047072057494270532499551449418739991914993393525544815326070709518914276435705033285, 14.13506550798703522387349485103384498833768488723978978982823166416519847783844749177118732833086542}, {76267.013795415, 1982942.35868079}}))
+{{198294235868079/100000000, -14.135065507987}, { - (15253402759083/200000000), 0.54365636569181}}
+(1/200000000) {{396588471736158, -2827013101.59741}, {-15253402759083, 108731273.138362}}
+0
+1982942.90233716
+1
+λ^2 - 1982942.90233716 λ
+1982942.90233716
+0
+{{0}, {0}}
+{{7.12832899358244*10^-6}, {1}}
+{{1 982 942.358 680 79, −14.135 065 507 987 035 223 873 494 851 033 844 988 337 684 887 239 789 789 828 231 664 165 198 477 838 447 491 771 187 328 330 865 42}, {−76 267.013 795 415, 0.543 656 365 691 809 047 072 057 494 270 532 499 551 449 418 739 991 914 993 393 525 544 815 326 070 709 518 914 276 435 705 033 285}}
+
+dotProduct(random {root(8 / 3 (3 / 5 * e), 22)}, random {22^(8 / 3 (3 / 5 * e))})
+0.10636419353391 * 22^(((9 e)/40) + (40/(9 e)))
+0.10636419353391 * 22^((81 (e)^2 + 1600)/(360 e))
+110.338 416 643 644 623 040 209 698 928 299 257 321 642 510 361 128 016 644 814 310 909 250 419 511 817 694 118 163 159 295 651 019 1
+
+product(x, 0, 31, 8) sum(x, 0, 12, 1) integral(0, 2022, 1986, x)
+4 136 026 678 982 005 422 676 018 009 164 742 656
+
+27170086 / 1986
+271700860000 / 1986
+136 808 086.606 243 705 941 591 137 965 760 322 255 790 533 736 153 071 500 503 524 672 708 962 739 174 219 536 757 301 107 754 28
+136808086
+Q
+1204
+R
+
+867619867860 / 1986
+436868010
+436868010
+Q
+0
+R
+
+Year
+0
+1204
+
+DOI
+Digital Object Identifier
+136808086
+436868010
+
+2022 / 1204 * 136808086
+229755772.335548
+
+2022 / 1204 * 436868010
+733677006.827243
+733677007
+3
+36
+7777
+00
+0
+
+random * 229755772 + random * 008011986
+127974715.877653
+127974716
+
+[1000
+
+derivate(x, 0, _)
+One Person Value
+
+
+((1116080801861001 / 19860108) / 2016) / 14 (((1116080801861001 / 19860108) / 2016) / 14)
+1
+
+(((1116080801861001 / 19860108) / 2016) / 14 ((1116080801861001 / 19860108) / 2016) / 14)
+0.00(5 102 040 816 326 530 612 244 897 959 183 673 469 387 75)
+
+((((1116080801861001 / 19860108) / 2016) / 14 (1116080801861001 / 19860108) / 2016) / 14)
+1.255 344 352 404 605 077 102 647 559 401 689 625 207 603 827 623 263 969 230 927 442 783 613 823 458 332 690 597 024 902 175 533 857*10^−9
+
+
+1/2pi
+
+
+(14 * 2016 * 19860108) * x
+
+x
+1 991.110 985 109 387 233 891 757 518 430 934 017 884 214 011 762 044 949 261 971 733 062 308 918 478 194 381 139 406 125 459 287 19
+
+1116080801861001
+
+
+1116080901080004 - 1116082207210003
+-1306129999
+
+
+F Thesis
+(14 * 2022 * 19860108) * 2022
+1 136 768 273 147 808
+
+(
+
+(X]
+
+*{[(X])}*
+
+·
+
+
+
+(pi)!
+7.18808272897603
+
+--
+
+20210622 - 19860108
+350514
+
+20220622 - 19860108
+360514
+
+370615
+
+370615 - 1306129999
+-1305759384
+
+
+]
+{
+
+1.5707963267949 * 100000000000000
+157079632679490
+
+root(2, (100^2 + 90^2)) + (1.5707963267949 / 10^( - 999)) - 1.5707963267949*10^999
+10 root(2, 181)
+0
+
+root(2, 181)
+13.453 624 047 073 710 317 163 085 462 170 404 193 870 962 385 520 120 275 200 487 283 318 038 718 426 388 418 297 351 554 829 158 82
+
+1.5707963267949 * 10000000000000
+15707963267949
+
+14
+
+14 e
+38.055 945 598 426 633 295 044 024 598 937 274 968 601 459 311 799 434 049 537 546 788 137 072 824 949 666 323 999 350 499 352 329 98
+
+Ukraine 38 Argentina
+
+Cuba
+Hungary
+Romania
+0
+
+Armenia
+pi x product(x, 4, 5, 20) y
+400 pi x y
+
+}
+(
+
+43 / 7 * 100013011 pi i e
+614365639 i pi e
+
+(pi i e product(x, 7, 43, 100013011))
+1.00482536158866*10^296 i pi e
+8.58094152816904*10^296 i
+
+43 / 7 * 100013011 = y
+y = 614365639
+
+43 / 7 * 100013011 + 5 = x
+x = 614365644
+
+61436563.9 * 010000001
+614365700436564
+614 365 700 436 563.9
+
+30 / 6 * 100013011 + 5 = x
+x = 500065060
+
+30 / 6 * 100013011 = y
+y = 500065055
+
+40 / 2 * 100013011 = y
+y = 2000260220
+
+40 / 2 * 100013011 + 5 = x
+x = 2000260225
+
+20 / 4 * 100013011 + 5 = x
+x = 500065060
+
+20 / 4 * 100013011 = y
+y = 500065055
+
+XWYZ= XYWZ
+pi i e=i pi e
+
+(e)!
+4.260820476357
+
+)
+
+Closing
+
+ΆΈΰΎΫΊΪΐΌΉΏ
+άέύϋΰίΐϊόήώ
+
+ΗΞ
+ηξ
+
+GRN ACME
+Proportional Property
+EIMB
+UAEIO
+Profrevha One
+Prenuptial Agreement
+BODH
+
+Kikouks Paok
+pi adjugate({{000000000, 917862853}, {123731917, 110130001}}) i e
+940480938.482774 i
+3386295057.85092 i
+random (pi adjugate({{000000000, 917862853}, {123731917, 110130001}}) i e)
+625671240.31393 i
+2252791462.56011 i
+ - random (pi adjugate({{000000000, 917862853}, {123731917, 110130001}}) i e)
+-625671240.31393 i
+1627120222.24618 i
+
+12-11
+
+sum(x, 90, 90, arctan(90, 90)) integral(80, 90, arctan(90, 80), x) integral(70, 90, arctan(90, 70), x) integral(60, 90, arctan(90, 60), x) sum(x, 40, 90, sum(x, 30, 90, sum(x, 20, 90, sum(x, 10, 90, arctan(90, 10))))) integral(0, 5, arctan(90, 9), x) sum(x, 0, 1, arctan(90, 5)) product(x, 5, 9, arctan(90, 0))
+24 791 665 447 572 653 957 296 443 336 726 245.142 305 140 901 502 468 075 311 768 098 744 770 783 188 529 870 763 087 853 155 289 23
+
+
+Profrevha & Profdorha
+(436868010 + 100013011) / 2
+168427499.5
+random ((436868010 + 100013011) / 2)
+194187181.36403
+
+(436868010 - 100013011)
+336854999
+random ((436868010 - 100013011))
+243677538.320704
+
+2022-2020
+
+
+
+Profrevha
+(436868010)
+
+sum(x, 0, 1, arctan(90, 3)) - sum(x, 0, 1, arctan(90, 5))
+2.54135537373572
+
+Kingdom of Airish
+
+
+31-30
+
+
+Profdorha
+(100013011)
+
+sum(x, 90, 90, arctan(90, 90)) integral(80, 90, arctan(90, 80), x) integral(70, 90, arctan(90, 70), x) integral(60, 90, arctan(90, 60), x) sum(x, 50, 90, sum(x, 40, 90, sum(x, 30, 90, sum(x, 20, 90, arctan(90, 10))))) integral(0, 5, arctan(90, 9), x) sum(x, 0, 1, arctan(90, 5)) product(x, 5, 9, arctan(90, 0))
+12 548 867 695 684 923 608 014 249 096 367 605.565 858 157 740 266 681 371 454 104 840 105 377 803 836 169 440 756 624 715 794 652 58
+
+154571889105000 / 1266000652229
+122.094636233284
+122
+Q
+119809533062
+R
+
+122.094636233284 pi x y
+383.571612233203 x y
+
+(2 colour)
+
+random (154571889105000 / 1266000652229)
+100.300040908764
+
+random (154571889105000 / 1266000652229) pi x y
+16.5300538026931 x y
+
+(3 colour)
+
+Ή Ξ
+ήξ
+
+Opening
+
+VENTURE
+
+Tripped Nitch
+
+A|Z
+((29 / 28 / 4))
+0.2589(285714)
+
+(1 - (29 / 28 / 4))
+0.7410(714285)
+
+(2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))
+6360716323.03806 i
+
+(0000 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))
+-686312.040242822 i
+
+((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0000 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))
+6361402635.0783 i
+
+((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0001 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))
+6358752050.64702 i/Performing Rights Organization (PRO)
+
+((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0002 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))
+6356101466.21573 i/Interested Parties Information (IPI)
+
+((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))
+6353450881.78445 i/Composer Author and Publisher (CAP)
+
+((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5)))))
+6424004655.97268 i/Exhibition (E)
+
+((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5)))))
+6423983448.82784 i/Limited Partnership Consortium (LPC)
+
+eigenValues({1} (((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5)))))))
+λ<sub>1</sub> = 6423983448.82784 i
+
+
+
+
+
+(((((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))) / 3) - (((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))))) / (24 / 2)) / (80 / 1)
+4412118.66790587 i
+
+
+
+((((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))) / 3) - (((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))))) / (24 / 2)
+352969493.432469 i
+
+
+
+
+(((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))) / 3) - (((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))))
+4235633921.18963 i
+
+
+
+((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4)))))) / 3
+4306187695.37787 i
+
+
+
+((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((30 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - (((2400 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))) - ((0003 - (29 / 28 / 4)) pi ((27 - (29 / 28 / 4)) i (06 - (29 / 28 / 4)) e (2022 - ((29 / 28 / 4))))))
+70553774.1882345 i
+
+#• Class Room 80-24/Profdorha Credential
+
+
+product(x, 27, 31, 1025) + 36
+1 131 408 212 890 661
+1.131 408 212 890 661*10^15
+P
+
+product(x, 27, 31, 1025) * 36
+40 730 695 664 062 500
+40.730 695 664 062 5*10^15
+P
+
+product(x, 27, 31, 1025)^36
+8.517 178 919 468 205 923 216 576 635 392 978 442 971 019 691 777 802 085 532 956 578 131 640 077 714 164 631 350 923 891 634 866 216*10^541
+
+Land/m
+82000 / 80
+5^2 * 41
+Rp. 1025
+
+m²
+494+828
+1322
+
+m
+22+29
+51
+
+(700000 / 24) * 1025
+29895833.(3)/salary
+
+((700000 / 24) * 1025) * 36
+1076250000/wage
+
+eucDist({29895833.(3)}, {1076250000})
+1046354166.(6)/cloud tax
+
+crossProduct({0, 0, 0}, {0, 0, 0})
+0
+
+Super/WTAB Net Worth
+(1076250000 * (700000 / 24)) / 1025
+30625000000
+2^6 * 5^10 * 7^2
+
+dotProduct({1076250000}, {29895833.(3)})
+3.2175390625*10^16/Net Worth
+
+arctan(1046354166.(6), 1) arccos(1076250000) arcsin(29895833.(3))
+-89.9999999452425 ln(4.6457607433217*10^-10) ln(59791666.6666666) - 44.9999999726212 i pi ln(4.6457607433217*10^-10)/Worth
+
+
+arctan(1046354166.(6), 1) + arccos(1076250000) + arcsin(29895833.(3))
+((pi)/2) + 89.9999999452425 - i ln(4.6457607433217*10^-10) - i ln(59791666.6666666)
+
+91.570 796 272 037 357 213 995 853 274 536 645 191 208 613 005 553 297 517 700 048 671 895 778 509 231 648 086 869 739 945 512 090 38 + 3.583 518 938 456 110 281 126 007 567 011 278 760 647 940 084 845 820 102 730 067 978 625 819 545 642 276 428 570 613 776 836 587 427 i/Net
+
+
+#Kikouks Paok Division
+(14 * 13 * 14) - (29 / 28 / 4)
+2547.7410(714285)
+
+
+
+(random * 20220626 + random * 2400) + 1
+random (20220626 + 2400) + 1
+random (20220626 + 1326) + 1326
+random * 000000000
+
+
+#Ultra Super Airish Department
+((36 - (29 / 28 / 4)) * 5000)
+Rp 178705.3(571428)
+
+((36 - (29 / 28 / 4)) * 5000) / 20000
+£ 8.935267(857142)
+
+
+#Super Airish Organisation
+((1.2 - (29 / 28 / 4)) * 100000)) 
+94107.(142857)
+
+
+(((0.6 - (26)) * 100000))
+-2540000
+
+
+(((0.6 + 26) * 100000))
+2660000
+
+
+(((0.6 - (26)) * 100000)) + (((0.6 + 26) * 100000))
+120000
+
+
+#Airish Country
+(((0.6 - ((26^2) (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4)))))
+##−445 945.078 252 (551 020 408 163 265 306 122 448 979 591 836 734 693 877)
+
+
+(((0.6 + ((26^2) (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4)))))
+##445 946.278 252 (551 020 408 163 265 306 122 448 979 591 836 734 693 877)
+
+(((0.6 - (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))) + ((((0.6 + (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))))
+##1.2
+
+((((0.6 - (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))) + ((((0.6 + (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))))) / 2
+##0.6
+
+(((0.6 + ((26^2) (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))) - ((((0.6 - (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))))
+##891 891.356 50(5 102 040 816 326 530 612 244 897 959 183 673 469 387 75)
+
+(((0.6 + (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))) - ((((0.6 - (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4)))))) - ((((0.6 + (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))))
+##445 945.078 252 (551 020 408 163 265 306 122 448 979 591 836 734 693 877)
+
+((((0.6 - (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))) - ((((0.6 + (26^2 (29 / 28 / 4)) * ((14 * 13 * 14) - (29 / 28 / 4))))))) / 2
+##-445945.678252551
+
+---
+#Congress
+
+(0 - (31 / 30 / 5))
+##-0.20(6)
+
+(1 - (31 / 30 / 5))
+##0.79(3)
+
+93 - (31 / 30 / 5) * 450
+#0
+
+100 - (31 / 30 / 5) * 450
+##7
+---
+20220627 - (31 / 30 / 5) * 450
+##20220534
+
+Tripped Nitch
+UTC+0 UTC+1
+GMT+7
+
+ISWC
+Z-000-000-000-0
+Z-008-001-198-6
+Z-198-601-080-0
+Z-202-206-240-0
+ISRC
+AH-Z24-06-2022/Consort
+AH-Z24-06-2022/Micro Sustainable System
+
+BC
+Bandcamp
+Blockchain
+Before Common
+TN ISRC KP
+US-Z01-10-05105
+
+UPC/EAN
+122134 950042
+
+
+DOI:
+122400310578 - 031039132022
+91361178556
+361178556
+
+Planet: 
+0.0743 * 36 * 134
+358.4232
+
+Trademark:
+(122400310578 - 031017132022) / 36 / 134
+18 943 444.9(74 295 190 713 101 160 862 354 892 205 638 4)
+
+Patent:
+(122400310578 - 031017132022) / 176 / 670 / 677
+1 144.695 882 695 425 785 000 070 147 449 939 773 403 694 565 977 685 094 067 730 369 236 134 354 412 976 075 711 144 826 425 145 656
+
+MSS ISRC:
+1144×358
+409552
+
+ISRC National:
+(122400310578 - 031039132022) / 176
+519097605.43(18)
+Quotient 519097605
+Remainder 76
+
+International ISRC:
+(122400310578 - 031039132022) / 670
+136 359 967.9(94 029 850 746 268 656 716 417 910 447 761 1)
+Quotient 136359967
+Remainder 666
+
+Global ISRC:
+(122400310578 - 031039132022) / 677
+134 950 042.180 206 794 682 422 451 994 091 580 502 215 657 311 669 128 508 124 076 809 453 471 196 454 948 301 329 394 387 001 477 1
+Quotient: 134950042
+Remainder 122
+
+Annual Worth
+((14 * 13 * 14)^2) + ((13 * 12 * 13)^2) + ((12 * 11 * 12)^2) + ((11 * 10 * 11)^2) + ((10 * 9 * 10)^2) + ((9 * 8 * 9)^2) + ((8 * 7 * 8)^2) + ((7 * 6 * 7)^2) + ((6 * 5 * 6)^2) + ((5 * 4 * 5)^2) + ((4 * 3 * 4)^2) + ((3 * 2 * 3)^2) + ((2 * 1 * 2)^2) + ((1 * 0 * 1)^2)
+16140332
+
+
+(root(2, ((5000 / 30) (5000 / 12) ((240662022 - 10) / 31) + ((5000 + (24062022 + 5000) + (1 / 449!) / 2023)))^2 - (x y)^2)) / 2 = 
+root(2,  - x^2 y^2 + 2.90673538062008*10^23)/2
+root(2, 2 (-50000000 x^2 y^2 + 1.45336769031004*10^31))/20000
+root(2, 2 (-50000000 x^2 y^2 + 1.45336769031004*10^31))/20000
+
+
+0.5 root(2,  - x^2 y^2 + 2.90673538062008*10^23)
+ - ((0.5 x y^2 root(2,  - x^2 y^2 + 2.90673538062008*10^23))/( - x^2 y^2 + 2.90673538062008*10^23))
+ - ((0.5 x^2 y root(2,  - x^2 y^2 + 2.90673538062008*10^23))/( - x^2 y^2 + 2.90673538062008*10^23))
+
+root(2, ((5000 / 30) (5000 / 12) ((240662022 - 10) / 31) + ((5000 + (24062022 + 5000) + (1 / 449!) / 2023)))^2) = 
+539141482416.265
+
+root(2, ((5000 / 30) (5000 / 12) ((240662022 - 10) / 31) + ((5000 + (24062022 + 5000) + (1 / 449!) / 2023)))^2 - (5000)^2) = 
+539141482416.265
+
+
+(root(2, ((5000 / 30) (5000 / 12) ((240662022 - 10) / 31) + ((5000 + (24062022 + 5000) + (1 / 449!) / 2023)))^2 - (5000)^2)) / 2 = 
+269570741208.133
+
+
+
+Jumikem Semar
+Android
+And
+
+_&
+-&
+
+·&
+–&
+_&
+—&
+
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5))
+1605.(3)
+
+
+(((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5) - (31 / 30 / 5) - ((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5))
+-0.20666666666667
+
+
+((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 5^3) - (29 / 28 / 4)) - (31 / 30 / 5) - ((((10 * 9 * 10)^2 - (9 * 8 * 9)^2) / 3^5))
+1514.9690(714285)
+
+
+WTAB
+Indonesia
+Premiere Profrevha Organisation
+Plaintiff
+Lunar
+Wednesday743ish
+Wednesday743ish Bank
+Profrevha Bank
+Etcetera Bank
+Kikouks Paok Bank
+Career
+Blockchain
+Blockchains 
+Proportional Property (Propre)
+Profrevha Trademark 740
+Profrevha One
+Profrev Rights
+Hengkiardois
+OGRN
+Tikibar 
+Weapon Roleplay
+Hengki Ardika 
+Planet
+Ghostlink
+Produk
+One Publications
+Nine Business Market
+Prenuptial Agreement
+Profdorha
+UAEIO
+IAIIOT
+BODH
+John Tyler University College Foundation
+Ghenkiard of Draiknehg University College
+Kikouks Paok University College
+T.U.H.A.N (The University Hengki Ardika Neurodevelopmental)
+United Nations University College
+University of Profdorha
+University of Indonesia
+University College North Sumatera
+The Neuroscience University College
+Wednesday743ish University College
+University of Profrevha
+University of Aceh Tamiang
+TMDP
+
+
+
+Tripped Nitch
+Cyberspaces
+ISPC (International Standard Public Consumer)
+Cyberspace
+Supreme
+EIMB
+Kikouks Paok
+GRN Acme
+KP2TSP2M
+Adtous
+GrnX
+Spy Agent Intelligent
+Profrevha Trademark
+Micro Sustainable System
+Kikouks Paok Limited
+Airish
+Government
+Governance
+Landlord
+Building 24
+Office 24
+Production
+LSIMODSE
+
+
+
+
+1515 / 0201 * 083876504
+632203500.298507
+
+0202 / 0201 * 083876504
+084293800.039801
+
+220000000 / 083876504 * 2022
+5303.51145774984
+
+0.(2)
+
+(220000000 / 083876504 * 2022) / 0.(2)
+23865.8015598743
+
+_
+
+Calculation
+O
+
+Cat
+Calculus Arythmatic Trigonometry
+
+Cat's
+Calculus Arythmatic Trigonometry Symbolic Algebra
+
+Algorithms
+
+Calculation Symbols Algebra Arythmatic Trigonometry 
+
+C
+Algorithm
+
+DRG
+Dr. G
+
+Superior
+Company Executive Organizer
+Chief Executive Officer
+
+Officer
+ς
+
+
+Sem Poka Controller
+Suroso Paniyem
+
+M
+
+1/7
+2/7
+3/5
+
+7/7
+5/5
+
+0
+
+1 + (29 / 28 / 4) * 350000
+90626
+
+1 + (31 / 30 / 5) * 450000
+93001
+
+63 + (31 / 30 / 5) * 450
+156
+
+(31 / 30 / 5)
+0.20(6)
+
+Non Fungible Token
+---
+NFT
+A, 0 Grade; Kindergarten I
+B, 1st Grade J
+C, 2nd Grade K
+D, 3rd Grade L
+E, 4th Grade M
+F, 5th Grade N
+G, 6th Grade O
+H, 7th Grade P
+I, 8th Grade Q
+J, 9th Grade R
+K, 10th Grade S
+L, 11th Grade T
+M, 12th Grade U
+N, Diploma V
+O, Bachelor X
+P, Master Y
+Q, Doctor W
+R, Professional Z
+
+Employer Price
+
+(26 / 25 * (791783.028940285 - -1114892.31594509)) + (31 / 30 / 5) * 450000
+Rp 2075942.35868079
+
+GMT+7
+--
+14:12 Friday 1 July 2022
+
+product(x, 0, 12, 1) sum(x, 0, 31, 8) integral(0, 2022, 1986, x) arctan(743, 0)
+92521543680
+
+product(x, 0, 12, 1) sum(x, 0, 31, 8) integral(0, 2022, 1986, x) * 934 * 743
+713 404 838 836 224
+
+(7)
+
+25179128.2(7153003153003
+
+
+25179128.2(4)
+25179128.2(5)
+25179128.2(6)
+25179128.2(7)
+25179128.2(8)
+25179128.2(9)
+
+08011986.(5)
+8 / 5 * 08011986.(5)
+12819178.4(8)
+abs(5)
+
+
+random (eigenValues({1} (((2400 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))) - ((0003 - (31 / 30 / 5)) pi ((27 - (31 / 30 / 5)) i (06 - (31 / 30 / 5)) e (2022 - ((31 / 30 / 5))))))))
+0.82488355237682 λ<sub>1</sub> + 5299038287.67904 i
+
+OG-LPC
+ON
+
+Ineptitude of Inception
+
+nCr/MSS/169
+(421.7 / 5) * 08011986.(5)
+675730946.09(5)
+(421.7100013011 / 94) * 08011986.(94)
+35943989.6478288
+
+89097942.2439522
+(421.7100013011 / 94) * 19860108.(94)
+nPr/LSIMODSE/2015
+(421.7 / 5) * 19860108.(5)
+1675001555.57(5)
+
+Tripped Nitch=Finished
+Sunday, 3 July 2022 19:35
+
+((arctan(ln(log(((421.7100013011 / 94)))), 0) * 08011986.(94)) ((421.7100013011 / 94) * 19860108.(94)))
+1.92739918631058*10^17
+
+((ln(log(((421.7100013011 / 94)))) * 08011986.(94)) ((421.7100013011 / 94) * 19860108.(94)))
+-305446732188964
+
+((log(((421.7100013011 / 94))) * 08011986.(94)) ((421.7100013011 / 94) * 19860108.(94)))
+465349865599721
+
+Interception
+
+43
+
+tan((465349865599721 - 305446732188964))
+-0.4244748162096
+
+7
+
+((tan((465349865599721 - 305446732188964))) - (7 pi (465349865599721 - 305446732188964)) / pi (465349865599721 - 305446732188964))
+-7.4244748162096
+
+(11 - (tan((465349865599721 - 305446732188964))) - (7 pi (465349865599721 - 305446732188964)) / pi (465349865599721 - 305446732188964)) - 4.20
+0.2244748162096
+
+4.20 - 1.43
+2.77
+3.17
+MSS/Second
+LSIMODSE/Minute
+60 / 4 / 2 = 60 / (6 / 3 * 4)
+TRUE
+
+070905422022
+0709054220
+0
+C 070905422 K
+K 709054220 C
+0
+22 + (31 / 30 / 5)
+22.20(6)
+
+(421.719860108 / 6) * 08011986.(6)
+563135649.375638
+
+563135649.375638 + (29 / 28 / 4)
+563135649.634567
+
+(563135649.375638 + (29 / 28 / 4)) * 350000
+197 097 477 372 098.3
+197 097 477 372 098
+
+O ((2022 - 10) / 31) - ((197 097 477 372 098 + (2022 + 197 097 477 372 098) + (1 / 449!) / 17))
+−394 194 954 746 153.(096 774 193 548 387)
+
+G ((2022 - 10) / 31) - ((197 097 477 372 098 + (2022 + 197 097 477 372 098) + (1 / 449!) / 17)) x y
+−394 194 954 746 218 x y + 64.(903 225 806 451 612)
+
+*22
+
+(197097477372098 * 22) (0.1)
+433 614 450 218 616
+
++1
+Washington DC
+2433 614 450 218 616
+((197097477372098 * 22) (0.1)) / 10 / 7 / 6 / 5
+206483071532.674
+2 064 830 715 326.74(0 952 38)
+
+((197097477372098 * 22) (0.1)) / 9 / 8 / 4 / 3 / 2 / 1
+250 934 288 320.958
+250 934 288 320.958 10(1 85)
+
+(0 952 38) / (1 85)
+514.8
+514
+Q
+148
+R
+
+((2064830715326.74 * 095238) / (197097477372098 * 22) (0.1)) / 9 / 8 / 4 / 3 / 2 / 1
+0.262 450 396 825 396 704 344 403 507 713 036 209 592 515 412 139 839 484 129 588 025 967 891 451 227 114 693 683 402 198 208 385 702
+
++3
+
++62 450 396 825 43
+
+436868010
+
+22 - (31 / 30 / 5)
+21.79(3)
+
+(3)
+
+0.1 / ((22 + (31 / 30 / 5)) - (22 - (31 / 30 / 5))) * 100
+24.1935483870968
+24%
+
+(0.1% / 24%) * 197097477372098
+821239489050.408
+
+93000 - (31 / 30 / 5) * 450000
+0
+93001 - (31 / 30 / 5) * 450000
+1
+
+94000 - (31 / 30 / 5) * 450000
+1000
+
+((90 + (100 / 25)) - (31 / 30 / 5) * 450) / 25 = 1 / 25
+TRUE
+
+1 / 25
+0.04
+0
+Q
+1
+R
+
+1 / 25 * 94000
+3760
+((1 / 25 * 94000) / 1000)
+3.76
+(((((1 / 25 * 94000) / 1000) / 0.25 * 0.1) * 2304) / (4 * 3 * 4)^2) * 1000
+1504
+
+20220705 - (31 / 30 / 5) * 450
+20220612
+
+705 - 612
+93
+
+93 - (31 / 30 / 5) * 450
+0
+
+20220705 - 20270705
+-50000
+
+(20220705 - 20270705) / 66
+ - (25000/33)
+-757.(57)
+-757-19/33
+-758
+Q
+28
+R
+
+
+
+
+PROPS
+
+-758 + 514.8
+-243.2
+
+0⃝    1⃝   23456789
+05162738495061728394
+
+-758 / (-514) * 2433614450218616
+3 588 871 115 302 939.548 638 132 295 719 844 357 976 653 696 498 054 474 708 171 206 225 680 933 852 140 077 821 011 673 151 750 973
+(-758 / (-514) * 2433614450218616) - (29 / 28 / 4)
+3 588 871 115 302 939.289 709 560 867 148 415 786 548 082 267 926 625 903 279 599 777 654 252 362 423 568 649 249 583 101 723 179 544
+(-758 / (-514) * 2433614450218616) + (29 / 28 / 4)
+3 588 871 115 302 939.807 566 703 724 291 272 929 405 225 125 069 483 046 136 742 634 797 109 505 280 711 506 392 440 244 580 322 401
+
+(arctan((-758 / (-514) * 2433614450218616), 0) + (29 / 28 / 4))
+90.2589(285714)
+90+29/112
+14/297
+0.(047138)
+112 / 66 / 36
+FALSE
+derivate(x, 112, _) / 66 / 36
+0
+TRUE
+24000801578 - 0743080119
+23257721459
+08010578 - 08011986
+-1408
+
+derivate(x, 112, 86) / 66 / 36
+0
+2022 / 2003 * 1138 / 1138 * 421.7
+425.700149775337
+426.0
++0.3
+426.3 / 421.7 * 1138 / 1138 * 2003
+2024.84918188286
+Ukraine Australia
+Norway
+Bulgaria
+Romania British Russia
+426.3 * 08011986
+3415509631.8
+3 415 509 632
+
+"
+One Character is one
+One Siglum is one
+One Product is one
+"
+
+
+My G
+426.3 * 010708431986
+4565004555631.8
+4 565 004 555 632
+
+4565004555631.8 / 10
+456500455563.18
+456 500 455 563
+
+
+4565004
+4565004
+3415509
+(631
+55 563
+555 632)
+random abs(63155563555632)
+42336350302317.5
+
+"Relate
+Respect
+Response"
+
+National 1956
+((product(x, 22, 31, 05) sum(x, 06, 12, 07) integral(2021, 2022, 2022, x)) + 16.27)
+96755859376627/100
+967 558 593 766.27
+
+International 1444
+((product(x, 04, 31, 05) sum(x, 04, 12, 07) integral(2021, 2022, 2022, x)) + 16.27)
+(4.74549829959869*10^26)/100
+4 745 498 299 598 693 847 656 266.27
+
+Global 2022
+((product(x, 30, 31, 05) sum(x, 06, 12, 07) integral(2021, 2022, 2022, x)) + 16.27)
+247696627/100
+2476966.27
+2476966+27/100
+
+College
+220 622 200
+
+University
+100013011 * 2.2
+
+2022 = 00 1997 508
+
+2047 / 2015 * 001990593
+2022205.39503722
+2047 = 00 2022 205
+
+0201 / 169 * 070523031
+83876504.3254438
+0201= 083876504
+
+(220622200) / (0230 / 169 * 070523031) * x = (229867255212235)
+x = 99999999999999.8
+
+(220622200) / (0230 / 169 * 070523031) * (99999999.8)
+229 867 254.752501
+229 867 255
+
+1997 - 2015 + 169
+151
+
+((1997 - 2015) + 169) / 201 * (083876504)
+63011702.0099502
+063 011 702
+
+((508 / 201 * (083876504)) - (31 / 30 / 5))
+211986388.012239
+211 986 388
+
+( - (31 / 30 / 5))
+-0.20(6)
+6 relative
+
+(1 - (31 / 30 / 5))
+0.79(3)
+3 relative
+
+John Tyler University College Foundation
+Ghenkiard of Draiknehg University College
+Kikouks Paok University College
+T.U.H.A.N (The University Hengki Ardika Neurodevelopmental)
+United Nations University College
+University of Profdorha
+University of Indonesia
+University College North Sumatera
+The Neuroscience University College
+Wednesday743ish University College
+University of Profrevha
+University of Aceh Tamiang
+
+
+
+
+
+#Weapon(100013011
+#Kobel Presledobat
+#CrazysBampotOutOfTheTown
+Description
+Independent
+
+Result
+• Great Serial Britain Number (GSBN)
+• Great Britain Serial Number (GBSN)
+
+Abstract
+
+Canada
+United States of America
+Australia
+New Zealand
+Scotland
+England
+New South Wales
+Ireland
+Super Airish
+Ultra Super Airish
+Airish
+United Kingdom
+Great Britain
+Kingdom of Great Britain
+British
+Britain
+Alexander the Great
+GSBN
+Global Standard Book Number
+
+ (((100013011 * 2.25) + (436868011)) * 97866.3 * 100013011) - x =  - 9789999999999999999999999
+x = (9.79647858665289*10^24)
+
+((9.79647858665289*10^24) - 10 000 000 000 000 000 000 000)
+9.78647858665289*10^24
+9 786 478 586 652 890 000 000 000
+
+9.78647858665289*10^24 / (2 * 60)
+81 553 988 222 107 416 666 666.(6)
+
+(((100013011 * 2.25) + 436868011) * 97866.3 * 10000013011) - x - 9786478586652 = (9786478586652)
+x = (6.47775226163629*10^23)
+
+x= GSBN 
+Global Standard Book National
+y= ISBN
+International Standard Book Number
+
+National
+421.7/1138/2003
+
+Taxes
+((421.7 / 5) * 08011986.(5)) / 1138 / 1138 * 2003
+1045129.8064231
+
+A foreign Government 
+International Organization 
+Foreign Central Bank of Issue
+Foreign Tax Exempt Organization
+Foreign Private Organization
+
+Government of a U.S. possession claiming the applicability of section(s) 115(2), 501(c), 892, 895, or 1443(b)
+
+1443 / 501
+(b) / (c)
+1444 / 502
+
+115(2) * 892 * 895
+183618200
+
+1. Foreign Private Organization 1444 / GRN Acme Indonesian (International)
+2. International Organization 502 / Kikouks Paok
+3. Foreign Tax Exempt Organization 895 / Premiere Profrevha Organisation
+4. Foreign Central Bank of Issue 892 / Profrevha ™
+5. A foreign Government 115(2) / Airish
+
+895 / 169 * 2015
+10671.(153846)
+
+892 / 169 * 2015
+10635.(384615)
+
+(115 (2)) / 169 * 2015
+2742.(307692)
+
+(169 - 115) / 169 * 2015
+643.(846153)
+
+(10671.(153846)) - (169 - 115) / 169 * 2015
+10027.(307692)
+
+(10635.(384615)) - (169 - 115) / 169 * 2015
+9991.(538461)
+
+(895) - (169 - 115) / 169 * 2015
+251.(153846)
+
+(892) - (169 - 115) / 169 * 2015
+248.(153846)
+
+(895) - 643
+252
+
+(892) - 643
+249
+
+(252) / 169 * 2015
+3004.(615384)
+
+(249) / 169 * 2015
+2968.(846153)
+
+(2742 / 2047) * 0201
+269.243771372741
+0269
+
+0
+-1
+-1
+
+-2, Hengki Ardika
+Lord Prof Dr Rev Hengki Ardika G.D LSIMODSE MSS
+
+#Μοηαμεδ Σαλεη Συπιναηχ (MSS)
+
+• Issue: 0
+• Kindergarten Plaintiff: 146/1991-147/1992
+• Elementary School Plaintiff: 147/1992-153/1998
+• Middle School Plaintiff: 153/1998-155/2001
+• High School Plaintiff: 155/2001-158/2004
+• Diploma Plaintiff: 161/2007
+• Bachelor Plaintiff: 166/2012
+• Master Plaintiff: 140/1986-169/2015
+• Professional Reverends | Arab Israel India | 161/2007-166/2012-167/2013-168/2014-169/2015-170/2016-171/2017-172/2018-173/2019-174/2020
+• Professional Doctoral Plaintiff: 267/167/52|266/62 \+1/100/10-366789| Greece Romania Russia | 175/2021
+• Hypotenuse 25|Presidency
+• Kikouks Paok/La Kivke/Ka'ba
+• 0°C-32°F/5°F+32°C/5°F+3° | 0°C-5°F| -27° KK
+
+Host IP: 21.64.85
+Leasing IP: 120.72.20.16
+Big Data: 4349650
+H.A: 08011986
+Pledged: 2032-2045-2080
+Pledge: 64-72-85-120
+Prostration: Ukraine 2024
+
+Infinite 1
+0 2 2 4 1 1 2
+0 3 6 18 1 2 6
+0 4 12 48 1 3 12
+0 5 20 100 1 4 20
+0 6 30 180 1 5 30
+0 7 42 294 1 6 42
+0 8 56 448 1 7 56
+0 9 72 648 1 8 72
+0 10 90 900 1 9 90
+0 11 110 1210 1 10 110
+0 12 132 1584 1 11 132
+0 13 156 2028 1 12 156 
+0 14 182 2548 1 13 182
+
+NGO
+
+Infinite 0
+5 2 2 4 1 1 2
+5 3 6 18 1 2 6
+5 4 12 48 1 3 12
+5 5 20 100 1 4 20
+5 6 30 180 1 5 30
+5 7 42 294 1 6 42
+5 8 56 448 1 7 56
+5 9 72 648 1 8 72
+5 10 90 900 1 9 90 
+5 11 110 1210 1 10 110
+5 12 132 1584 1 11 132
+5 13 156 2028 1 12 156 
+5 14 182 2548 1 13 182
+(×5/×0)
+GO
+
+#London Start Up International Mathematical Olympiad Data Scientists and Enabler
+Precession, Planetarium, Supination/British/Torque/Vortex/Power/Tenure for Tenants/Ftenurre/Frenulum & law to finite Groups (GrnX) Π
+
+1. Internet of things (77430×278.52518)⁸ | (926.337204×926×926.337204)⁸
+2. Internet (77430×278.52518)⁷ | (926.337204×926×926.337204)⁷
+3. Artificial intelligence (77430×278.52518)⁶ | (926.337204×926×926.337204)⁶
+4. Nuclear (77430×278.52518)⁵ | (926.337204×926×926.337204)⁵
+5. Radioactive (77430×278.52518)⁴ | (926.337204×926×926.337204)⁴
+6. Energy (77430×278.52518)³ | (926.337204×926×926.337204)³
+7. Emotions (77430×278.52518)² | (926.337204×926×926.337204)²
+8. Motions (77430×278.52518) | (926.337204×926×926.337204)
+9. Words (278.52518×278=77430) | (926.337204×926)
+10. Letters (278.52518) | 926.337204
+---
+11. Zero (62.8318531)| 36, 69, 78
+12. Pseudo indefinitely/ indefinity (×2÷2)⁰ | India (1's of IMO board) | 37/Norway 2022 | 1953/2483×1966=1966/2483×1953|Greece 2483/Romania 1966/Russia 1953|QE¹1900- KT 118\2021| abstain +1
+13. Invisible (77430×278.52518)⁹ | (926.337204×926×926.337204)⁹
+14. The Precessional (-)
+--
+15. Household | 00
+16. RW | 00
+17. Sag/Village | Dusun Lalang
+18. District | Alur Cucur
+19. Subdistrict | Rantau
+20. Regency | Aceh Tamiang
+21. Province/county | Aceh
+22. Country | Indonesia
+23. Moon | Supination
+24. Mercury
+25. Venus
+26. Mars/Earth | Hypotenuse 25
+27. Jupiter
+28. Saturn
+29. Neptune
+30. Uranus
+31. Pluto
+32. Ceres
+-
+33. O-Sun (2054|278) | Planetarium | Presidency
+34. 7BC- 141BC | 2021×2028|1584
+
+Country Manager
+
+MSS
+Micro Sustainable System
+Exchange Rate
+((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)
+0.00325012481278
+
+(((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / (17 / 9 * 5000) * 5000)
+0.00172065431265
+
+(((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / 9 * 5000)
+1.80562489598935
+
+1 Hengkiard
+
+Company Price
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / 9 * 5000)) * 5000
+9028.12447994675
+
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / 9 * 5000)) * 100000
+180562.489598935
+
+LSIMODSE
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / 9 * 5000)) * (1959 / 2003 * 1138 / 1138 * 421.7)
+744.705603850839
+
+Salary
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / 9 * 5000)) * 412436495
+744705603.386587
+
+Wage
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - (-9789375936095.07)) * (1 / 9 * 5000)) * 1000000
+1805624.89598935
+
+Saturday, 9 July 2022 10:18
+
+Thursday, 7 July 2022, 15:51
+Thursday, 7 July 2022, 15:23
+
+(744705603 / 20000) - (412436495 / 20000) = (((744705603) - (412436495)) / 20000)
+TRUE
+
+(((744705603) - (412436495)) / 20000)
+83067277/5000
+16613.4554
+16613+2277/5000
+£€$
+
+
+
+
+i
+
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - -9789375936095.07) * (1 / 9 * 5000) * (2075942.35868079))
+Rp 3 748 373.20547289
+
+ii
+
+((((1 / 2003 * 1138 / 1138 * 421.7) - (20 / 20)) * 12399999999999 - -9789375936095.07) * (1 / 9 * 2075942.35868079) * (2075942.35868079))
+Rp 1 556 281 342.67705
+
+2022 Saturday 9 July 13:36
+Company Net Worth/Year
+1982942.35868079 * 24 * 30 * 12
+Rp 17 132 621 979.002
+
+Employer Net Worth/Year
+76267.013795415 * 24 * 30 * 12
+Rp 658 946 999.192386
+
+Hexa
+Decimal
+Octal
+Binary
+
+
+
+436868010
+
+
+
+Prize= Professional Successor
+Employer Price= 29/28/4) * 350
+Company Price= 31/30/5) * 450
+
+adjugate({{100013011 + (29 / 28 / 4), 0}, {0, 436868010 + (31 / 30 / 5)}})
+{{436868010.20(6), 0}, {0, 100013011.258929}}
+4.36924852234651*10^16
+536881021.465595
+2
+λ^2 - 536881021.465595 λ + 4.36924852234651*10^16
+436868010.20(6)
+100013011.258929
+{{1}, {1}}
+{{0}, {1}}
+
+
+
+adjugate({{100013011 + (29 / 28 / 4), 0}, {0, 436868010 + (31 / 30 / 5)}})
+0x9B3A156D1FD31E
+0x2000277D
+0x2
+λ^0x2 + 0xFFFFFFFFDFFFD883 λ + 0x9B3A156D1FD31E
+0x1A0A13AA
+0x5F613D3
+{{0x1}, {0x1}}
+{{0x0}, {0x1}}
+
+
+"Adjugate of Eigen Value on Inverness of Production"
+Diagonalization
+Product
+Whole Government
+
+
+
+23 / 25 * (791783.028940285 - -1114892.31594509) + (31 / 30 / 5) * 450000
+Rp 1847141.31729455
+
+24 / 25 * (791783.028940285 - -1114892.31594509) + (31 / 30 / 5) * 450000
+Rp 1 923 408.33108996
+
+(791783.028940285 - -1114892.31594509) + (31 / 30 / 5) * 450000
+Rp 1 999 675.34488538
+
+Students Vendor: Profrevha Trademark
+Employee Vendor: GRN Acme
+Chancellor Vendor: Propre
+Public Organization: 
+Airish, 
+Premiere Profrevha Organisation, 
+Kikouks Paok
+Company: Kikouks Paok Limited
+Lord: Hengki Ardika
+National
+Professor: 21 June 2017
+Doctor: 11 June 2015
+Master: 1 June 2013
+Bachelor: 21 May 2012
+International
+Professor: 4 April 2017
+Doctor: 4 April 2015
+Master: 4 April 2013
+Bachelor: 4 April 2012
+Global
+Professor: 30 April 2017
+Doctor: 30 April 2015
+Master: 30 April 2013
+Bachelor: 30 April 2012
+
+Saturday, 9 July 2022 17:10
+Sturdy
+(Study Case)
+Year
+
+0101
+1959
+
+3763
+2022
+
+
+Professional Finished
+Author of Kikouks Paok I, Kikouks Paok II, GRN ACME, University of Aceh Tamiang, University College, Micro Sustainable System, Ghostlink, Australasian, Students Loan, Kikouks Paok Limited, Physician, Prenuptial Agreement, Ghenkiard of Draiknehg University College, ISPC, World (Professional Political Champagne), Global Demographic, and Whole Government
+
+Kikouks Paok Limited
+Premiere[Hengki Ardika ](https://hengkiardika.simdif.com) Profrevha Organisation
+Airish
+Pronounce: He/him
+Professional: 45215888, Doctoral: Database (CLOUT) 2911334654146/Kikouks Paok
+䅆 722461622878534 10100100010001001100110100011001010100000101000110 24421146431240506 2911334654146 5IWG
+Master: 2911334654146/Kikouks Paok 50 57 49 49 51 51 52 54 53 52 49 52 54 47 75 105 107 111 117 107 115 32 80 97 111 107 110010 111001 110001 110001 110011 110011 110100 110110 110101 110100 110001 110100 110110 101111 1001011 1101001 1101011 1101111 1110101 1101011 1110011 100000 1010000 1100001 1101111 1101011 62 71 61 61 63 63 64 66 65 64 61 64 66 57 113 151 153 157 165 153 163 40 120 141 157 153 32 39 31 31 33 33 34 36 35 34 31 34 36 2F 4B 69 6B 6F 75 6B 73 20 50 61 6F 6B MjkxMTMzNDY1NDE0Ni9LaWtvdWtzIFBhb2s=
+Diplomat: Version, Clip-Sentence-Word-Letter
